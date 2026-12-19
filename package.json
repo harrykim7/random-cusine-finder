@@ -2,5 +2,9 @@
   "name": "random-cuisine",
   "version": "1.0.0",
   "type": "module",
-  "scripts": { "dev": "node server.js" }
+  "scripts": {
+    "dev": "node server.js",
+    "validate": "node scripts/validate.js",
+    "test": "node --test"
+  }
 }
