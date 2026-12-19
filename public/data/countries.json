@@ -5,8 +5,17 @@
   "flag": "🇵🇪",
   "cuisine": "Peruvian",
   "similar": [
-   "Bolivian",
-   "Latin American"
+   {
+    "cuisine": "Bolivian",
+    "sharedDishes": [
+     "Anticuchos",
+     "Papa a la huancaína"
+    ]
+   },
+   {
+    "cuisine": "Latin American",
+    "sharedDishes": []
+   }
   ],
   "region": "South America",
   "cuisineWiki": "Peruvian cuisine",
@@ -53,8 +62,17 @@
   "flag": "🇲🇽",
   "cuisine": "Mexican",
   "similar": [
-   "Tex-Mex",
-   "Latin American"
+   {
+    "cuisine": "Tex-Mex",
+    "sharedDishes": [
+     "Tacos",
+     "Guacamole"
+    ]
+   },
+   {
+    "cuisine": "Latin American",
+    "sharedDishes": []
+   }
   ],
   "region": "North America",
   "cuisineWiki": "Mexican cuisine",
@@ -102,8 +120,17 @@
   "flag": "🇮🇹",
   "cuisine": "Italian",
   "similar": [
-   "Mediterranean",
-   "Pizza"
+   {
+    "cuisine": "Croatian",
+    "sharedDishes": [
+     "Risotto",
+     "Seafood pasta"
+    ]
+   },
+   {
+    "cuisine": "Mediterranean",
+    "sharedDishes": []
+   }
   ],
   "region": "Europe",
   "cuisineWiki": "Italian cuisine",
@@ -152,8 +179,23 @@
   "flag": "🇯🇵",
   "cuisine": "Japanese",
   "similar": [
-   "Sushi",
-   "Asian"
+   {
+    "cuisine": "Korean",
+    "sharedDishes": [
+     "Tonkatsu",
+     "Udon"
+    ]
+   },
+   {
+    "cuisine": "Taiwanese",
+    "sharedDishes": [
+     "Ramen-style noodle soups"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
   ],
   "region": "East Asia",
   "cuisineWiki": "Japanese cuisine",
@@ -200,8 +242,23 @@
   "flag": "🇰🇷",
   "cuisine": "Korean",
   "similar": [
-   "Japanese",
-   "Asian"
+   {
+    "cuisine": "Japanese",
+    "sharedDishes": [
+     "Fried chicken",
+     "Udon"
+    ]
+   },
+   {
+    "cuisine": "Chinese",
+    "sharedDishes": [
+     "Jjajangmyeon"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
   ],
   "region": "East Asia",
   "cuisineWiki": "Korean cuisine",
@@ -248,9 +305,25 @@
   "flag": "🇮🇳",
   "cuisine": "Indian",
   "similar": [
-   "Pakistani",
-   "Nepalese",
-   "Asian"
+   {
+    "cuisine": "Pakistani",
+    "sharedDishes": [
+     "Biryani",
+     "Chana masala",
+     "Kebabs"
+    ]
+   },
+   {
+    "cuisine": "Nepalese",
+    "sharedDishes": [
+     "Dal",
+     "Curries"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
   ],
   "region": "South Asia",
   "cuisineWiki": "Indian cuisine",
@@ -299,8 +372,23 @@
   "flag": "🇹🇭",
   "cuisine": "Thai",
   "similar": [
-   "Vietnamese",
-   "Asian"
+   {
+    "cuisine": "Malaysian",
+    "sharedDishes": [
+     "Curries",
+     "Satay"
+    ]
+   },
+   {
+    "cuisine": "Vietnamese",
+    "sharedDishes": [
+     "Fresh spring rolls"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
   ],
   "region": "Southeast Asia",
   "cuisineWiki": "Thai cuisine",
@@ -347,8 +435,23 @@
   "flag": "🇻🇳",
   "cuisine": "Vietnamese",
   "similar": [
-   "Thai",
-   "Asian"
+   {
+    "cuisine": "Thai",
+    "sharedDishes": [
+     "Spring rolls",
+     "Noodle soups"
+    ]
+   },
+   {
+    "cuisine": "Chinese",
+    "sharedDishes": [
+     "Roast pork"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
   ],
   "region": "Southeast Asia",
   "cuisineWiki": "Vietnamese cuisine",
@@ -395,8 +498,17 @@
   "flag": "🇨🇳",
   "cuisine": "Chinese",
   "similar": [
-   "Taiwanese",
-   "Asian"
+   {
+    "cuisine": "Taiwanese",
+    "sharedDishes": [
+     "Xiaolongbao",
+     "Scallion pancake"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
   ],
   "region": "East Asia",
   "cuisineWiki": "Chinese cuisine",
@@ -443,8 +555,18 @@
   "flag": "🇪🇹",
   "cuisine": "Ethiopian",
   "similar": [
-   "Eritrean",
-   "African"
+   {
+    "cuisine": "Eritrean",
+    "sharedDishes": [
+     "Injera",
+     "Shiro",
+     "Tibs"
+    ]
+   },
+   {
+    "cuisine": "African",
+    "sharedDishes": []
+   }
   ],
   "region": "East Africa",
   "cuisineWiki": "Ethiopian cuisine",
@@ -492,8 +614,21 @@
   "flag": "🇲🇦",
   "cuisine": "Moroccan",
   "similar": [
-   "Middle Eastern",
-   "Mediterranean"
+   {
+    "cuisine": "Lebanese",
+    "sharedDishes": [
+     "Mezze",
+     "Lentil soup"
+    ]
+   },
+   {
+    "cuisine": "Middle Eastern",
+    "sharedDishes": []
+   },
+   {
+    "cuisine": "Mediterranean",
+    "sharedDishes": []
+   }
   ],
   "region": "North Africa",
   "cuisineWiki": "Moroccan cuisine",
@@ -540,8 +675,24 @@
   "flag": "🇱🇧",
   "cuisine": "Lebanese",
   "similar": [
-   "Middle Eastern",
-   "Mediterranean"
+   {
+    "cuisine": "Syrian",
+    "sharedDishes": [
+     "Kibbeh",
+     "Fattoush",
+     "Falafel"
+    ]
+   },
+   {
+    "cuisine": "Turkish",
+    "sharedDishes": [
+     "Grilled kebabs"
+    ]
+   },
+   {
+    "cuisine": "Middle Eastern",
+    "sharedDishes": []
+   }
   ],
   "region": "Middle East",
   "cuisineWiki": "Lebanese cuisine",
@@ -590,8 +741,24 @@
   "flag": "🇹🇷",
   "cuisine": "Turkish",
   "similar": [
-   "Middle Eastern",
-   "Mediterranean"
+   {
+    "cuisine": "Greek",
+    "sharedDishes": [
+     "Baklava",
+     "Döner (gyros)"
+    ]
+   },
+   {
+    "cuisine": "Lebanese",
+    "sharedDishes": [
+     "Mezze",
+     "Grilled kebabs"
+    ]
+   },
+   {
+    "cuisine": "Middle Eastern",
+    "sharedDishes": []
+   }
   ],
   "region": "Eurasia",
   "cuisineWiki": "Turkish cuisine",
@@ -639,8 +806,23 @@
   "flag": "🇬🇷",
   "cuisine": "Greek",
   "similar": [
-   "Turkish",
-   "Mediterranean"
+   {
+    "cuisine": "Turkish",
+    "sharedDishes": [
+     "Baklava",
+     "Döner (gyros)"
+    ]
+   },
+   {
+    "cuisine": "Lebanese",
+    "sharedDishes": [
+     "Mezze"
+    ]
+   },
+   {
+    "cuisine": "Mediterranean",
+    "sharedDishes": []
+   }
   ],
   "region": "Europe",
   "cuisineWiki": "Greek cuisine",
@@ -688,8 +870,17 @@
   "flag": "🇪🇸",
   "cuisine": "Spanish",
   "similar": [
-   "Tapas",
-   "Mediterranean"
+   {
+    "cuisine": "Portuguese",
+    "sharedDishes": [
+     "Garlic prawns",
+     "Grilled seafood"
+    ]
+   },
+   {
+    "cuisine": "Mediterranean",
+    "sharedDishes": []
+   }
   ],
   "region": "Europe",
   "cuisineWiki": "Spanish cuisine",
@@ -737,8 +928,17 @@
   "flag": "🇫🇷",
   "cuisine": "French",
   "similar": [
-   "Bistro",
-   "European"
+   {
+    "cuisine": "Belgian",
+    "sharedDishes": [
+     "Moules-frites",
+     "Crêpes"
+    ]
+   },
+   {
+    "cuisine": "European",
+    "sharedDishes": []
+   }
   ],
   "region": "Europe",
   "cuisineWiki": "French cuisine",
@@ -786,8 +986,23 @@
   "flag": "🇧🇷",
   "cuisine": "Brazilian",
   "similar": [
-   "Steakhouse",
-   "Latin American"
+   {
+    "cuisine": "Portuguese",
+    "sharedDishes": [
+     "Feijoada",
+     "Grilled meats"
+    ]
+   },
+   {
+    "cuisine": "Argentinian",
+    "sharedDishes": [
+     "Picanha (asado)"
+    ]
+   },
+   {
+    "cuisine": "Latin American",
+    "sharedDishes": []
+   }
   ],
   "region": "South America",
   "cuisineWiki": "Brazilian cuisine",
@@ -835,8 +1050,19 @@
   "flag": "🇺🇸",
   "cuisine": "American",
   "similar": [
-   "Burger",
-   "BBQ"
+   {
+    "cuisine": "Tex-Mex",
+    "sharedDishes": [
+     "Smoked brisket",
+     "Buffalo wings"
+    ]
+   },
+   {
+    "cuisine": "Hawaiian",
+    "sharedDishes": [
+     "Burgers"
+    ]
+   }
   ],
   "region": "North America",
   "cuisineWiki": "American cuisine",
@@ -884,8 +1110,18 @@
   "flag": "🇳🇬",
   "cuisine": "Nigerian",
   "similar": [
-   "West African",
-   "African"
+   {
+    "cuisine": "West African",
+    "sharedDishes": [
+     "Jollof rice",
+     "Suya",
+     "Egusi soup"
+    ]
+   },
+   {
+    "cuisine": "African",
+    "sharedDishes": []
+   }
   ],
   "region": "West Africa",
   "cuisineWiki": "Nigerian cuisine",
@@ -933,8 +1169,17 @@
   "flag": "🇵🇭",
   "cuisine": "Filipino",
   "similar": [
-   "Asian",
-   "Thai"
+   {
+    "cuisine": "Chinese",
+    "sharedDishes": [
+     "Pancit",
+     "Lumpia (spring rolls)"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
   ],
   "region": "Southeast Asia",
   "cuisineWiki": "Filipino cuisine",
@@ -981,8 +1226,22 @@
   "flag": "🇦🇷",
   "cuisine": "Argentinian",
   "similar": [
-   "Steakhouse",
-   "Latin American"
+   {
+    "cuisine": "Brazilian",
+    "sharedDishes": [
+     "Grilled meats (asado)"
+    ]
+   },
+   {
+    "cuisine": "Italian",
+    "sharedDishes": [
+     "Milanesa"
+    ]
+   },
+   {
+    "cuisine": "Latin American",
+    "sharedDishes": []
+   }
   ],
   "region": "South America",
   "cuisineWiki": "Argentine cuisine",
@@ -1030,8 +1289,17 @@
   "flag": "🇨🇺",
   "cuisine": "Cuban",
   "similar": [
-   "Caribbean",
-   "Latin American"
+   {
+    "cuisine": "Caribbean",
+    "sharedDishes": [
+     "Tostones",
+     "Rice and beans"
+    ]
+   },
+   {
+    "cuisine": "Latin American",
+    "sharedDishes": []
+   }
   ],
   "region": "Caribbean",
   "cuisineWiki": "Cuban cuisine",
@@ -1078,8 +1346,24 @@
   "flag": "🇯🇲",
   "cuisine": "Jamaican",
   "similar": [
-   "Caribbean",
-   "African"
+   {
+    "cuisine": "Caribbean",
+    "sharedDishes": [
+     "Jerk chicken",
+     "Rice and peas",
+     "Curry goat"
+    ]
+   },
+   {
+    "cuisine": "Cuban",
+    "sharedDishes": [
+     "Fried plantains"
+    ]
+   },
+   {
+    "cuisine": "African",
+    "sharedDishes": []
+   }
   ],
   "region": "Caribbean",
   "cuisineWiki": "Jamaican cuisine",
@@ -1126,8 +1410,23 @@
   "flag": "🇧🇴",
   "cuisine": "Bolivian",
   "similar": [
-   "Peruvian",
-   "Latin American"
+   {
+    "cuisine": "Peruvian",
+    "sharedDishes": [
+     "Anticuchos",
+     "Humitas"
+    ]
+   },
+   {
+    "cuisine": "Argentinian",
+    "sharedDishes": [
+     "Empanadas (salteñas)"
+    ]
+   },
+   {
+    "cuisine": "Latin American",
+    "sharedDishes": []
+   }
   ],
   "region": "South America",
   "cuisineWiki": "Bolivian cuisine",
@@ -1174,8 +1473,23 @@
   "flag": "🇩🇪",
   "cuisine": "German",
   "similar": [
-   "Austrian",
-   "European"
+   {
+    "cuisine": "Austrian",
+    "sharedDishes": [
+     "Schnitzel",
+     "Käsespätzle"
+    ]
+   },
+   {
+    "cuisine": "Czech",
+    "sharedDishes": [
+     "Pork roast with dumplings"
+    ]
+   },
+   {
+    "cuisine": "European",
+    "sharedDishes": []
+   }
   ],
   "region": "Europe",
   "cuisineWiki": "German cuisine",
@@ -1223,8 +1537,23 @@
   "flag": "🇦🇹",
   "cuisine": "Austrian",
   "similar": [
-   "German",
-   "European"
+   {
+    "cuisine": "German",
+    "sharedDishes": [
+     "Schnitzel",
+     "Pretzels"
+    ]
+   },
+   {
+    "cuisine": "Hungarian",
+    "sharedDishes": [
+     "Goulash"
+    ]
+   },
+   {
+    "cuisine": "European",
+    "sharedDishes": []
+   }
   ],
   "region": "Europe",
   "cuisineWiki": "Austrian cuisine",
@@ -1273,8 +1602,17 @@
   "flag": "🇧🇪",
   "cuisine": "Belgian",
   "similar": [
-   "French",
-   "European"
+   {
+    "cuisine": "French",
+    "sharedDishes": [
+     "Moules-frites",
+     "Carbonnade"
+    ]
+   },
+   {
+    "cuisine": "European",
+    "sharedDishes": []
+   }
   ],
   "region": "Europe",
   "cuisineWiki": "Belgian cuisine",
@@ -1322,8 +1660,23 @@
   "flag": "🇵🇹",
   "cuisine": "Portuguese",
   "similar": [
-   "Spanish",
-   "Mediterranean"
+   {
+    "cuisine": "Spanish",
+    "sharedDishes": [
+     "Grilled seafood",
+     "Garlic prawns"
+    ]
+   },
+   {
+    "cuisine": "Brazilian",
+    "sharedDishes": [
+     "Grilled chicken"
+    ]
+   },
+   {
+    "cuisine": "Mediterranean",
+    "sharedDishes": []
+   }
   ],
   "region": "Europe",
   "cuisineWiki": "Portuguese cuisine",
@@ -1370,7 +1723,17 @@
   "flag": "🇮🇪",
   "cuisine": "Irish",
   "similar": [
-   "European"
+   {
+    "cuisine": "British",
+    "sharedDishes": [
+     "Fish and chips",
+     "Stews and pies"
+    ]
+   },
+   {
+    "cuisine": "European",
+    "sharedDishes": []
+   }
   ],
   "region": "Europe",
   "cuisineWiki": "Irish cuisine",
@@ -1419,8 +1782,24 @@
   "flag": "🇭🇺",
   "cuisine": "Hungarian",
   "similar": [
-   "Czech",
-   "European"
+   {
+    "cuisine": "Czech",
+    "sharedDishes": [
+     "Goulash",
+     "Lángos"
+    ]
+   },
+   {
+    "cuisine": "Austrian",
+    "sharedDishes": [
+     "Goulash",
+     "Strudel"
+    ]
+   },
+   {
+    "cuisine": "European",
+    "sharedDishes": []
+   }
   ],
   "region": "Europe",
   "cuisineWiki": "Hungarian cuisine",
@@ -1468,8 +1847,23 @@
   "flag": "🇨🇿",
   "cuisine": "Czech",
   "similar": [
-   "Hungarian",
-   "European"
+   {
+    "cuisine": "Hungarian",
+    "sharedDishes": [
+     "Goulash"
+    ]
+   },
+   {
+    "cuisine": "German",
+    "sharedDishes": [
+     "Pork knuckle",
+     "Dumplings"
+    ]
+   },
+   {
+    "cuisine": "European",
+    "sharedDishes": []
+   }
   ],
   "region": "Europe",
   "cuisineWiki": "Czech cuisine",
@@ -1517,8 +1911,23 @@
   "flag": "🇭🇷",
   "cuisine": "Croatian",
   "similar": [
-   "Italian",
-   "Mediterranean"
+   {
+    "cuisine": "Balkan",
+    "sharedDishes": [
+     "Ćevapi"
+    ]
+   },
+   {
+    "cuisine": "Italian",
+    "sharedDishes": [
+     "Risotto",
+     "Seafood pasta"
+    ]
+   },
+   {
+    "cuisine": "Mediterranean",
+    "sharedDishes": []
+   }
   ],
   "region": "Europe",
   "cuisineWiki": "Croatian cuisine",
@@ -1566,8 +1975,23 @@
   "flag": "🇸🇪",
   "cuisine": "Swedish",
   "similar": [
-   "Danish",
-   "European"
+   {
+    "cuisine": "Danish",
+    "sharedDishes": [
+     "Meatballs",
+     "Open sandwiches"
+    ]
+   },
+   {
+    "cuisine": "German",
+    "sharedDishes": [
+     "Sausages"
+    ]
+   },
+   {
+    "cuisine": "European",
+    "sharedDishes": []
+   }
   ],
   "region": "Europe",
   "cuisineWiki": "Swedish cuisine",
@@ -1615,8 +2039,23 @@
   "flag": "🇩🇰",
   "cuisine": "Danish",
   "similar": [
-   "Swedish",
-   "European"
+   {
+    "cuisine": "Swedish",
+    "sharedDishes": [
+     "Meatballs (frikadeller)",
+     "Cured salmon"
+    ]
+   },
+   {
+    "cuisine": "German",
+    "sharedDishes": [
+     "Pork roast"
+    ]
+   },
+   {
+    "cuisine": "European",
+    "sharedDishes": []
+   }
   ],
   "region": "Europe",
   "cuisineWiki": "Danish cuisine",
@@ -1664,8 +2103,24 @@
   "flag": "🇷🇺",
   "cuisine": "Russian",
   "similar": [
-   "Ukrainian",
-   "European"
+   {
+    "cuisine": "Ukrainian",
+    "sharedDishes": [
+     "Borscht",
+     "Dumplings (pelmeni)",
+     "Blini"
+    ]
+   },
+   {
+    "cuisine": "Georgian",
+    "sharedDishes": [
+     "Dumplings (khinkali)"
+    ]
+   },
+   {
+    "cuisine": "European",
+    "sharedDishes": []
+   }
   ],
   "region": "Eastern Europe",
   "cuisineWiki": "Russian cuisine",
@@ -1712,8 +2167,23 @@
   "flag": "🇺🇦",
   "cuisine": "Ukrainian",
   "similar": [
-   "Russian",
-   "European"
+   {
+    "cuisine": "Russian",
+    "sharedDishes": [
+     "Borscht",
+     "Dumplings (varenyky)"
+    ]
+   },
+   {
+    "cuisine": "Georgian",
+    "sharedDishes": [
+     "Stuffed breads"
+    ]
+   },
+   {
+    "cuisine": "European",
+    "sharedDishes": []
+   }
   ],
   "region": "Eastern Europe",
   "cuisineWiki": "Ukrainian cuisine",
@@ -1761,8 +2231,23 @@
   "flag": "🇬🇪",
   "cuisine": "Georgian",
   "similar": [
-   "Turkish",
-   "European"
+   {
+    "cuisine": "Turkish",
+    "sharedDishes": [
+     "Cheese bread (pide)",
+     "Kebabs"
+    ]
+   },
+   {
+    "cuisine": "Russian",
+    "sharedDishes": [
+     "Dumplings"
+    ]
+   },
+   {
+    "cuisine": "European",
+    "sharedDishes": []
+   }
   ],
   "region": "Caucasus",
   "cuisineWiki": "Georgian cuisine",
@@ -1811,8 +2296,23 @@
   "flag": "🇮🇷",
   "cuisine": "Persian",
   "similar": [
-   "Middle Eastern",
-   "Mediterranean"
+   {
+    "cuisine": "Afghan",
+    "sharedDishes": [
+     "Kebabs",
+     "Rice pilafs"
+    ]
+   },
+   {
+    "cuisine": "Turkish",
+    "sharedDishes": [
+     "Kebabs"
+    ]
+   },
+   {
+    "cuisine": "Middle Eastern",
+    "sharedDishes": []
+   }
   ],
   "region": "Middle East",
   "cuisineWiki": "Iranian cuisine",
@@ -1860,8 +2360,24 @@
   "flag": "🇦🇫",
   "cuisine": "Afghan",
   "similar": [
-   "Pakistani",
-   "Middle Eastern"
+   {
+    "cuisine": "Pakistani",
+    "sharedDishes": [
+     "Chapli kebab",
+     "Pulao"
+    ]
+   },
+   {
+    "cuisine": "Persian",
+    "sharedDishes": [
+     "Kebabs",
+     "Rice pilafs"
+    ]
+   },
+   {
+    "cuisine": "Middle Eastern",
+    "sharedDishes": []
+   }
   ],
   "region": "Central Asia",
   "cuisineWiki": "Afghan cuisine",
@@ -1909,8 +2425,24 @@
   "flag": "🇸🇾",
   "cuisine": "Syrian",
   "similar": [
-   "Lebanese",
-   "Middle Eastern"
+   {
+    "cuisine": "Lebanese",
+    "sharedDishes": [
+     "Shawarma",
+     "Kibbeh",
+     "Fattoush"
+    ]
+   },
+   {
+    "cuisine": "Turkish",
+    "sharedDishes": [
+     "Kebabs"
+    ]
+   },
+   {
+    "cuisine": "Middle Eastern",
+    "sharedDishes": []
+   }
   ],
   "region": "Middle East",
   "cuisineWiki": "Syrian cuisine",
@@ -1958,8 +2490,25 @@
   "flag": "🇵🇰",
   "cuisine": "Pakistani",
   "similar": [
-   "Indian",
-   "Asian"
+   {
+    "cuisine": "Indian",
+    "sharedDishes": [
+     "Biryani",
+     "Seekh kebab",
+     "Samosa",
+     "Daal"
+    ]
+   },
+   {
+    "cuisine": "Afghan",
+    "sharedDishes": [
+     "Kebabs"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
   ],
   "region": "South Asia",
   "cuisineWiki": "Pakistani cuisine",
@@ -2007,8 +2556,23 @@
   "flag": "🇳🇵",
   "cuisine": "Nepalese",
   "similar": [
-   "Indian",
-   "Asian"
+   {
+    "cuisine": "Indian",
+    "sharedDishes": [
+     "Dal",
+     "Curries"
+    ]
+   },
+   {
+    "cuisine": "Chinese",
+    "sharedDishes": [
+     "Dumplings (momo)"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
   ],
   "region": "South Asia",
   "cuisineWiki": "Nepalese cuisine",
@@ -2056,8 +2620,18 @@
   "flag": "🇮🇩",
   "cuisine": "Indonesian",
   "similar": [
-   "Malaysian",
-   "Asian"
+   {
+    "cuisine": "Malaysian",
+    "sharedDishes": [
+     "Satay",
+     "Rendang",
+     "Nasi goreng"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
   ],
   "region": "Southeast Asia",
   "cuisineWiki": "Indonesian cuisine",
@@ -2104,8 +2678,23 @@
   "flag": "🇲🇾",
   "cuisine": "Malaysian",
   "similar": [
-   "Indonesian",
-   "Asian"
+   {
+    "cuisine": "Indonesian",
+    "sharedDishes": [
+     "Satay",
+     "Rendang"
+    ]
+   },
+   {
+    "cuisine": "Thai",
+    "sharedDishes": [
+     "Curry noodles"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
   ],
   "region": "Southeast Asia",
   "cuisineWiki": "Malaysian cuisine",
@@ -2152,8 +2741,17 @@
   "flag": "🇹🇼",
   "cuisine": "Taiwanese",
   "similar": [
-   "Chinese",
-   "Asian"
+   {
+    "cuisine": "Chinese",
+    "sharedDishes": [
+     "Beef noodle soup",
+     "Gua bao"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
   ],
   "region": "East Asia",
   "cuisineWiki": "Taiwanese cuisine",
@@ -2201,8 +2799,26 @@
   "flag": "🇺🇿",
   "cuisine": "Uzbek",
   "similar": [
-   "Afghan",
-   "Turkish"
+   {
+    "cuisine": "Afghan",
+    "sharedDishes": [
+     "Plov (Kabuli pulao)",
+     "Dumplings (mantu)"
+    ]
+   },
+   {
+    "cuisine": "Turkish",
+    "sharedDishes": [
+     "Shashlik (kebabs)",
+     "Samsa"
+    ]
+   },
+   {
+    "cuisine": "Russian",
+    "sharedDishes": [
+     "Plov"
+    ]
+   }
   ],
   "region": "Central Asia",
   "cuisineWiki": "Uzbek cuisine",

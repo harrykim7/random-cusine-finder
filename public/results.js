@@ -74,7 +74,13 @@ for (const [k, v] of [["Flavor", country.flavors], ["Staples", country.staples.j
   row.append(el("dt", "eyebrow", k), el("dd", "", v));
   $("facts").append(row);
 }
-country.similar.forEach((s) => $("similar").append(el("span", "tag", s)));
+// Fallback cuisines: [{ cuisine, sharedDishes }]; older data used plain strings.
+const similar = (country.similar ?? []).map((s) => (typeof s === "string" ? { cuisine: s, sharedDishes: [] } : s));
+similar.forEach((s) => {
+  const tag = el("span", "tag", s.cuisine);
+  if (s.sharedDishes?.length) tag.title = "Also serves " + s.sharedDishes.join(", ");
+  $("similar").append(tag);
+});
 const cl = $("cuisine-link");
 cl.href = wikiUrl(country.cuisineWiki);
 cl.textContent = `Read about ${country.cuisine} cuisine`;
@@ -177,6 +183,8 @@ function addPlace(p, { alt = false } = {}) {
   return [p.lat, p.lng];
 }
 
+const listFormat = new Intl.ListFormat("en", { style: "long", type: "conjunction" });
+
 function renderResult(res) {
   const km = `${res.radiusKm} km`;
   if (!res.primary) {
@@ -193,8 +201,10 @@ function renderResult(res) {
     "exact-wider": `No ${country.cuisine} restaurants within ${km}. The nearest is ${res.nearestKm} km away.`,
     fallback: `No ${country.cuisine} restaurants within ${km}, so here are ${p.cuisine} ones instead.`
   };
+  const shared = (c) => similar.find((s) => s.cuisine === c)?.sharedDishes ?? [];
+  const sharedLine = (c) => (shared(c).length ? ` Look for ${listFormat.format(shared(c))}.` : "");
   notice.className = res.tier === "exact" ? "notice" : "notice is-fallback";
-  notice.textContent = messages[res.tier];
+  notice.textContent = messages[res.tier] + (res.tier === "fallback" ? sharedLine(p.cuisine) : "");
 
   const bounds = L.latLngBounds([[lat, lng]]);
   p.places.forEach((pl) => bounds.extend(addPlace(pl)));
@@ -218,7 +228,7 @@ async function runSearch() {
   notice.className = "notice is-loading";
   notice.innerHTML = '<span class="spinner" aria-hidden="true"></span>Finding restaurants near you…';
   try {
-    const order = [country.cuisine, ...country.similar];
+    const order = [country.cuisine, ...similar.map((s) => s.cuisine)];
     const qs = new URLSearchParams({ lat, lng, radiusKm: getRadius(), cuisines: order.join(",") });
     const r = await fetch("/api/restaurants?" + qs);
     if (!r.ok) throw new Error((await r.json()).error || "Search failed");

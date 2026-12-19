@@ -148,7 +148,8 @@ guaranteed.addEventListener("change", () => localStorage.setItem("guaranteed", g
 
 /** Countries whose own cuisine, or their first fallback, has a place nearby. */
 function guaranteedPool() {
-  return countries.filter((c) => nearby.has(c.cuisine) || (c.similar[0] && nearby.has(c.similar[0])));
+  const first = (c) => { const s = c.similar?.[0]; return typeof s === "string" ? s : s?.cuisine; };
+  return countries.filter((c) => nearby.has(c.cuisine) || (first(c) && nearby.has(first(c))));
 }
 
 function refreshInventory() {
