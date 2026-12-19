@@ -1,0 +1,2246 @@
+[
+ {
+  "code": "PE",
+  "name": "Peru",
+  "flag": "🇵🇪",
+  "cuisine": "Peruvian",
+  "similar": [
+   "Bolivian",
+   "Latin American"
+  ],
+  "region": "South America",
+  "cuisineWiki": "Peruvian cuisine",
+  "staples": [
+   "Potatoes",
+   "Corn",
+   "Fresh fish",
+   "Ají peppers"
+  ],
+  "flavors": "Bright and citrusy with gentle heat; fusion of Indigenous, Spanish, Chinese and Japanese traditions.",
+  "fact": "Peru grows over 3,000 varieties of potato.",
+  "dishes": [
+   {
+    "name": "Ceviche",
+    "wiki": "Ceviche",
+    "description": "Raw fish cured in lime juice with chili and red onion"
+   },
+   {
+    "name": "Lomo saltado",
+    "wiki": "Lomo saltado",
+    "description": "Stir-fried beef with onions, tomatoes and fries"
+   },
+   {
+    "name": "Ají de gallina",
+    "wiki": "Ají de gallina",
+    "description": "Shredded chicken in a creamy yellow-pepper sauce"
+   },
+   {
+    "name": "Papa a la huancaína",
+    "wiki": "Papa a la huancaína",
+    "description": "Boiled potatoes in a spicy cheese and yellow-pepper sauce",
+    "vegetarian": true
+   },
+   {
+    "name": "Anticuchos",
+    "wiki": "Anticucho",
+    "description": "Marinated beef-heart skewers grilled over charcoal"
+   }
+  ]
+ },
+ {
+  "code": "MX",
+  "name": "Mexico",
+  "flag": "🇲🇽",
+  "cuisine": "Mexican",
+  "similar": [
+   "Tex-Mex",
+   "Latin American"
+  ],
+  "region": "North America",
+  "cuisineWiki": "Mexican cuisine",
+  "staples": [
+   "Corn",
+   "Beans",
+   "Chilies",
+   "Tomatillos"
+  ],
+  "flavors": "Earthy, smoky and spicy, balanced with lime, fresh herbs and rich sauces.",
+  "fact": "Traditional Mexican cuisine is recognized by UNESCO as an intangible cultural heritage.",
+  "dishes": [
+   {
+    "name": "Tacos al pastor",
+    "wiki": "Al pastor",
+    "description": "Marinated pork with pineapple on corn tortillas"
+   },
+   {
+    "name": "Mole poblano",
+    "wiki": "Mole sauce",
+    "description": "Chicken in a rich chili-and-chocolate sauce"
+   },
+   {
+    "name": "Chilaquiles",
+    "wiki": "Chilaquiles",
+    "description": "Fried tortilla chips simmered in salsa, topped with egg",
+    "vegetarian": true
+   },
+   {
+    "name": "Pozole",
+    "wiki": "Pozole",
+    "description": "Hominy stew with pork, chili and crunchy toppings"
+   },
+   {
+    "name": "Guacamole",
+    "wiki": "Guacamole",
+    "description": "Mashed avocado with lime, onion, cilantro and chili",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "IT",
+  "name": "Italy",
+  "flag": "🇮🇹",
+  "cuisine": "Italian",
+  "similar": [
+   "Mediterranean",
+   "Pizza"
+  ],
+  "region": "Europe",
+  "cuisineWiki": "Italian cuisine",
+  "staples": [
+   "Pasta",
+   "Olive oil",
+   "Tomatoes",
+   "Cheese"
+  ],
+  "flavors": "Simple, ingredient-driven and savory; every region has its own specialties.",
+  "fact": "Italian cooking is highly regional: dishes common in Naples may be unknown in Milan.",
+  "dishes": [
+   {
+    "name": "Cacio e pepe",
+    "wiki": "Cacio e pepe",
+    "description": "Pasta with pecorino and black pepper",
+    "vegetarian": true
+   },
+   {
+    "name": "Margherita pizza",
+    "wiki": "Pizza Margherita",
+    "description": "Tomato, mozzarella and basil",
+    "vegetarian": true
+   },
+   {
+    "name": "Osso buco",
+    "wiki": "Ossobuco",
+    "description": "Braised veal shanks with gremolata"
+   },
+   {
+    "name": "Risotto alla milanese",
+    "wiki": "Risotto alla milanese",
+    "description": "Creamy saffron risotto"
+   },
+   {
+    "name": "Tiramisu",
+    "wiki": "Tiramisu",
+    "description": "Coffee-soaked ladyfingers layered with mascarpone cream",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "JP",
+  "name": "Japan",
+  "flag": "🇯🇵",
+  "cuisine": "Japanese",
+  "similar": [
+   "Sushi",
+   "Asian"
+  ],
+  "region": "East Asia",
+  "cuisineWiki": "Japanese cuisine",
+  "staples": [
+   "Rice",
+   "Soy sauce",
+   "Fish",
+   "Miso"
+  ],
+  "flavors": "Subtle, clean and umami-rich, with emphasis on seasonality and presentation.",
+  "fact": "Umami, the fifth basic taste, was identified by a Japanese chemist in 1908.",
+  "dishes": [
+   {
+    "name": "Ramen",
+    "wiki": "Ramen",
+    "description": "Wheat noodles in a rich pork, chicken or miso broth"
+   },
+   {
+    "name": "Sushi omakase",
+    "wiki": "Omakase",
+    "description": "Chef's choice of nigiri, served course by course"
+   },
+   {
+    "name": "Katsu curry",
+    "wiki": "Katsu curry",
+    "description": "Breaded cutlet with Japanese curry and rice"
+   },
+   {
+    "name": "Agedashi tofu",
+    "wiki": "Agedashi tofu",
+    "description": "Lightly fried tofu in warm dashi broth",
+    "vegetarian": true
+   },
+   {
+    "name": "Okonomiyaki",
+    "wiki": "Okonomiyaki",
+    "description": "Savory cabbage pancake with sauce and toppings"
+   }
+  ]
+ },
+ {
+  "code": "KR",
+  "name": "South Korea",
+  "flag": "🇰🇷",
+  "cuisine": "Korean",
+  "similar": [
+   "Japanese",
+   "Asian"
+  ],
+  "region": "East Asia",
+  "cuisineWiki": "Korean cuisine",
+  "staples": [
+   "Rice",
+   "Kimchi",
+   "Gochujang",
+   "Sesame"
+  ],
+  "flavors": "Bold, spicy and fermented, with many small side dishes (banchan).",
+  "fact": "Kimchi has hundreds of varieties and is made in huge batches each year (kimjang).",
+  "dishes": [
+   {
+    "name": "Bibimbap",
+    "wiki": "Bibimbap",
+    "description": "Rice bowl with vegetables, egg and gochujang"
+   },
+   {
+    "name": "Korean fried chicken",
+    "wiki": "Korean fried chicken",
+    "description": "Double-fried and glazed in spicy-sweet sauce"
+   },
+   {
+    "name": "Sundubu-jjigae",
+    "wiki": "Sundubu-jjigae",
+    "description": "Soft tofu stew with seafood or pork"
+   },
+   {
+    "name": "Kongguksu",
+    "wiki": "Kongguksu",
+    "description": "Cold noodles in a nutty soy-milk broth",
+    "vegetarian": true
+   },
+   {
+    "name": "Tteokbokki",
+    "wiki": "Tteokbokki",
+    "description": "Chewy rice cakes in spicy-sweet red sauce"
+   }
+  ]
+ },
+ {
+  "code": "IN",
+  "name": "India",
+  "flag": "🇮🇳",
+  "cuisine": "Indian",
+  "similar": [
+   "Pakistani",
+   "Nepalese",
+   "Asian"
+  ],
+  "region": "South Asia",
+  "cuisineWiki": "Indian cuisine",
+  "staples": [
+   "Lentils",
+   "Rice",
+   "Wheat breads",
+   "Spice blends"
+  ],
+  "flavors": "Layered and aromatic from spices like cumin, coriander and turmeric; ranges from mild to very hot.",
+  "fact": "Cuisine varies enormously by region: the north favors breads and dairy, the south rice and coconut.",
+  "dishes": [
+   {
+    "name": "Butter chicken",
+    "wiki": "Butter chicken",
+    "description": "Tandoori chicken in creamy tomato sauce"
+   },
+   {
+    "name": "Masala dosa",
+    "wiki": "Masala dosa",
+    "description": "Crisp fermented crepe with spiced potato",
+    "vegetarian": true
+   },
+   {
+    "name": "Chana masala",
+    "wiki": "Chana masala",
+    "description": "Chickpeas in tangy spiced gravy",
+    "vegetarian": true
+   },
+   {
+    "name": "Biryani",
+    "wiki": "Biryani",
+    "description": "Fragrant spiced rice layered with meat or vegetables"
+   },
+   {
+    "name": "Palak paneer",
+    "wiki": "Palak paneer",
+    "description": "Fresh cheese cubes in spiced spinach gravy",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "TH",
+  "name": "Thailand",
+  "flag": "🇹🇭",
+  "cuisine": "Thai",
+  "similar": [
+   "Vietnamese",
+   "Asian"
+  ],
+  "region": "Southeast Asia",
+  "cuisineWiki": "Thai cuisine",
+  "staples": [
+   "Jasmine rice",
+   "Fish sauce",
+   "Lemongrass",
+   "Chilies"
+  ],
+  "flavors": "Balances sweet, sour, salty, spicy and bitter in every meal.",
+  "fact": "A traditional Thai meal aims to balance all major flavors at once.",
+  "dishes": [
+   {
+    "name": "Pad thai",
+    "wiki": "Pad thai",
+    "description": "Stir-fried rice noodles with tamarind, egg and peanuts"
+   },
+   {
+    "name": "Green curry",
+    "wiki": "Green curry",
+    "description": "Coconut curry with Thai basil and chili"
+   },
+   {
+    "name": "Tom yum",
+    "wiki": "Tom yum",
+    "description": "Hot and sour lemongrass soup"
+   },
+   {
+    "name": "Mango sticky rice",
+    "wiki": "Mango sticky rice",
+    "description": "Sweet coconut sticky rice with ripe mango",
+    "vegetarian": true
+   },
+   {
+    "name": "Massaman curry",
+    "wiki": "Massaman curry",
+    "description": "Mild, rich curry with potato, peanuts and warm spices"
+   }
+  ]
+ },
+ {
+  "code": "VN",
+  "name": "Vietnam",
+  "flag": "🇻🇳",
+  "cuisine": "Vietnamese",
+  "similar": [
+   "Thai",
+   "Asian"
+  ],
+  "region": "Southeast Asia",
+  "cuisineWiki": "Vietnamese cuisine",
+  "staples": [
+   "Rice noodles",
+   "Fresh herbs",
+   "Fish sauce",
+   "Pork and beef"
+  ],
+  "flavors": "Fresh, herbal and light, with a balance of salty, sweet, sour and spicy.",
+  "fact": "Many dishes are served with a plate of fresh herbs and greens to customize at the table.",
+  "dishes": [
+   {
+    "name": "Phở",
+    "wiki": "Phở",
+    "description": "Beef noodle soup with herbs"
+   },
+   {
+    "name": "Bánh mì",
+    "wiki": "Bánh mì",
+    "description": "Baguette sandwich with pork, pickles and cilantro"
+   },
+   {
+    "name": "Bún chả",
+    "wiki": "Bún chả",
+    "description": "Grilled pork with rice noodles and dipping sauce"
+   },
+   {
+    "name": "Gỏi cuốn",
+    "wiki": "Gỏi cuốn",
+    "description": "Fresh rice-paper rolls with herbs, noodles and tofu (vegetarian version)",
+    "vegetarian": true
+   },
+   {
+    "name": "Bánh xèo",
+    "wiki": "Bánh xèo",
+    "description": "Crispy turmeric crepe filled with pork, shrimp and sprouts"
+   }
+  ]
+ },
+ {
+  "code": "CN",
+  "name": "China",
+  "flag": "🇨🇳",
+  "cuisine": "Chinese",
+  "similar": [
+   "Taiwanese",
+   "Asian"
+  ],
+  "region": "East Asia",
+  "cuisineWiki": "Chinese cuisine",
+  "staples": [
+   "Rice",
+   "Noodles",
+   "Soy sauce",
+   "Tofu"
+  ],
+  "flavors": "Varies by region: numbing and spicy in Sichuan, delicate in Jiangsu, sweet and light in Cantonese cooking.",
+  "fact": "Chinese cuisine is often grouped into eight major regional traditions.",
+  "dishes": [
+   {
+    "name": "Mapo tofu",
+    "wiki": "Mapo doufu",
+    "description": "Silky tofu in numbing, spicy Sichuan sauce"
+   },
+   {
+    "name": "Xiaolongbao",
+    "wiki": "Xiaolongbao",
+    "description": "Soup dumplings"
+   },
+   {
+    "name": "Peking duck",
+    "wiki": "Peking duck",
+    "description": "Crisp-skinned duck with pancakes and hoisin"
+   },
+   {
+    "name": "Scallion pancake",
+    "wiki": "Scallion pancake",
+    "description": "Flaky, chewy flatbread layered with scallions",
+    "vegetarian": true
+   },
+   {
+    "name": "Kung Pao chicken",
+    "wiki": "Kung Pao chicken",
+    "description": "Stir-fried chicken with peanuts and dried chilies"
+   }
+  ]
+ },
+ {
+  "code": "ET",
+  "name": "Ethiopia",
+  "flag": "🇪🇹",
+  "cuisine": "Ethiopian",
+  "similar": [
+   "Eritrean",
+   "African"
+  ],
+  "region": "East Africa",
+  "cuisineWiki": "Ethiopian cuisine",
+  "staples": [
+   "Injera",
+   "Berbere spice",
+   "Lentils",
+   "Spiced butter"
+  ],
+  "flavors": "Deep, spicy and tangy; stews are scooped up with sour injera flatbread, usually eaten by hand.",
+  "fact": "Meals are often shared from a single large platter, and feeding someone by hand (gursha) is a sign of affection.",
+  "dishes": [
+   {
+    "name": "Doro wat",
+    "wiki": "Doro wat",
+    "description": "Spicy chicken stew with boiled egg"
+   },
+   {
+    "name": "Injera platter",
+    "wiki": "Injera",
+    "description": "Sour flatbread with assorted stews",
+    "vegetarian": true
+   },
+   {
+    "name": "Kitfo",
+    "wiki": "Kitfo",
+    "description": "Seasoned minced beef with spiced butter"
+   },
+   {
+    "name": "Tibs",
+    "wiki": "Tibs",
+    "description": "Sautéed beef or lamb with onions and peppers"
+   },
+   {
+    "name": "Shiro",
+    "wiki": "Shiro (food)",
+    "description": "Silky stew of ground chickpeas with berbere spice",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "MA",
+  "name": "Morocco",
+  "flag": "🇲🇦",
+  "cuisine": "Moroccan",
+  "similar": [
+   "Middle Eastern",
+   "Mediterranean"
+  ],
+  "region": "North Africa",
+  "cuisineWiki": "Moroccan cuisine",
+  "staples": [
+   "Couscous",
+   "Lamb",
+   "Preserved lemons",
+   "Olives"
+  ],
+  "flavors": "Fragrant and sweet-savory, with cinnamon, saffron, cumin and dried fruit.",
+  "fact": "Tagines are named after the conical clay pot they slow-cook in.",
+  "dishes": [
+   {
+    "name": "Lamb tagine",
+    "wiki": "Tajine",
+    "description": "Slow-cooked lamb with prunes and almonds"
+   },
+   {
+    "name": "Couscous royale",
+    "wiki": "Couscous",
+    "description": "Steamed semolina with vegetables and meats"
+   },
+   {
+    "name": "Pastilla",
+    "wiki": "Pastilla",
+    "description": "Sweet-savory flaky pie with chicken and almonds"
+   },
+   {
+    "name": "Harira",
+    "wiki": "Harira",
+    "description": "Tomato-lentil-chickpea soup, eaten to break the Ramadan fast"
+   },
+   {
+    "name": "Zaalouk",
+    "wiki": "Zaalouk",
+    "description": "Smoky eggplant and tomato salad",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "LB",
+  "name": "Lebanon",
+  "flag": "🇱🇧",
+  "cuisine": "Lebanese",
+  "similar": [
+   "Middle Eastern",
+   "Mediterranean"
+  ],
+  "region": "Middle East",
+  "cuisineWiki": "Lebanese cuisine",
+  "staples": [
+   "Chickpeas",
+   "Olive oil",
+   "Bulgur",
+   "Fresh herbs"
+  ],
+  "flavors": "Fresh, tangy and herb-forward, with lemon, garlic and sumac.",
+  "fact": "Meals often start with a large spread of small shared dishes called mezze.",
+  "dishes": [
+   {
+    "name": "Mezze spread",
+    "wiki": "Meze",
+    "description": "Hummus, baba ghanoush, tabbouleh and more",
+    "vegetarian": true
+   },
+   {
+    "name": "Shish taouk",
+    "wiki": "Shish taouk",
+    "description": "Garlicky grilled chicken skewers"
+   },
+   {
+    "name": "Kibbeh",
+    "wiki": "Kibbeh",
+    "description": "Spiced beef and bulgur croquettes"
+   },
+   {
+    "name": "Falafel",
+    "wiki": "Falafel",
+    "description": "Crisp fried chickpea fritters",
+    "vegetarian": true
+   },
+   {
+    "name": "Fattoush",
+    "wiki": "Fattoush",
+    "description": "Crunchy bread salad with sumac dressing",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "TR",
+  "name": "Turkey",
+  "flag": "🇹🇷",
+  "cuisine": "Turkish",
+  "similar": [
+   "Middle Eastern",
+   "Mediterranean"
+  ],
+  "region": "Eurasia",
+  "cuisineWiki": "Turkish cuisine",
+  "staples": [
+   "Lamb",
+   "Yogurt",
+   "Flatbreads",
+   "Eggplant"
+  ],
+  "flavors": "Hearty and savory with grilled meats, yogurt, herbs and mild spice.",
+  "fact": "Turkish cuisine blends Ottoman, Central Asian, Mediterranean and Balkan influences.",
+  "dishes": [
+   {
+    "name": "Iskender kebab",
+    "wiki": "İskender kebap",
+    "description": "Sliced doner over bread with tomato sauce and yogurt"
+   },
+   {
+    "name": "Lahmacun",
+    "wiki": "Lahmacun",
+    "description": "Thin flatbread with spiced minced meat"
+   },
+   {
+    "name": "Manti",
+    "wiki": "Manti (food)",
+    "description": "Tiny dumplings in garlic yogurt"
+   },
+   {
+    "name": "İmam bayıldı",
+    "wiki": "İmam bayıldı",
+    "description": "Eggplant stuffed with onions, tomatoes and olive oil",
+    "vegetarian": true
+   },
+   {
+    "name": "Baklava",
+    "wiki": "Baklava",
+    "description": "Layered phyllo pastry with nuts and syrup",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "GR",
+  "name": "Greece",
+  "flag": "🇬🇷",
+  "cuisine": "Greek",
+  "similar": [
+   "Turkish",
+   "Mediterranean"
+  ],
+  "region": "Europe",
+  "cuisineWiki": "Greek cuisine",
+  "staples": [
+   "Olive oil",
+   "Feta",
+   "Lamb",
+   "Oregano"
+  ],
+  "flavors": "Fresh, lemony and herby with plenty of olive oil, grilled meats and vegetables.",
+  "fact": "Greece has one of the highest olive oil consumption rates per person in the world.",
+  "dishes": [
+   {
+    "name": "Moussaka",
+    "wiki": "Moussaka",
+    "description": "Layered eggplant, spiced meat and béchamel"
+   },
+   {
+    "name": "Souvlaki",
+    "wiki": "Souvlaki",
+    "description": "Grilled skewers with pita and tzatziki"
+   },
+   {
+    "name": "Spanakopita",
+    "wiki": "Spanakopita",
+    "description": "Spinach and feta in flaky phyllo",
+    "vegetarian": true
+   },
+   {
+    "name": "Gyros",
+    "wiki": "Gyros",
+    "description": "Spit-roasted meat in pita with tomato, onion and tzatziki"
+   },
+   {
+    "name": "Greek salad",
+    "wiki": "Greek salad",
+    "description": "Tomato, cucumber, olives and feta with oregano",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "ES",
+  "name": "Spain",
+  "flag": "🇪🇸",
+  "cuisine": "Spanish",
+  "similar": [
+   "Tapas",
+   "Mediterranean"
+  ],
+  "region": "Europe",
+  "cuisineWiki": "Spanish cuisine",
+  "staples": [
+   "Olive oil",
+   "Rice",
+   "Seafood",
+   "Cured ham"
+  ],
+  "flavors": "Savory and smoky, with garlic, paprika and saffron; built around small shared plates.",
+  "fact": "Tapas culture, eating small plates while socializing, is central to Spanish dining.",
+  "dishes": [
+   {
+    "name": "Paella",
+    "wiki": "Paella",
+    "description": "Saffron rice with seafood or chicken"
+   },
+   {
+    "name": "Patatas bravas",
+    "wiki": "Patatas bravas",
+    "description": "Fried potatoes with spicy tomato sauce",
+    "vegetarian": true
+   },
+   {
+    "name": "Gambas al ajillo",
+    "wiki": "Gambas al ajillo",
+    "description": "Garlic shrimp sizzling in olive oil"
+   },
+   {
+    "name": "Tortilla española",
+    "wiki": "Spanish omelette",
+    "description": "Thick potato and onion omelette",
+    "vegetarian": true
+   },
+   {
+    "name": "Jamón ibérico",
+    "wiki": "Jamón ibérico",
+    "description": "Cured ham from acorn-fed Iberian pigs"
+   }
+  ]
+ },
+ {
+  "code": "FR",
+  "name": "France",
+  "flag": "🇫🇷",
+  "cuisine": "French",
+  "similar": [
+   "Bistro",
+   "European"
+  ],
+  "region": "Europe",
+  "cuisineWiki": "French cuisine",
+  "staples": [
+   "Butter",
+   "Wine",
+   "Bread",
+   "Cheese"
+  ],
+  "flavors": "Rich, refined and technique-driven, from rustic stews to delicate pastries.",
+  "fact": "The French gastronomic meal is recognized by UNESCO as intangible cultural heritage.",
+  "dishes": [
+   {
+    "name": "Coq au vin",
+    "wiki": "Coq au vin",
+    "description": "Chicken braised in red wine"
+   },
+   {
+    "name": "French onion soup",
+    "wiki": "French onion soup",
+    "description": "Caramelized onions, broth and melted cheese"
+   },
+   {
+    "name": "Crêpes",
+    "wiki": "Crêpe",
+    "description": "Thin pancakes, sweet or savory",
+    "vegetarian": true
+   },
+   {
+    "name": "Ratatouille",
+    "wiki": "Ratatouille",
+    "description": "Provençal stewed summer vegetables",
+    "vegetarian": true
+   },
+   {
+    "name": "Boeuf bourguignon",
+    "wiki": "Beef bourguignon",
+    "description": "Beef braised in red wine with mushrooms and onions"
+   }
+  ]
+ },
+ {
+  "code": "BR",
+  "name": "Brazil",
+  "flag": "🇧🇷",
+  "cuisine": "Brazilian",
+  "similar": [
+   "Steakhouse",
+   "Latin American"
+  ],
+  "region": "South America",
+  "cuisineWiki": "Brazilian cuisine",
+  "staples": [
+   "Black beans",
+   "Cassava",
+   "Rice",
+   "Grilled meats"
+  ],
+  "flavors": "Hearty and savory, with Indigenous, African and Portuguese influences.",
+  "fact": "Churrascarias serve grilled meat carved at your table until you signal to stop.",
+  "dishes": [
+   {
+    "name": "Feijoada",
+    "wiki": "Feijoada",
+    "description": "Black bean and pork stew"
+   },
+   {
+    "name": "Picanha",
+    "wiki": "Picanha",
+    "description": "Grilled top sirloin cap"
+   },
+   {
+    "name": "Pão de queijo",
+    "wiki": "Pão de queijo",
+    "description": "Chewy cheese bread",
+    "vegetarian": true
+   },
+   {
+    "name": "Moqueca",
+    "wiki": "Moqueca",
+    "description": "Fish stew with coconut milk, peppers and palm oil"
+   },
+   {
+    "name": "Brigadeiro",
+    "wiki": "Brigadeiro",
+    "description": "Chocolate fudge truffles rolled in sprinkles",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "US",
+  "name": "United States",
+  "flag": "🇺🇸",
+  "cuisine": "American",
+  "similar": [
+   "Burger",
+   "BBQ"
+  ],
+  "region": "North America",
+  "cuisineWiki": "American cuisine",
+  "staples": [
+   "Beef",
+   "Corn",
+   "Wheat",
+   "Dairy"
+  ],
+  "flavors": "Comforting and hearty; a mix of regional styles shaped by immigrant traditions.",
+  "fact": "Regional barbecue styles (Texas, Carolina, Kansas City, Memphis) each have loyal followings.",
+  "dishes": [
+   {
+    "name": "Hamburger",
+    "wiki": "Hamburger",
+    "description": "Grilled beef patty in a bun with cheese and toppings"
+   },
+   {
+    "name": "Smoked brisket",
+    "wiki": "Brisket",
+    "description": "Slow-smoked beef with pickles and white bread"
+   },
+   {
+    "name": "Mac and cheese",
+    "wiki": "Macaroni and cheese",
+    "description": "Baked pasta in a cheese sauce",
+    "vegetarian": true
+   },
+   {
+    "name": "Buffalo wings",
+    "wiki": "Buffalo wing",
+    "description": "Fried chicken wings tossed in spicy butter sauce"
+   },
+   {
+    "name": "Apple pie",
+    "wiki": "Apple pie",
+    "description": "Flaky crust filled with spiced apples",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "NG",
+  "name": "Nigeria",
+  "flag": "🇳🇬",
+  "cuisine": "Nigerian",
+  "similar": [
+   "West African",
+   "African"
+  ],
+  "region": "West Africa",
+  "cuisineWiki": "Nigerian cuisine",
+  "staples": [
+   "Yams",
+   "Rice",
+   "Palm oil",
+   "Peppers"
+  ],
+  "flavors": "Bold, smoky and spicy with peppers, onions and rich stews.",
+  "fact": "Jollof rice is a friendly rivalry across West Africa, especially between Nigeria and Ghana.",
+  "dishes": [
+   {
+    "name": "Jollof rice",
+    "wiki": "Jollof rice",
+    "description": "Smoky tomato-pepper rice"
+   },
+   {
+    "name": "Suya",
+    "wiki": "Suya",
+    "description": "Peanut-spiced grilled beef skewers"
+   },
+   {
+    "name": "Egusi soup",
+    "wiki": "Egusi",
+    "description": "Melon-seed stew with greens and meat"
+   },
+   {
+    "name": "Moin moin",
+    "wiki": "Moin moin",
+    "description": "Steamed bean pudding with peppers and onions",
+    "vegetarian": true
+   },
+   {
+    "name": "Pounded yam",
+    "wiki": "Pounded yam",
+    "description": "Smooth, stretchy yam dough eaten with soup",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "PH",
+  "name": "Philippines",
+  "flag": "🇵🇭",
+  "cuisine": "Filipino",
+  "similar": [
+   "Asian",
+   "Thai"
+  ],
+  "region": "Southeast Asia",
+  "cuisineWiki": "Filipino cuisine",
+  "staples": [
+   "Rice",
+   "Pork",
+   "Vinegar",
+   "Coconut"
+  ],
+  "flavors": "Savory, sour and sweet, with Spanish, Chinese and Malay influences.",
+  "fact": "Filipino meals are often served family-style, with rice as the centerpiece.",
+  "dishes": [
+   {
+    "name": "Chicken adobo",
+    "wiki": "Adobo",
+    "description": "Braised in vinegar, soy and garlic"
+   },
+   {
+    "name": "Sinigang",
+    "wiki": "Sinigang",
+    "description": "Sour tamarind soup with pork or shrimp"
+   },
+   {
+    "name": "Halo-halo",
+    "wiki": "Halo-halo",
+    "description": "Shaved ice dessert with beans, fruit and ube",
+    "vegetarian": true
+   },
+   {
+    "name": "Lumpia",
+    "wiki": "Lumpia",
+    "description": "Crispy fried spring rolls"
+   },
+   {
+    "name": "Pancit",
+    "wiki": "Pancit",
+    "description": "Stir-fried noodles with vegetables and meat"
+   }
+  ]
+ },
+ {
+  "code": "AR",
+  "name": "Argentina",
+  "flag": "🇦🇷",
+  "cuisine": "Argentinian",
+  "similar": [
+   "Steakhouse",
+   "Latin American"
+  ],
+  "region": "South America",
+  "cuisineWiki": "Argentine cuisine",
+  "staples": [
+   "Beef",
+   "Wheat",
+   "Chimichurri",
+   "Dulce de leche"
+  ],
+  "flavors": "Meat-centered and smoky, with herby chimichurri and strong Italian and Spanish influences.",
+  "fact": "Asado, the social barbecue, is practically a national ritual.",
+  "dishes": [
+   {
+    "name": "Asado",
+    "wiki": "Asado",
+    "description": "Slow-grilled beef ribs and cuts over wood coals"
+   },
+   {
+    "name": "Empanadas",
+    "wiki": "Empanada",
+    "description": "Baked or fried pastry turnovers with savory fillings"
+   },
+   {
+    "name": "Milanesa",
+    "wiki": "Milanesa",
+    "description": "Breaded, fried cutlet, often topped with ham and cheese"
+   },
+   {
+    "name": "Provoleta",
+    "wiki": "Provoleta",
+    "description": "Provolone cheese grilled until molten with oregano",
+    "vegetarian": true
+   },
+   {
+    "name": "Alfajores",
+    "wiki": "Alfajor",
+    "description": "Soft cookie sandwiches filled with dulce de leche",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "CU",
+  "name": "Cuba",
+  "flag": "🇨🇺",
+  "cuisine": "Cuban",
+  "similar": [
+   "Caribbean",
+   "Latin American"
+  ],
+  "region": "Caribbean",
+  "cuisineWiki": "Cuban cuisine",
+  "staples": [
+   "Rice and black beans",
+   "Pork",
+   "Plantains",
+   "Citrus-garlic mojo"
+  ],
+  "flavors": "Savory, garlicky and citrusy, blending Spanish, African and Caribbean traditions.",
+  "fact": "The Cuban sandwich was popularized in Florida by Cuban workers.",
+  "dishes": [
+   {
+    "name": "Ropa vieja",
+    "wiki": "Ropa vieja",
+    "description": "Shredded beef stewed with tomatoes and peppers"
+   },
+   {
+    "name": "Cuban sandwich",
+    "wiki": "Cuban sandwich",
+    "description": "Roast pork, ham, Swiss cheese and pickles on pressed bread"
+   },
+   {
+    "name": "Picadillo",
+    "wiki": "Picadillo",
+    "description": "Ground beef with olives, raisins and tomatoes"
+   },
+   {
+    "name": "Tostones",
+    "wiki": "Tostones",
+    "description": "Twice-fried green plantain discs",
+    "vegetarian": true
+   },
+   {
+    "name": "Moros y cristianos",
+    "wiki": "Moros y Cristianos",
+    "description": "Black beans and rice cooked together"
+   }
+  ]
+ },
+ {
+  "code": "JM",
+  "name": "Jamaica",
+  "flag": "🇯🇲",
+  "cuisine": "Jamaican",
+  "similar": [
+   "Caribbean",
+   "African"
+  ],
+  "region": "Caribbean",
+  "cuisineWiki": "Jamaican cuisine",
+  "staples": [
+   "Allspice",
+   "Scotch bonnet",
+   "Rice and peas",
+   "Coconut"
+  ],
+  "flavors": "Fiery, aromatic and smoky, with jerk spices and Scotch bonnet heat.",
+  "fact": "Jerk cooking dates back to the Maroons who settled the island's hills.",
+  "dishes": [
+   {
+    "name": "Jerk chicken",
+    "wiki": "Jerk (cooking)",
+    "description": "Chicken marinated in allspice and chili, smoked over pimento wood"
+   },
+   {
+    "name": "Ackee and saltfish",
+    "wiki": "Ackee and saltfish",
+    "description": "Jamaica's national dish of ackee fruit with salted cod"
+   },
+   {
+    "name": "Curry goat",
+    "wiki": "Curry goat",
+    "description": "Tender goat in a Jamaican-style curry"
+   },
+   {
+    "name": "Rice and peas",
+    "wiki": "Rice and peas",
+    "description": "Rice and kidney beans cooked in coconut milk",
+    "vegetarian": true
+   },
+   {
+    "name": "Jamaican patty",
+    "wiki": "Jamaican patty",
+    "description": "Flaky pastry filled with spiced beef"
+   }
+  ]
+ },
+ {
+  "code": "BO",
+  "name": "Bolivia",
+  "flag": "🇧🇴",
+  "cuisine": "Bolivian",
+  "similar": [
+   "Peruvian",
+   "Latin American"
+  ],
+  "region": "South America",
+  "cuisineWiki": "Bolivian cuisine",
+  "staples": [
+   "Potatoes",
+   "Corn",
+   "Quinoa",
+   "Beef and llama"
+  ],
+  "flavors": "Hearty Andean comfort food with mild chili heat.",
+  "fact": "Bolivia is home to hundreds of potato varieties, including freeze-dried chuño.",
+  "dishes": [
+   {
+    "name": "Salteña",
+    "wiki": "Salteña",
+    "description": "Juicy baked pastry filled with spiced meat stew"
+   },
+   {
+    "name": "Silpancho",
+    "wiki": "Silpancho",
+    "description": "Breaded beef cutlet over rice and potatoes with egg"
+   },
+   {
+    "name": "Pique macho",
+    "wiki": "Pique macho",
+    "description": "Beef and sausage with fries, onions and peppers"
+   },
+   {
+    "name": "Peanut soup",
+    "wiki": "Peanut soup",
+    "description": "Creamy peanut soup with noodles and potatoes"
+   },
+   {
+    "name": "Humita",
+    "wiki": "Humita",
+    "description": "Sweet-savory steamed corn parcels with cheese",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "DE",
+  "name": "Germany",
+  "flag": "🇩🇪",
+  "cuisine": "German",
+  "similar": [
+   "Austrian",
+   "European"
+  ],
+  "region": "Europe",
+  "cuisineWiki": "German cuisine",
+  "staples": [
+   "Potatoes",
+   "Pork",
+   "Bread",
+   "Cabbage"
+  ],
+  "flavors": "Hearty, savory and comforting; known for sausages, bread and beer-hall classics.",
+  "fact": "Germany has over 3,000 kinds of bread.",
+  "dishes": [
+   {
+    "name": "Schnitzel",
+    "wiki": "Schnitzel",
+    "description": "Breaded, pan-fried cutlet"
+   },
+   {
+    "name": "Bratwurst",
+    "wiki": "Bratwurst",
+    "description": "Grilled pork sausage with mustard"
+   },
+   {
+    "name": "Sauerbraten",
+    "wiki": "Sauerbraten",
+    "description": "Marinated pot roast with a sweet-sour gravy"
+   },
+   {
+    "name": "Käsespätzle",
+    "wiki": "Spätzle",
+    "description": "Soft egg noodles baked with melted cheese and onions",
+    "vegetarian": true
+   },
+   {
+    "name": "Pretzel",
+    "wiki": "Pretzel",
+    "description": "Chewy, salt-crusted baked knot",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "AT",
+  "name": "Austria",
+  "flag": "🇦🇹",
+  "cuisine": "Austrian",
+  "similar": [
+   "German",
+   "European"
+  ],
+  "region": "Europe",
+  "cuisineWiki": "Austrian cuisine",
+  "staples": [
+   "Veal and pork",
+   "Potatoes",
+   "Flour",
+   "Apples"
+  ],
+  "flavors": "Rich and rustic, with imperial-era pastries and coffeehouse culture.",
+  "fact": "Vienna's coffeehouse culture is on UNESCO's intangible heritage list.",
+  "dishes": [
+   {
+    "name": "Wiener schnitzel",
+    "wiki": "Wiener schnitzel",
+    "description": "Thin breaded veal cutlet"
+   },
+   {
+    "name": "Tafelspitz",
+    "wiki": "Tafelspitz",
+    "description": "Boiled beef with apple-horseradish sauce"
+   },
+   {
+    "name": "Knödel",
+    "wiki": "Knödel",
+    "description": "Soft bread or potato dumplings",
+    "vegetarian": true
+   },
+   {
+    "name": "Kaiserschmarrn",
+    "wiki": "Kaiserschmarrn",
+    "description": "Fluffy shredded pancake with plum compote",
+    "vegetarian": true
+   },
+   {
+    "name": "Sachertorte",
+    "wiki": "Sachertorte",
+    "description": "Dense chocolate cake with apricot jam",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "BE",
+  "name": "Belgium",
+  "flag": "🇧🇪",
+  "cuisine": "Belgian",
+  "similar": [
+   "French",
+   "European"
+  ],
+  "region": "Europe",
+  "cuisineWiki": "Belgian cuisine",
+  "staples": [
+   "Potatoes",
+   "Mussels",
+   "Beer",
+   "Chocolate"
+  ],
+  "flavors": "Hearty and indulgent, with French technique and Flemish heartiness.",
+  "fact": "Belgium claims to have invented fries, which are traditionally fried twice.",
+  "dishes": [
+   {
+    "name": "Moules-frites",
+    "wiki": "Moules-frites",
+    "description": "Steamed mussels with fries"
+   },
+   {
+    "name": "Waterzooi",
+    "wiki": "Waterzooi",
+    "description": "Creamy Flemish chicken or fish stew"
+   },
+   {
+    "name": "Carbonnade flamande",
+    "wiki": "Carbonade flamande",
+    "description": "Beef braised in Belgian beer"
+   },
+   {
+    "name": "Belgian waffle",
+    "wiki": "Waffle",
+    "description": "Light, crisp waffles with sugar or toppings",
+    "vegetarian": true
+   },
+   {
+    "name": "Frites",
+    "wiki": "French fries",
+    "description": "Twice-fried potatoes with mayonnaise",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "PT",
+  "name": "Portugal",
+  "flag": "🇵🇹",
+  "cuisine": "Portuguese",
+  "similar": [
+   "Spanish",
+   "Mediterranean"
+  ],
+  "region": "Europe",
+  "cuisineWiki": "Portuguese cuisine",
+  "staples": [
+   "Salt cod",
+   "Olive oil",
+   "Seafood",
+   "Piri-piri"
+  ],
+  "flavors": "Simple, seafood-forward and generous with olive oil, garlic and spice.",
+  "fact": "Portuguese cooks claim 365 ways to prepare salt cod.",
+  "dishes": [
+   {
+    "name": "Bacalhau à Brás",
+    "wiki": "Bacalhau à Brás",
+    "description": "Shredded salt cod with fried potatoes, eggs and olives"
+   },
+   {
+    "name": "Francesinha",
+    "wiki": "Francesinha",
+    "description": "Layered sandwich smothered in beer-tomato sauce"
+   },
+   {
+    "name": "Piri-piri chicken",
+    "wiki": "Piri piri",
+    "description": "Grilled chicken with a fiery chili sauce"
+   },
+   {
+    "name": "Bifana",
+    "wiki": "Bifana",
+    "description": "Marinated pork sandwich"
+   },
+   {
+    "name": "Pastel de nata",
+    "wiki": "Pastel de nata",
+    "description": "Flaky custard tart",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "IE",
+  "name": "Ireland",
+  "flag": "🇮🇪",
+  "cuisine": "Irish",
+  "similar": [
+   "European"
+  ],
+  "region": "Europe",
+  "cuisineWiki": "Irish cuisine",
+  "staples": [
+   "Potatoes",
+   "Lamb",
+   "Butter",
+   "Cabbage"
+  ],
+  "flavors": "Comforting and simple, built around potatoes, dairy and slow-cooked stews.",
+  "fact": "Ireland has one of the highest per-capita potato consumptions in Europe.",
+  "dishes": [
+   {
+    "name": "Irish stew",
+    "wiki": "Irish stew",
+    "description": "Slow-cooked lamb with potatoes and onions"
+   },
+   {
+    "name": "Colcannon",
+    "wiki": "Colcannon",
+    "description": "Mashed potatoes with kale or cabbage",
+    "vegetarian": true
+   },
+   {
+    "name": "Boxty",
+    "wiki": "Boxty",
+    "description": "Traditional potato pancakes",
+    "vegetarian": true
+   },
+   {
+    "name": "Fish and chips",
+    "wiki": "Fish and chips",
+    "description": "Battered fried fish with thick-cut chips"
+   },
+   {
+    "name": "Soda bread",
+    "wiki": "Irish soda bread",
+    "description": "Dense quick bread leavened with baking soda",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "HU",
+  "name": "Hungary",
+  "flag": "🇭🇺",
+  "cuisine": "Hungarian",
+  "similar": [
+   "Czech",
+   "European"
+  ],
+  "region": "Europe",
+  "cuisineWiki": "Hungarian cuisine",
+  "staples": [
+   "Paprika",
+   "Pork and beef",
+   "Onions",
+   "Sour cream"
+  ],
+  "flavors": "Warm, rich and paprika-spiced.",
+  "fact": "Hungarian paprika is so central it has its own grading system.",
+  "dishes": [
+   {
+    "name": "Goulash",
+    "wiki": "Goulash",
+    "description": "Paprika-spiced beef and vegetable stew"
+   },
+   {
+    "name": "Chicken paprikash",
+    "wiki": "Chicken paprikash",
+    "description": "Chicken in creamy paprika sauce with dumplings"
+   },
+   {
+    "name": "Lángos",
+    "wiki": "Lángos",
+    "description": "Deep-fried flatbread with sour cream and cheese",
+    "vegetarian": true
+   },
+   {
+    "name": "Halászlé",
+    "wiki": "Halászlé",
+    "description": "Spicy fisherman's soup"
+   },
+   {
+    "name": "Dobos torte",
+    "wiki": "Dobos torte",
+    "description": "Layered sponge cake with caramel top",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "CZ",
+  "name": "Czech Republic",
+  "flag": "🇨🇿",
+  "cuisine": "Czech",
+  "similar": [
+   "Hungarian",
+   "European"
+  ],
+  "region": "Europe",
+  "cuisineWiki": "Czech cuisine",
+  "staples": [
+   "Pork",
+   "Dumplings",
+   "Cabbage",
+   "Beer"
+  ],
+  "flavors": "Hearty, savory and beer-friendly.",
+  "fact": "Czechs drink more beer per person than any other country.",
+  "dishes": [
+   {
+    "name": "Svíčková",
+    "wiki": "Svíčková",
+    "description": "Marinated beef in creamy vegetable sauce with dumplings"
+   },
+   {
+    "name": "Vepřo knedlo zelo",
+    "wiki": "Vepřo knedlo zelo",
+    "description": "Roast pork with dumplings and sauerkraut"
+   },
+   {
+    "name": "Smažený sýr",
+    "wiki": "Smažený sýr",
+    "description": "Deep-fried breaded cheese with tartar sauce",
+    "vegetarian": true
+   },
+   {
+    "name": "Česnečka",
+    "wiki": "Česnečka",
+    "description": "Garlic soup with croutons"
+   },
+   {
+    "name": "Trdelník",
+    "wiki": "Trdelník",
+    "description": "Sweet pastry grilled on a spit, rolled in sugar",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "HR",
+  "name": "Croatia",
+  "flag": "🇭🇷",
+  "cuisine": "Croatian",
+  "similar": [
+   "Italian",
+   "Mediterranean"
+  ],
+  "region": "Europe",
+  "cuisineWiki": "Croatian cuisine",
+  "staples": [
+   "Seafood",
+   "Olive oil",
+   "Cured meats",
+   "Cheese"
+  ],
+  "flavors": "Coastal Croatia is Mediterranean and seafood-rich; the interior is hearty and meat-based.",
+  "fact": "Istria is famed for truffles and olive oil.",
+  "dishes": [
+   {
+    "name": "Ćevapi",
+    "wiki": "Ćevapi",
+    "description": "Grilled minced-meat sausages with flatbread and onion"
+   },
+   {
+    "name": "Crni rižot",
+    "wiki": "Risotto",
+    "description": "Black risotto made with cuttlefish ink"
+   },
+   {
+    "name": "Pašticada",
+    "wiki": "Pašticada",
+    "description": "Slow-braised beef in a sweet-sour sauce with gnocchi"
+   },
+   {
+    "name": "Štrukli",
+    "wiki": "Štrukli",
+    "description": "Baked or boiled cheese-filled dough",
+    "vegetarian": true
+   },
+   {
+    "name": "Soparnik",
+    "wiki": "Soparnik",
+    "description": "Thin pie filled with Swiss chard and olive oil",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "SE",
+  "name": "Sweden",
+  "flag": "🇸🇪",
+  "cuisine": "Swedish",
+  "similar": [
+   "Danish",
+   "European"
+  ],
+  "region": "Europe",
+  "cuisineWiki": "Swedish cuisine",
+  "staples": [
+   "Potatoes",
+   "Fish",
+   "Berries",
+   "Rye"
+  ],
+  "flavors": "Mild, balanced and subtly sweet, with pickled and smoked flavors.",
+  "fact": "Fika, a coffee-and-pastry break, is a national institution.",
+  "dishes": [
+   {
+    "name": "Swedish meatballs",
+    "wiki": "Swedish meatballs",
+    "description": "Meatballs in cream sauce with lingonberry jam"
+   },
+   {
+    "name": "Gravlax",
+    "wiki": "Gravlax",
+    "description": "Dill-cured salmon"
+   },
+   {
+    "name": "Raggmunk",
+    "wiki": "Raggmunk",
+    "description": "Crispy potato pancakes",
+    "vegetarian": true
+   },
+   {
+    "name": "Jansson's temptation",
+    "wiki": "Jansson's temptation",
+    "description": "Baked potatoes with anchovy-like sprats and cream"
+   },
+   {
+    "name": "Kanelbulle",
+    "wiki": "Cinnamon roll",
+    "description": "Swedish cinnamon buns",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "DK",
+  "name": "Denmark",
+  "flag": "🇩🇰",
+  "cuisine": "Danish",
+  "similar": [
+   "Swedish",
+   "European"
+  ],
+  "region": "Europe",
+  "cuisineWiki": "Danish cuisine",
+  "staples": [
+   "Rye bread",
+   "Pork",
+   "Herring",
+   "Butter"
+  ],
+  "flavors": "Simple, fresh and balanced, with open sandwiches and pastries.",
+  "fact": "Denmark's 'hygge' feeling is closely tied to food and gathering.",
+  "dishes": [
+   {
+    "name": "Smørrebrød",
+    "wiki": "Smørrebrød",
+    "description": "Open-faced rye sandwich with toppings"
+   },
+   {
+    "name": "Frikadeller",
+    "wiki": "Frikadeller",
+    "description": "Pan-fried pork and veal meatballs"
+   },
+   {
+    "name": "Stegt flæsk",
+    "wiki": "Stegt flæsk",
+    "description": "Crispy pork belly with parsley sauce"
+   },
+   {
+    "name": "Rugbrød",
+    "wiki": "Rugbrød",
+    "description": "Dense, dark rye bread",
+    "vegetarian": true
+   },
+   {
+    "name": "Danish pastry",
+    "wiki": "Danish pastry",
+    "description": "Buttery laminated pastry with fillings",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "RU",
+  "name": "Russia",
+  "flag": "🇷🇺",
+  "cuisine": "Russian",
+  "similar": [
+   "Ukrainian",
+   "European"
+  ],
+  "region": "Eastern Europe",
+  "cuisineWiki": "Russian cuisine",
+  "staples": [
+   "Rye bread",
+   "Cabbage",
+   "Potatoes",
+   "Sour cream"
+  ],
+  "flavors": "Hearty, comforting and warming, built for cold winters.",
+  "fact": "Russian meals traditionally begin with zakuski, a spread of small appetizers.",
+  "dishes": [
+   {
+    "name": "Pelmeni",
+    "wiki": "Pelmeni",
+    "description": "Small meat dumplings, often with sour cream"
+   },
+   {
+    "name": "Beef stroganoff",
+    "wiki": "Beef Stroganoff",
+    "description": "Beef in a creamy sour-cream sauce"
+   },
+   {
+    "name": "Borscht",
+    "wiki": "Borscht",
+    "description": "Beet and cabbage soup"
+   },
+   {
+    "name": "Blini",
+    "wiki": "Blini",
+    "description": "Thin pancakes with butter, jam or caviar",
+    "vegetarian": true
+   },
+   {
+    "name": "Pirozhki",
+    "wiki": "Pirozhki",
+    "description": "Baked or fried stuffed buns"
+   }
+  ]
+ },
+ {
+  "code": "UA",
+  "name": "Ukraine",
+  "flag": "🇺🇦",
+  "cuisine": "Ukrainian",
+  "similar": [
+   "Russian",
+   "European"
+  ],
+  "region": "Eastern Europe",
+  "cuisineWiki": "Ukrainian cuisine",
+  "staples": [
+   "Beets",
+   "Potatoes",
+   "Wheat",
+   "Sour cream"
+  ],
+  "flavors": "Hearty and homey, with lots of dumplings, soups and sour cream.",
+  "fact": "Borscht was added to UNESCO's heritage list as a Ukrainian tradition in 2022.",
+  "dishes": [
+   {
+    "name": "Borscht",
+    "wiki": "Borscht",
+    "description": "Beet soup with cabbage and meat"
+   },
+   {
+    "name": "Varenyky",
+    "wiki": "Varenyky",
+    "description": "Dumplings filled with potato, cheese or cherries",
+    "vegetarian": true
+   },
+   {
+    "name": "Chicken Kyiv",
+    "wiki": "Chicken Kiev",
+    "description": "Breaded chicken breast with garlic-herb butter"
+   },
+   {
+    "name": "Holubtsi",
+    "wiki": "Cabbage roll",
+    "description": "Cabbage rolls stuffed with rice and meat"
+   },
+   {
+    "name": "Deruny",
+    "wiki": "Potato pancake",
+    "description": "Crispy potato pancakes with sour cream",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "GE",
+  "name": "Georgia",
+  "flag": "🇬🇪",
+  "cuisine": "Georgian",
+  "similar": [
+   "Turkish",
+   "European"
+  ],
+  "region": "Caucasus",
+  "cuisineWiki": "Georgian cuisine",
+  "staples": [
+   "Walnuts",
+   "Cheese",
+   "Cilantro",
+   "Pomegranate"
+  ],
+  "flavors": "Rich, herbal and walnut-heavy, with plenty of bread and cheese.",
+  "fact": "Georgian winemaking dates back about 8,000 years.",
+  "dishes": [
+   {
+    "name": "Khachapuri",
+    "wiki": "Khachapuri",
+    "description": "Cheese-filled bread, often topped with egg",
+    "vegetarian": true
+   },
+   {
+    "name": "Khinkali",
+    "wiki": "Khinkali",
+    "description": "Juicy dumplings eaten by hand"
+   },
+   {
+    "name": "Lobio",
+    "wiki": "Lobio",
+    "description": "Spiced kidney bean stew",
+    "vegetarian": true
+   },
+   {
+    "name": "Satsivi",
+    "wiki": "Satsivi",
+    "description": "Chicken in walnut sauce"
+   },
+   {
+    "name": "Churchkhela",
+    "wiki": "Churchkhela",
+    "description": "Walnuts coated in thickened grape juice",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "IR",
+  "name": "Iran",
+  "flag": "🇮🇷",
+  "cuisine": "Persian",
+  "similar": [
+   "Middle Eastern",
+   "Mediterranean"
+  ],
+  "region": "Middle East",
+  "cuisineWiki": "Iranian cuisine",
+  "staples": [
+   "Rice",
+   "Saffron",
+   "Herbs",
+   "Pomegranate"
+  ],
+  "flavors": "Fragrant and balanced, mixing sweet and sour with fresh herbs and saffron.",
+  "fact": "Crispy rice from the bottom of the pot, tahdig, is the most prized part.",
+  "dishes": [
+   {
+    "name": "Chelo kebab",
+    "wiki": "Chelow kabab",
+    "description": "Grilled minced or skewered meat with saffron rice"
+   },
+   {
+    "name": "Ghormeh sabzi",
+    "wiki": "Ghormeh sabzi",
+    "description": "Herb and kidney bean stew with lamb"
+   },
+   {
+    "name": "Fesenjān",
+    "wiki": "Fesenjān",
+    "description": "Chicken in walnut-pomegranate sauce"
+   },
+   {
+    "name": "Tahdig",
+    "wiki": "Tahdig",
+    "description": "Golden crispy saffron rice crust",
+    "vegetarian": true
+   },
+   {
+    "name": "Kuku sabzi",
+    "wiki": "Kuku (food)",
+    "description": "Herb-packed baked omelette",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "AF",
+  "name": "Afghanistan",
+  "flag": "🇦🇫",
+  "cuisine": "Afghan",
+  "similar": [
+   "Pakistani",
+   "Middle Eastern"
+  ],
+  "region": "Central Asia",
+  "cuisineWiki": "Afghan cuisine",
+  "staples": [
+   "Rice",
+   "Naan",
+   "Lamb",
+   "Yogurt"
+  ],
+  "flavors": "Gently spiced, rice-focused, with fragrant herbs and dried fruit.",
+  "fact": "Afghan bread (naan) is baked fresh daily and served with almost every meal.",
+  "dishes": [
+   {
+    "name": "Kabuli pulao",
+    "wiki": "Kabuli pulao",
+    "description": "Spiced rice with lamb, carrots and raisins"
+   },
+   {
+    "name": "Mantu",
+    "wiki": "Mantu (food)",
+    "description": "Steamed dumplings with meat and yogurt sauce"
+   },
+   {
+    "name": "Chapli kebab",
+    "wiki": "Chapli kebab",
+    "description": "Spiced flat minced-meat patties"
+   },
+   {
+    "name": "Bolani",
+    "wiki": "Bolani",
+    "description": "Crisp flatbread stuffed with potato or leek",
+    "vegetarian": true
+   },
+   {
+    "name": "Ashak",
+    "wiki": "Ashak",
+    "description": "Leek-filled dumplings with yogurt and mint",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "SY",
+  "name": "Syria",
+  "flag": "🇸🇾",
+  "cuisine": "Syrian",
+  "similar": [
+   "Lebanese",
+   "Middle Eastern"
+  ],
+  "region": "Middle East",
+  "cuisineWiki": "Syrian cuisine",
+  "staples": [
+   "Bulgur",
+   "Lamb",
+   "Olive oil",
+   "Pomegranate molasses"
+  ],
+  "flavors": "Bright, tangy and layered with nuts and spices.",
+  "fact": "Aleppo is considered one of the Arab world's great food cities.",
+  "dishes": [
+   {
+    "name": "Shawarma",
+    "wiki": "Shawarma",
+    "description": "Spit-roasted meat in flatbread with garlic sauce"
+   },
+   {
+    "name": "Kibbeh",
+    "wiki": "Kibbeh",
+    "description": "Spiced beef and bulgur croquettes"
+   },
+   {
+    "name": "Maqluba",
+    "wiki": "Maqluba",
+    "description": "Upside-down rice, vegetables and meat"
+   },
+   {
+    "name": "Muhammara",
+    "wiki": "Muhammara",
+    "description": "Roasted red pepper and walnut dip",
+    "vegetarian": true
+   },
+   {
+    "name": "Fattoush",
+    "wiki": "Fattoush",
+    "description": "Crunchy bread salad with sumac dressing",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "PK",
+  "name": "Pakistan",
+  "flag": "🇵🇰",
+  "cuisine": "Pakistani",
+  "similar": [
+   "Indian",
+   "Asian"
+  ],
+  "region": "South Asia",
+  "cuisineWiki": "Pakistani cuisine",
+  "staples": [
+   "Wheat flatbread",
+   "Lentils",
+   "Lamb",
+   "Ghee"
+  ],
+  "flavors": "Rich, robust and strongly spiced, especially in meat dishes.",
+  "fact": "Karachi and Lahore are known for legendary street-food scenes.",
+  "dishes": [
+   {
+    "name": "Biryani",
+    "wiki": "Biryani",
+    "description": "Fragrant layered rice with meat and spices"
+   },
+   {
+    "name": "Nihari",
+    "wiki": "Nihari",
+    "description": "Slow-cooked beef or lamb stew"
+   },
+   {
+    "name": "Seekh kebab",
+    "wiki": "Seekh kebab",
+    "description": "Spiced minced-meat skewers"
+   },
+   {
+    "name": "Daal",
+    "wiki": "Dal",
+    "description": "Spiced lentils with tarka",
+    "vegetarian": true
+   },
+   {
+    "name": "Samosa",
+    "wiki": "Samosa",
+    "description": "Fried pastry with spiced potato filling",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "NP",
+  "name": "Nepal",
+  "flag": "🇳🇵",
+  "cuisine": "Nepalese",
+  "similar": [
+   "Indian",
+   "Asian"
+  ],
+  "region": "South Asia",
+  "cuisineWiki": "Nepalese cuisine",
+  "staples": [
+   "Rice",
+   "Lentils",
+   "Ginger and garlic",
+   "Timur pepper"
+  ],
+  "flavors": "Mildly spiced, earthy and nourishing, with Tibetan and Indian influences.",
+  "fact": "Dal bhat is eaten twice a day in many Nepali homes.",
+  "dishes": [
+   {
+    "name": "Momo",
+    "wiki": "Momo (food)",
+    "description": "Steamed dumplings with spicy dipping sauce"
+   },
+   {
+    "name": "Dal bhat",
+    "wiki": "Dal bhat",
+    "description": "Lentil soup, rice, vegetables and pickles",
+    "vegetarian": true
+   },
+   {
+    "name": "Thukpa",
+    "wiki": "Thukpa",
+    "description": "Himalayan noodle soup"
+   },
+   {
+    "name": "Sekuwa",
+    "wiki": "Sekuwa",
+    "description": "Spiced charcoal-grilled meat"
+   },
+   {
+    "name": "Sel roti",
+    "wiki": "Sel roti",
+    "description": "Ring-shaped fried rice bread",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "ID",
+  "name": "Indonesia",
+  "flag": "🇮🇩",
+  "cuisine": "Indonesian",
+  "similar": [
+   "Malaysian",
+   "Asian"
+  ],
+  "region": "Southeast Asia",
+  "cuisineWiki": "Indonesian cuisine",
+  "staples": [
+   "Rice",
+   "Coconut",
+   "Chilies",
+   "Peanuts"
+  ],
+  "flavors": "Sweet, savory and spicy, with deep spice pastes (bumbu).",
+  "fact": "Indonesia spans over 17,000 islands, each with its own specialties.",
+  "dishes": [
+   {
+    "name": "Nasi goreng",
+    "wiki": "Nasi goreng",
+    "description": "Fried rice with sweet soy sauce and egg"
+   },
+   {
+    "name": "Rendang",
+    "wiki": "Rendang",
+    "description": "Slow-cooked beef in coconut and spices"
+   },
+   {
+    "name": "Satay",
+    "wiki": "Satay",
+    "description": "Grilled skewers with peanut sauce"
+   },
+   {
+    "name": "Soto",
+    "wiki": "Soto (food)",
+    "description": "Fragrant turmeric-based soup"
+   },
+   {
+    "name": "Gado-gado",
+    "wiki": "Gado-gado",
+    "description": "Vegetable salad with peanut sauce",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "MY",
+  "name": "Malaysia",
+  "flag": "🇲🇾",
+  "cuisine": "Malaysian",
+  "similar": [
+   "Indonesian",
+   "Asian"
+  ],
+  "region": "Southeast Asia",
+  "cuisineWiki": "Malaysian cuisine",
+  "staples": [
+   "Rice",
+   "Coconut milk",
+   "Sambal",
+   "Noodles"
+  ],
+  "flavors": "A blend of Malay, Chinese and Indian flavors, sweet, spicy and aromatic.",
+  "fact": "Malaysian street food is a mix of three major cultures sharing one table.",
+  "dishes": [
+   {
+    "name": "Nasi lemak",
+    "wiki": "Nasi lemak",
+    "description": "Coconut rice with sambal, anchovies, peanuts and egg"
+   },
+   {
+    "name": "Laksa",
+    "wiki": "Laksa",
+    "description": "Spicy noodle soup in coconut or tamarind broth"
+   },
+   {
+    "name": "Char kway teow",
+    "wiki": "Char kway teow",
+    "description": "Wok-fried flat noodles with shrimp and egg"
+   },
+   {
+    "name": "Hainanese chicken rice",
+    "wiki": "Hainanese chicken rice",
+    "description": "Poached chicken with fragrant rice"
+   },
+   {
+    "name": "Roti canai",
+    "wiki": "Roti canai",
+    "description": "Flaky flatbread served with dal or curry",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "TW",
+  "name": "Taiwan",
+  "flag": "🇹🇼",
+  "cuisine": "Taiwanese",
+  "similar": [
+   "Chinese",
+   "Asian"
+  ],
+  "region": "East Asia",
+  "cuisineWiki": "Taiwanese cuisine",
+  "staples": [
+   "Rice",
+   "Pork",
+   "Soy sauce",
+   "Tea"
+  ],
+  "flavors": "Savory, comforting and often sweet-salty, famous for night-market snacks.",
+  "fact": "Taiwan is the birthplace of bubble tea.",
+  "dishes": [
+   {
+    "name": "Beef noodle soup",
+    "wiki": "Beef noodle soup",
+    "description": "Rich braised beef and noodles in broth"
+   },
+   {
+    "name": "Gua bao",
+    "wiki": "Gua bao",
+    "description": "Steamed bun with braised pork belly and peanuts"
+   },
+   {
+    "name": "Lu rou fan",
+    "wiki": "Lu rou fan",
+    "description": "Braised pork over rice"
+   },
+   {
+    "name": "Stinky tofu",
+    "wiki": "Stinky tofu",
+    "description": "Fermented tofu, crispy outside and soft inside",
+    "vegetarian": true
+   },
+   {
+    "name": "Bubble tea",
+    "wiki": "Bubble tea",
+    "description": "Milk tea with chewy tapioca pearls",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "UZ",
+  "name": "Uzbekistan",
+  "flag": "🇺🇿",
+  "cuisine": "Uzbek",
+  "similar": [
+   "Afghan",
+   "Turkish"
+  ],
+  "region": "Central Asia",
+  "cuisineWiki": "Uzbek cuisine",
+  "staples": [
+   "Rice",
+   "Lamb",
+   "Carrots",
+   "Flatbread"
+  ],
+  "flavors": "Hearty, savory and lightly spiced, with a love of rice, noodles and bread.",
+  "fact": "Plov, the national dish, is often cooked in huge cauldrons for celebrations.",
+  "dishes": [
+   {
+    "name": "Plov",
+    "wiki": "Pilaf",
+    "description": "Rice with lamb, carrots and cumin"
+   },
+   {
+    "name": "Samsa",
+    "wiki": "Samsa (food)",
+    "description": "Baked pastry with spiced meat and onions"
+   },
+   {
+    "name": "Lagman",
+    "wiki": "Laghman (food)",
+    "description": "Hand-pulled noodles in meat and vegetable sauce"
+   },
+   {
+    "name": "Shashlik",
+    "wiki": "Shashlik",
+    "description": "Marinated meat skewers grilled over charcoal"
+   },
+   {
+    "name": "Non",
+    "wiki": "Lepyoshka",
+    "description": "Round, patterned tandoor-baked bread",
+    "vegetarian": true
+   }
+  ]
+ }
+]

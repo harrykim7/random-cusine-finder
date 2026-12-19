@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Random Cuisine: Results</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="results">
+  <div id="map" aria-label="Map of nearby restaurants"></div>
+  <aside id="sidebar">
+    <div class="topbar">
+      <a href="index.html" class="back">← Change location</a>
+      <button id="again">🎲 Spin again</button>
+    </div>
+    <header id="head"></header>
+    <section id="facts"></section>
+    <section>
+      <h3>🍽️ What to order</h3>
+      <div id="dishes"></div>
+    </section>
+    <section>
+      <h3>📍 Nearby restaurants</h3>
+      <p id="notice"></p>
+      <ul id="places"></ul>
+    </section>
+  </aside>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="results.js"></script>
+</body>
+</html>
