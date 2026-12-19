@@ -1,4 +1,4 @@
-import { addBasemap, hydrateIcons, icons, rollDice } from "./ui.js";
+import { addBasemap, hydrateIcons, icons, rollDice, radiusControl, getRadius } from "./ui.js";
 
 const $ = (id) => document.getElementById(id);
 hydrateIcons();
@@ -204,17 +204,30 @@ function renderResult(res) {
   map.fitBounds(bounds, { padding: [48, 48], maxZoom: 15 });
 }
 
-notice.className = "notice is-loading";
-notice.innerHTML = '<span class="spinner" aria-hidden="true"></span>Finding restaurants near you…';
-try {
-  const order = [country.cuisine, ...country.similar];
-  const r = await fetch(`/api/restaurants?lat=${lat}&lng=${lng}&cuisines=${encodeURIComponent(order.join(","))}`);
-  if (!r.ok) throw new Error((await r.json()).error || "Search failed");
-  renderResult(await r.json());
-} catch {
-  notice.className = "notice is-fallback";
-  notice.textContent = "Restaurant search is unavailable right now. Please try again in a moment.";
+let searchSeq = 0;
+async function runSearch() {
+  const mine = ++searchSeq;
+  markers.forEach((m) => map.removeLayer(m));
+  markers.length = 0; rows.length = 0; activeIdx = -1;
+  $("places").replaceChildren();
+  $("place-count").textContent = "";
+  notice.className = "notice is-loading";
+  notice.innerHTML = '<span class="spinner" aria-hidden="true"></span>Finding restaurants near you…';
+  try {
+    const order = [country.cuisine, ...country.similar];
+    const qs = new URLSearchParams({ lat, lng, radiusKm: getRadius(), cuisines: order.join(",") });
+    const r = await fetch("/api/restaurants?" + qs);
+    if (!r.ok) throw new Error((await r.json()).error || "Search failed");
+    const res = await r.json();
+    if (mine === searchSeq) renderResult(res);
+  } catch {
+    if (mine !== searchSeq) return;
+    notice.className = "notice is-fallback";
+    notice.textContent = "Restaurant search is unavailable right now. Please try again in a moment.";
+  }
 }
+radiusControl($("radius-results"), runSearch);
+runSearch();
 
 // ---- Resizable sidebar ----
 {

@@ -1,7 +1,8 @@
-import { addBasemap, hydrateIcons, icons, rollDice, wait } from "./ui.js";
+import { addBasemap, hydrateIcons, icons, rollDice, wait, radiusControl } from "./ui.js";
 
 const $ = (id) => document.getElementById(id);
 hydrateIcons();
+radiusControl(document.getElementById("radius-home"));
 
 const countries = await fetch("data/countries.json").then((r) => r.json());
 $("country-count").textContent = `${countries.length} countries`;
