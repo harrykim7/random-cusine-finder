@@ -39,12 +39,24 @@ if (loc) setLoc(loc.lat, loc.lng, loc.label, { fly: false });
 map.on("click", async (e) => {
   const { lat, lng } = e.latlng;
   setLoc(lat, lng, "Dropped pin", { fly: false });
+  pin.bindPopup("Finding place…", { closeButton: false, className: "place-popup", offset: [0, -6] }).openPopup();
   try {
-    const r = await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=14&lat=${lat}&lon=${lng}`).then((r) => r.json());
-    const a = r.address || {};
-    const name = [a.neighbourhood || a.suburb, a.city || a.town || a.village || a.county, a.country].filter(Boolean).join(", ");
-    if (name && loc.lat === lat) setLoc(lat, lng, name, { fly: false });
-  } catch {}
+    const qs = new URLSearchParams({ lat: lat.toFixed(5), lon: lng.toFixed(5), lang: "en" });
+    const f = (await fetch("https://photon.komoot.io/reverse?" + qs).then((r) => r.json())).features?.[0];
+    const p = f?.properties ?? {};
+    const parts = [p.district || p.locality, p.city || p.county || (p.type === "city" ? p.name : null), p.country];
+    const name = [...new Set(parts.filter(Boolean))].join(", ");
+    if (loc.lat !== lat) return; // a newer click or search replaced this pin
+    if (name) {
+      setLoc(lat, lng, name, { fly: false });
+      input.value = name; // keep the search box and the pin in agreement
+      pin.setPopupContent(name);
+    } else {
+      pin.setPopupContent("Unknown place");
+    }
+  } catch {
+    if (loc.lat === lat) pin.setPopupContent("Couldn't look up this place");
+  }
 });
 
 // ---- Autocomplete ----
@@ -74,6 +86,7 @@ function choose(i) {
   const r = results[i]; if (!r) return;
   input.value = r.primary;
   setLoc(r.lat, r.lng, [r.primary, r.country].filter(Boolean).join(", "));
+  pin.closePopup();
   closeList();
   input.blur();
 }
@@ -119,7 +132,7 @@ input.addEventListener("blur", closeList);
 $("use-gps").addEventListener("click", () => {
   setStatus("Finding you…");
   navigator.geolocation?.getCurrentPosition(
-    (p) => { input.value = ""; setLoc(p.coords.latitude, p.coords.longitude, "Your current location"); },
+    (p) => { input.value = ""; setLoc(p.coords.latitude, p.coords.longitude, "Your current location"); pin.closePopup(); },
     () => setStatus("Location unavailable. Search or drop a pin instead.", "warning")
   );
 });

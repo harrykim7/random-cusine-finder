@@ -238,6 +238,7 @@ button { font: inherit; color: inherit; }
 
 .leaflet-container a.text-link { color: var(--ink); }
 .leaflet-container a.text-link:hover { color: var(--accent); }
+.place-popup .leaflet-popup-content { margin: var(--space-2) var(--space-3); min-width: 0; font-weight: 500; white-space: nowrap; }
 .popup-name { font-weight: 600; font-size: var(--text-base); margin-bottom: 2px; }
 .popup-meta { color: var(--ink-3); margin-bottom: var(--space-3); }
 
