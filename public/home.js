@@ -1,8 +1,8 @@
-import { addBasemap, hydrateIcons, icons, rollDice, wait, radiusControl } from "./ui.js";
+import { addBasemap, hydrateIcons, icons, rollDice, wait, radiusControl, getRadius } from "./ui.js";
 
 const $ = (id) => document.getElementById(id);
 hydrateIcons();
-radiusControl(document.getElementById("radius-home"));
+radiusControl(document.getElementById("radius-home"), () => refreshInventory());
 
 const countries = await fetch("data/countries.json").then((r) => r.json());
 $("country-count").textContent = `${countries.length} countries`;
@@ -32,10 +32,10 @@ function setLoc(lat, lng, label, { fly = true } = {}) {
   if (pin) pin.setLatLng([lat, lng]); else pin = L.marker([lat, lng], { icon: youIcon }).addTo(map);
   if (fly) map.flyTo([lat, lng], Math.max(map.getZoom(), 12), { duration: 0.8 });
   setStatus(label, "set");
+  refreshInventory();
   if (pendingSpin && label !== "Dropped pin") { pendingSpin = false; spin(preselect); }
 }
 let pendingSpin = false;
-if (loc) setLoc(loc.lat, loc.lng, loc.label, { fly: false });
 
 map.on("click", async (e) => {
   const { lat, lng } = e.latlng;
@@ -138,6 +138,49 @@ $("use-gps").addEventListener("click", () => {
   );
 });
 
+// ---- Local cuisine inventory ----
+// One cached server request lists which cuisines exist near the chosen location.
+let nearby = null; // Set of cuisine names present nearby, or null if unknown
+let invTimer = 0, invSeq = 0;
+const guaranteed = $("guaranteed");
+guaranteed.checked = localStorage.getItem("guaranteed") === "1";
+guaranteed.addEventListener("change", () => localStorage.setItem("guaranteed", guaranteed.checked ? "1" : "0"));
+
+/** Countries whose own cuisine, or their first fallback, has a place nearby. */
+function guaranteedPool() {
+  return countries.filter((c) => nearby.has(c.cuisine) || (c.similar[0] && nearby.has(c.similar[0])));
+}
+
+function refreshInventory() {
+  clearTimeout(invTimer);
+  if (!loc) return;
+  invTimer = setTimeout(async () => {
+    const mine = ++invSeq, box = $("inventory"), count = $("inventory-count");
+    const km = getRadius();
+    box.hidden = false;
+    box.classList.add("is-loading");
+    count.textContent = `Checking what's within ${km} km…`;
+    try {
+      const qs = new URLSearchParams({ lat: loc.lat, lng: loc.lng, radiusKm: km });
+      const inv = await fetch("/api/inventory?" + qs).then((r) => r.json());
+      if (mine !== invSeq) return;
+      if (!inv.available) { box.hidden = true; nearby = null; return; }
+      nearby = new Set(inv.cuisines);
+      const exact = countries.filter((c) => nearby.has(c.cuisine)).length;
+      const pool = guaranteedPool().length;
+      count.innerHTML = "";
+      const strong = document.createElement("strong");
+      strong.textContent = `${exact} of ${countries.length}`;
+      count.append(strong, ` cuisines have a restaurant within ${km} km.`);
+      guaranteed.disabled = pool === 0;
+      guaranteed.closest(".switch").title = `${pool} countries have their cuisine or its closest match nearby`;
+      box.classList.remove("is-loading");
+    } catch {
+      if (mine === invSeq) { box.hidden = true; nearby = null; }
+    }
+  }, 250);
+}
+
 // ---- Spin ----
 const spinBtn = $("spin"), reveal = $("reveal");
 
@@ -157,7 +200,9 @@ async function spin(forced = null) {
   spinBtn.disabled = true;
   reveal.classList.remove("settled");
 
-  const pool = countries.filter((c) => c.code !== localStorage.getItem("last"));
+  let base = countries;
+  if (guaranteed.checked && nearby && !guaranteed.disabled) base = guaranteedPool();
+  const pool = base.length > 1 ? base.filter((c) => c.code !== localStorage.getItem("last")) : base;
   const pick = forced ?? pool[Math.floor(Math.random() * pool.length)];
 
   // Slot-machine shuffle that decelerates, running alongside the dice roll.
@@ -176,6 +221,9 @@ async function spin(forced = null) {
   location.href = "results.html?country=" + pick.code; // location stays in localStorage, not the URL
 }
 spinBtn.addEventListener("click", () => spin());
+
+// Restore the saved location (done last, once everything setLoc touches exists).
+if (loc) setLoc(loc.lat, loc.lng, loc.label, { fly: false });
 
 if (preselect) {
   if (loc) spin(preselect);
