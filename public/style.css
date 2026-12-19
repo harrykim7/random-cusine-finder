@@ -333,13 +333,35 @@ button { font: inherit; color: inherit; }
 .results-map { flex: 1; min-width: 0; height: 100%; }
 
 .panel {
-  width: 500px; max-width: 48vw;
+  width: var(--panel-width, 500px); max-width: 70vw; flex: none;
   height: 100%;
   overflow-y: auto;
   background: var(--paper);
   border-left: 1px solid var(--line);
   scroll-behavior: smooth;
 }
+.resizer {
+  position: relative; z-index: 600;
+  width: 0; flex: none;
+  cursor: col-resize;
+  touch-action: none;
+}
+.resizer::before { /* generous invisible hit area */
+  content: ""; position: absolute; top: 0; bottom: 0; left: -6px; width: 12px;
+}
+.resizer::after { /* visible grip, shown on hover/focus/drag */
+  content: ""; position: absolute; top: 50%; left: -3px;
+  width: 6px; height: 48px; margin-top: -24px;
+  border-radius: var(--radius-full);
+  background: var(--line-strong);
+  opacity: 0; transition: opacity var(--duration), background var(--duration);
+}
+.resizer:hover::after, .resizer:focus-visible::after, .resizer.is-dragging::after { opacity: 1; }
+.resizer.is-dragging::after, .resizer:focus-visible::after { background: var(--ink); }
+.resizer:focus-visible { outline: none; }
+body.is-resizing { cursor: col-resize; user-select: none; }
+body.is-resizing .results-map { pointer-events: none; }
+
 .panel-bar {
   position: sticky; top: 0; z-index: 10;
   display: flex; align-items: center; justify-content: space-between;
@@ -470,6 +492,7 @@ button { font: inherit; color: inherit; }
   .results { flex-direction: column; height: auto; }
   .results-map { height: 42vh; flex: none; }
   .panel { width: 100%; max-width: none; height: auto; overflow: visible; border-left: 0; border-top: 1px solid var(--line); }
+  .resizer { display: none; }
   .panel-bar, .panel-body { padding-left: var(--space-5); padding-right: var(--space-5); }
   .panel-body { padding-top: var(--space-7); }
   .hero h1 { font-size: var(--text-2xl); }

@@ -216,6 +216,57 @@ try {
   notice.textContent = "Restaurant search is unavailable right now. Please try again in a moment.";
 }
 
+// ---- Resizable sidebar ----
+{
+  const panel = $("panel"), handle = $("resizer");
+  const MIN = 320, STEP = 24;
+  const max = () => Math.round(window.innerWidth * 0.7);
+  const isNarrow = () => matchMedia("(max-width: 800px)").matches;
+  let width = Number(localStorage.getItem("panelWidth")) || 500;
+  let frame = 0;
+
+  const apply = (w, { save = false } = {}) => {
+    width = Math.round(Math.min(max(), Math.max(MIN, w)));
+    panel.style.setProperty("--panel-width", width + "px");
+    handle.setAttribute("aria-valuenow", String(width));
+    handle.setAttribute("aria-valuemin", String(MIN));
+    handle.setAttribute("aria-valuemax", String(max()));
+    cancelAnimationFrame(frame);
+    frame = requestAnimationFrame(() => map.invalidateSize({ pan: false }));
+    if (save) localStorage.setItem("panelWidth", String(width));
+  };
+  apply(width);
+
+  handle.addEventListener("pointerdown", (e) => {
+    if (isNarrow()) return;
+    e.preventDefault();
+    handle.setPointerCapture(e.pointerId);
+    handle.classList.add("is-dragging");
+    document.body.classList.add("is-resizing");
+  });
+  handle.addEventListener("pointermove", (e) => {
+    if (!handle.hasPointerCapture(e.pointerId)) return;
+    apply(window.innerWidth - e.clientX); // the panel sits on the right edge
+  });
+  const end = (e) => {
+    if (!handle.hasPointerCapture(e.pointerId)) return;
+    handle.releasePointerCapture(e.pointerId);
+    handle.classList.remove("is-dragging");
+    document.body.classList.remove("is-resizing");
+    apply(width, { save: true });
+  };
+  handle.addEventListener("pointerup", end);
+  handle.addEventListener("pointercancel", end);
+
+  handle.addEventListener("keydown", (e) => {
+    const moves = { ArrowLeft: STEP, ArrowRight: -STEP, Home: max(), End: -Infinity };
+    if (!(e.key in moves)) return;
+    e.preventDefault();
+    apply(e.key === "Home" ? max() : width + moves[e.key], { save: true });
+  });
+  addEventListener("resize", () => { if (!isNarrow()) apply(width); });
+}
+
 // ---- Spin again ----
 const again = $("again");
 again.addEventListener("click", async () => {
