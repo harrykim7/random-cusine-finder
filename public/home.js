@@ -43,6 +43,20 @@ map.on("click", async (e) => {
 
 // ---- Autocomplete ----
 const input = $("loc-input"), list = $("suggestions");
+
+/** Turns a Photon GeoJSON feature into { lat, lng, primary, secondary, full, country }. */
+function photonToResult(f) {
+  const p = f.properties || {};
+  const street = [p.housenumber, p.street].filter(Boolean).join(" ");
+  const primary = p.name || street || p.city || p.county || p.state || p.country || "Unnamed place";
+  const parts = [primary, p.name && street ? street : null, p.district, p.city, p.county, p.state, p.country];
+  const seen = new Set();
+  const uniq = parts.filter((x) => x && !seen.has(x) && seen.add(x));
+  return {
+    lat: f.geometry.coordinates[1], lng: f.geometry.coordinates[0],
+    primary, secondary: uniq.slice(1).join(", "), full: uniq.join(", "), country: p.country
+  };
+}
 let timer, results = [], active = -1, seq = 0;
 
 function closeList() { list.hidden = true; input.setAttribute("aria-expanded", "false"); active = -1; }
@@ -65,12 +79,12 @@ input.addEventListener("input", () => {
   timer = setTimeout(async () => {
     const mine = ++seq;
     try {
-      const data = await fetch("https://nominatim.openstreetmap.org/search?format=jsonv2&limit=6&addressdetails=1&q=" + encodeURIComponent(q)).then((r) => r.json());
+      // Photon (komoot) is built for search-as-you-type; Nominatim's policy forbids autocomplete.
+      const qs = new URLSearchParams({ q, limit: "6", lang: "en" });
+      if (loc) { qs.set("lat", loc.lat.toFixed(3)); qs.set("lon", loc.lng.toFixed(3)); } // bias toward the current area
+      const data = await fetch("https://photon.komoot.io/api/?" + qs).then((r) => r.json());
       if (mine !== seq) return;
-      results = data.map((d) => {
-        const parts = d.display_name.split(",").map((s) => s.trim());
-        return { lat: +d.lat, lng: +d.lon, primary: d.name || parts[0], secondary: parts.slice(1).join(", "), country: d.address?.country };
-      });
+      results = (data.features ?? []).map(photonToResult);
       list.innerHTML = "";
       if (!results.length) list.innerHTML = '<li class="empty">No matches found</li>';
       results.forEach((r, i) => {
