@@ -126,58 +126,68 @@ function setActive(i, { pan = false, scroll = false } = {}) {
   if (scroll) rows[i].scrollIntoView({ behavior: "smooth", block: "center" });
 }
 
-function renderPlaces(found) {
-  const ul = $("places");
-  if (!found.places.length) {
+// Drop the trailing country (and postcode) from long addresses: everything is local anyway.
+const shortAddr = (a) => {
+  const parts = (a || "").split(",").map((s) => s.trim()).filter(Boolean);
+  if (parts.length >= 3) parts.pop();
+  return parts.join(", ").replace(/,\s*[A-Z]{2}\s+[A-Z0-9]{3}\s?[A-Z0-9]{3}$/, "");
+};
+
+function addPlace(p, { alt = false } = {}) {
+  const i = rows.length, n = i + 1;
+  p = { ...p, address: shortAddr(p.address) };
+  const m = L.marker([p.lat, p.lng], {
+    icon: L.divIcon({ className: "", html: `<div class="pin${alt ? " is-alt" : ""}">${n}</div>`, iconSize: [28, 28], iconAnchor: [14, 14], popupAnchor: [0, -16] }),
+    title: p.name, riseOnHover: true
+  }).addTo(map);
+
+  const pop = el("div");
+  pop.append(el("div", "popup-name", p.name), el("div", "popup-meta", [p.address, `${p.distanceKm} km away`].filter(Boolean).join(" · ")));
+  pop.append(linkTo("Directions", `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}`));
+  m.bindPopup(pop, { closeButton: false });
+  m.on("click", () => setActive(i, { scroll: true }));
+  markers.push(m);
+
+  const li = el("li");
+  const row = el("button", "place");
+  row.type = "button";
+  const info = el("span");
+  info.append(el("span", "place-name", p.name));
+  if (p.address) info.append(el("span", "place-addr", p.address));
+  row.append(el("span", "place-num", String(n).padStart(2, "0")), info, el("span", "place-dist", `${p.distanceKm} km`));
+  row.addEventListener("click", () => { setActive(i, { pan: true }); m.openPopup(); });
+  row.addEventListener("mouseenter", () => m.getElement()?.querySelector(".pin")?.classList.add("is-active"));
+  row.addEventListener("mouseleave", () => i !== activeIdx && m.getElement()?.querySelector(".pin")?.classList.remove("is-active"));
+  li.append(row);
+  $("places").append(li);
+  rows.push(row);
+  return [p.lat, p.lng];
+}
+
+function renderResult(res) {
+  const km = `${res.radiusKm} km`;
+  if (!res.primary) {
     notice.className = "notice";
-    notice.textContent = "Nothing found within 8 km. Try another location, or cook one of these dishes at home.";
+    notice.textContent = `Nothing found within ${km}. Try another location, or cook one of these dishes at home.`;
     $("place-count").textContent = "";
     return;
   }
-  const exact = found.cuisine === country.cuisine;
+  const exact = res.tier === "exact";
+  const p = res.primary;
   notice.className = exact ? "notice" : "notice is-fallback";
   notice.textContent = exact
-    ? `${country.cuisine} restaurants within 8 km, nearest first.`
-    : `No ${country.cuisine} restaurants nearby, so here are ${found.cuisine} ones instead.`;
-  $("place-count").textContent = `${found.places.length} places`;
+    ? `${country.cuisine} restaurants within ${km}, nearest first.`
+    : `No ${country.cuisine} restaurants within ${km}, so here are ${p.cuisine} ones instead.`;
 
-  // Drop the trailing country (and postcode) from long addresses: everything is local anyway.
-  const shortAddr = (a) => {
-    const parts = (a || "").split(",").map((s) => s.trim()).filter(Boolean);
-    if (parts.length >= 3) parts.pop();
-    return parts.join(", ").replace(/,\s*[A-Z]{2}\s+[A-Z0-9]{3}\s?[A-Z0-9]{3}$/, "");
-  };
   const bounds = L.latLngBounds([[lat, lng]]);
-  found.places.forEach((p, i) => {
-    p = { ...p, address: shortAddr(p.address) };
-    const n = i + 1;
-    const m = L.marker([p.lat, p.lng], {
-      icon: L.divIcon({ className: "", html: `<div class="pin">${n}</div>`, iconSize: [28, 28], iconAnchor: [14, 14], popupAnchor: [0, -16] }),
-      title: p.name, riseOnHover: true
-    }).addTo(map);
-
-    const pop = el("div");
-    pop.append(el("div", "popup-name", p.name), el("div", "popup-meta", [p.address, `${p.distanceKm} km away`].filter(Boolean).join(" · ")));
-    pop.append(linkTo("Directions", `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}`));
-    m.bindPopup(pop, { closeButton: false });
-    m.on("click", () => setActive(i, { scroll: true }));
-    markers.push(m);
-    bounds.extend([p.lat, p.lng]);
-
-    const li = el("li");
-    const row = el("button", "place");
-    row.type = "button";
-    const info = el("span");
-    info.append(el("span", "place-name", p.name));
-    if (p.address) info.append(el("span", "place-addr", p.address));
-    row.append(el("span", "place-num", String(n).padStart(2, "0")), info, el("span", "place-dist", `${p.distanceKm} km`));
-    row.addEventListener("click", () => { setActive(i, { pan: true }); m.openPopup(); });
-    row.addEventListener("mouseenter", () => m.getElement()?.querySelector(".pin")?.classList.add("is-active"));
-    row.addEventListener("mouseleave", () => i !== activeIdx && m.getElement()?.querySelector(".pin")?.classList.remove("is-active"));
-    li.append(row);
-    ul.append(li);
-    rows.push(row);
-  });
+  p.places.forEach((pl) => bounds.extend(addPlace(pl)));
+  if (res.secondary) {
+    const head = el("li", "places-subhead");
+    head.append(el("span", "eyebrow", "Also nearby"), el("span", "places-subhead-name", res.secondary.cuisine));
+    $("places").append(head);
+    res.secondary.places.slice(0, 5).forEach((pl) => bounds.extend(addPlace(pl, { alt: true })));
+  }
+  $("place-count").textContent = `${rows.length} ${rows.length === 1 ? "place" : "places"}`;
   map.fitBounds(bounds, { padding: [48, 48], maxZoom: 15 });
 }
 
@@ -187,9 +197,7 @@ try {
   const order = [country.cuisine, ...country.similar];
   const r = await fetch(`/api/restaurants?lat=${lat}&lng=${lng}&cuisines=${encodeURIComponent(order.join(","))}`);
   if (!r.ok) throw new Error((await r.json()).error || "Search failed");
-  const by = await r.json();
-  const hit = order.find((c) => by[c]?.length >= 2) ?? order.find((c) => by[c]?.length);
-  renderPlaces(hit ? { cuisine: hit, places: by[hit] } : { cuisine: null, places: [] });
+  renderResult(await r.json());
 } catch {
   notice.className = "notice is-fallback";
   notice.textContent = "Restaurant search is unavailable right now. Please try again in a moment.";
