@@ -17,6 +17,14 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "peruvian",
+   "peru",
+   "cevicheria",
+   "ceviche",
+   "pollo a la brasa",
+   "nikkei"
+  ],
   "region": "South America",
   "cuisineWiki": "Peruvian cuisine",
   "staples": [
@@ -73,6 +81,15 @@
     "cuisine": "Latin American",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "mexican",
+   "mexico",
+   "taqueria",
+   "taco",
+   "tacos",
+   "cantina",
+   "burrito"
   ],
   "region": "North America",
   "cuisineWiki": "Mexican cuisine",
@@ -131,6 +148,15 @@
     "cuisine": "Mediterranean",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "italian",
+   "italia",
+   "trattoria",
+   "osteria",
+   "ristorante",
+   "pizzeria",
+   "pasta"
   ],
   "region": "Europe",
   "cuisineWiki": "Italian cuisine",
@@ -197,6 +223,15 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "japanese",
+   "izakaya",
+   "sushi",
+   "ramen",
+   "udon",
+   "yakitori",
+   "tonkatsu"
+  ],
   "region": "East Asia",
   "cuisineWiki": "Japanese cuisine",
   "staples": [
@@ -259,6 +294,14 @@
     "cuisine": "Asian",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "korean",
+   "korea",
+   "seoul",
+   "bibimbap",
+   "pocha",
+   "kbbq"
   ],
   "region": "East Asia",
   "cuisineWiki": "Korean cuisine",
@@ -325,6 +368,16 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "indian",
+   "india",
+   "tandoor",
+   "tandoori",
+   "masala",
+   "curry house",
+   "dosa",
+   "biryani"
+  ],
   "region": "South Asia",
   "cuisineWiki": "Indian cuisine",
   "staples": [
@@ -390,6 +443,13 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "thai",
+   "thailand",
+   "bangkok",
+   "siam",
+   "pad thai"
+  ],
   "region": "Southeast Asia",
   "cuisineWiki": "Thai cuisine",
   "staples": [
@@ -453,6 +513,16 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "vietnamese",
+   "vietnam",
+   "saigon",
+   "hanoi",
+   "pho",
+   "phở",
+   "banh mi",
+   "bánh mì"
+  ],
   "region": "Southeast Asia",
   "cuisineWiki": "Vietnamese cuisine",
   "staples": [
@@ -509,6 +579,16 @@
     "cuisine": "Asian",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "chinese",
+   "szechuan",
+   "sichuan",
+   "cantonese",
+   "dim sum",
+   "dumpling house",
+   "hot pot",
+   "hotpot"
   ],
   "region": "East Asia",
   "cuisineWiki": "Chinese cuisine",
@@ -567,6 +647,14 @@
     "cuisine": "African",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "ethiopian",
+   "ethiopia",
+   "addis",
+   "abyssinia",
+   "habesha",
+   "injera"
   ],
   "region": "East Africa",
   "cuisineWiki": "Ethiopian cuisine",
@@ -629,6 +717,13 @@
     "cuisine": "Mediterranean",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "moroccan",
+   "morocco",
+   "marrakech",
+   "casablanca",
+   "tagine"
   ],
   "region": "North Africa",
   "cuisineWiki": "Moroccan cuisine",
@@ -693,6 +788,13 @@
     "cuisine": "Middle Eastern",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "lebanese",
+   "lebanon",
+   "beirut",
+   "manoushe",
+   "shawarma"
   ],
   "region": "Middle East",
   "cuisineWiki": "Lebanese cuisine",
@@ -760,6 +862,15 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "turkish",
+   "turkey",
+   "istanbul",
+   "anatolia",
+   "döner",
+   "doner",
+   "kebab house"
+  ],
   "region": "Eurasia",
   "cuisineWiki": "Turkish cuisine",
   "staples": [
@@ -824,6 +935,14 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "greek",
+   "greece",
+   "taverna",
+   "souvlaki",
+   "gyros",
+   "athens"
+  ],
   "region": "Europe",
   "cuisineWiki": "Greek cuisine",
   "staples": [
@@ -882,6 +1001,15 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "spanish",
+   "spain",
+   "tapas",
+   "taberna",
+   "paella",
+   "barcelona",
+   "madrid"
+  ],
   "region": "Europe",
   "cuisineWiki": "Spanish cuisine",
   "staples": [
@@ -939,6 +1067,14 @@
     "cuisine": "European",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "french",
+   "bistro",
+   "brasserie",
+   "bistrot",
+   "crêperie",
+   "creperie"
   ],
   "region": "Europe",
   "cuisineWiki": "French cuisine",
@@ -1004,6 +1140,12 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "brazilian",
+   "brazil",
+   "churrascaria",
+   "brasil"
+  ],
   "region": "South America",
   "cuisineWiki": "Brazilian cuisine",
   "staples": [
@@ -1064,6 +1206,13 @@
     ]
    }
   ],
+  "aliases": [
+   "american",
+   "diner",
+   "bbq",
+   "smokehouse",
+   "burger"
+  ],
   "region": "North America",
   "cuisineWiki": "American cuisine",
   "staples": [
@@ -1123,6 +1272,14 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "nigerian",
+   "nigeria",
+   "lagos",
+   "naija",
+   "jollof",
+   "suya"
+  ],
   "region": "West Africa",
   "cuisineWiki": "Nigerian cuisine",
   "staples": [
@@ -1180,6 +1337,14 @@
     "cuisine": "Asian",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "filipino",
+   "philippine",
+   "pinoy",
+   "manila",
+   "lechon",
+   "adobo"
   ],
   "region": "Southeast Asia",
   "cuisineWiki": "Filipino cuisine",
@@ -1243,6 +1408,14 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "argentinian",
+   "argentine",
+   "argentina",
+   "buenos aires",
+   "parrilla",
+   "empanada"
+  ],
   "region": "South America",
   "cuisineWiki": "Argentine cuisine",
   "staples": [
@@ -1300,6 +1473,12 @@
     "cuisine": "Latin American",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "cuban",
+   "cuba",
+   "havana",
+   "habana"
   ],
   "region": "Caribbean",
   "cuisineWiki": "Cuban cuisine",
@@ -1365,6 +1544,12 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "jamaican",
+   "jamaica",
+   "jerk",
+   "yardie"
+  ],
   "region": "Caribbean",
   "cuisineWiki": "Jamaican cuisine",
   "staples": [
@@ -1428,6 +1613,12 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "bolivian",
+   "bolivia",
+   "salteña",
+   "saltena"
+  ],
   "region": "South America",
   "cuisineWiki": "Bolivian cuisine",
   "staples": [
@@ -1490,6 +1681,14 @@
     "cuisine": "European",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "german",
+   "germany",
+   "biergarten",
+   "bierhaus",
+   "bratwurst",
+   "bavarian"
   ],
   "region": "Europe",
   "cuisineWiki": "German cuisine",
@@ -1555,6 +1754,13 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "austrian",
+   "austria",
+   "vienna",
+   "wiener",
+   "schnitzel"
+  ],
   "region": "Europe",
   "cuisineWiki": "Austrian cuisine",
   "staples": [
@@ -1613,6 +1819,13 @@
     "cuisine": "European",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "belgian",
+   "belgium",
+   "brussels",
+   "moules",
+   "frites"
   ],
   "region": "Europe",
   "cuisineWiki": "Belgian cuisine",
@@ -1678,6 +1891,14 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "portuguese",
+   "portugal",
+   "lisbon",
+   "lisboa",
+   "piri piri",
+   "churrasqueira"
+  ],
   "region": "Europe",
   "cuisineWiki": "Portuguese cuisine",
   "staples": [
@@ -1734,6 +1955,12 @@
     "cuisine": "European",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "irish",
+   "ireland",
+   "dublin",
+   "galway"
   ],
   "region": "Europe",
   "cuisineWiki": "Irish cuisine",
@@ -1801,6 +2028,14 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "hungarian",
+   "hungary",
+   "budapest",
+   "goulash",
+   "csarda",
+   "csárda"
+  ],
   "region": "Europe",
   "cuisineWiki": "Hungarian cuisine",
   "staples": [
@@ -1864,6 +2099,13 @@
     "cuisine": "European",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "czech",
+   "prague",
+   "praha",
+   "bohemian",
+   "trdelnik"
   ],
   "region": "Europe",
   "cuisineWiki": "Czech cuisine",
@@ -1929,6 +2171,13 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "croatian",
+   "croatia",
+   "dalmatian",
+   "zagreb",
+   "konoba"
+  ],
   "region": "Europe",
   "cuisineWiki": "Croatian cuisine",
   "staples": [
@@ -1993,6 +2242,13 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "swedish",
+   "sweden",
+   "stockholm",
+   "smörgås",
+   "fika"
+  ],
   "region": "Europe",
   "cuisineWiki": "Swedish cuisine",
   "staples": [
@@ -2056,6 +2312,13 @@
     "cuisine": "European",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "danish",
+   "denmark",
+   "copenhagen",
+   "smørrebrød",
+   "smorrebrod"
   ],
   "region": "Europe",
   "cuisineWiki": "Danish cuisine",
@@ -2122,6 +2385,13 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "russian",
+   "russia",
+   "moscow",
+   "pelmeni",
+   "blini"
+  ],
   "region": "Eastern Europe",
   "cuisineWiki": "Russian cuisine",
   "staples": [
@@ -2184,6 +2454,13 @@
     "cuisine": "European",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "ukrainian",
+   "ukraine",
+   "kyiv",
+   "kiev",
+   "varenyky"
   ],
   "region": "Eastern Europe",
   "cuisineWiki": "Ukrainian cuisine",
@@ -2248,6 +2525,12 @@
     "cuisine": "European",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "georgian",
+   "tbilisi",
+   "khachapuri",
+   "khinkali"
   ],
   "region": "Caucasus",
   "cuisineWiki": "Georgian cuisine",
@@ -2314,6 +2597,14 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "persian",
+   "iranian",
+   "iran",
+   "tehran",
+   "shiraz",
+   "kabob"
+  ],
   "region": "Middle East",
   "cuisineWiki": "Iranian cuisine",
   "staples": [
@@ -2379,6 +2670,13 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "afghan",
+   "afghanistan",
+   "kabul",
+   "kabuli",
+   "bolani"
+  ],
   "region": "Central Asia",
   "cuisineWiki": "Afghan cuisine",
   "staples": [
@@ -2443,6 +2741,12 @@
     "cuisine": "Middle Eastern",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "syrian",
+   "syria",
+   "damascus",
+   "aleppo"
   ],
   "region": "Middle East",
   "cuisineWiki": "Syrian cuisine",
@@ -2510,6 +2814,13 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "pakistani",
+   "pakistan",
+   "lahore",
+   "karachi",
+   "nihari"
+  ],
   "region": "South Asia",
   "cuisineWiki": "Pakistani cuisine",
   "staples": [
@@ -2574,6 +2885,14 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "nepalese",
+   "nepali",
+   "nepal",
+   "himalayan",
+   "kathmandu",
+   "momo"
+  ],
   "region": "South Asia",
   "cuisineWiki": "Nepalese cuisine",
   "staples": [
@@ -2632,6 +2951,14 @@
     "cuisine": "Asian",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "indonesian",
+   "indonesia",
+   "bali",
+   "jakarta",
+   "warung",
+   "nasi goreng"
   ],
   "region": "Southeast Asia",
   "cuisineWiki": "Indonesian cuisine",
@@ -2696,6 +3023,14 @@
     "sharedDishes": []
    }
   ],
+  "aliases": [
+   "malaysian",
+   "malaysia",
+   "kuala lumpur",
+   "penang",
+   "nasi lemak",
+   "laksa"
+  ],
   "region": "Southeast Asia",
   "cuisineWiki": "Malaysian cuisine",
   "staples": [
@@ -2752,6 +3087,13 @@
     "cuisine": "Asian",
     "sharedDishes": []
    }
+  ],
+  "aliases": [
+   "taiwanese",
+   "taiwan",
+   "taipei",
+   "bubble tea",
+   "beef noodle"
   ],
   "region": "East Asia",
   "cuisineWiki": "Taiwanese cuisine",
@@ -2819,6 +3161,15 @@
      "Plov"
     ]
    }
+  ],
+  "aliases": [
+   "uzbek",
+   "uzbekistan",
+   "samarkand",
+   "tashkent",
+   "bukhara",
+   "plov",
+   "central asian"
   ],
   "region": "Central Asia",
   "cuisineWiki": "Uzbek cuisine",
