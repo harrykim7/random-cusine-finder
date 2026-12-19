@@ -67,7 +67,7 @@ function photonToResult(f) {
   const p = f.properties || {};
   const street = [p.housenumber, p.street].filter(Boolean).join(" ");
   const primary = p.name || street || p.city || p.county || p.state || p.country || "Unnamed place";
-  const parts = [primary, p.name && street ? street : null, p.district, p.city, p.county, p.state, p.country];
+  const parts = [primary, p.name && street ? street : null, p.district, p.city, p.city ? null : p.county, p.state, p.country];
   const seen = new Set();
   const uniq = parts.filter((x) => x && !seen.has(x) && seen.add(x));
   return {
@@ -84,8 +84,8 @@ function highlight() {
 }
 function choose(i) {
   const r = results[i]; if (!r) return;
-  input.value = r.primary;
-  setLoc(r.lat, r.lng, [r.primary, r.country].filter(Boolean).join(", "));
+  input.value = r.full; // the full selected address, which is also what "Near …" shows
+  setLoc(r.lat, r.lng, r.full);
   pin.closePopup();
   closeList();
   input.blur();

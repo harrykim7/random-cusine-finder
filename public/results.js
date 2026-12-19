@@ -62,7 +62,9 @@ const place = stored?.label;
 if (place) {
   const near = el("p", "near");
   near.insertAdjacentHTML("afterbegin", icons.pin);
-  near.append(`Near ${place.split(",").slice(0, 2).join(",")}`);
+  const text = el("span", "near-text", `Near ${place}`);
+  text.title = place; // full address on hover if it gets clamped to two lines
+  near.append(text);
   hero.append(near);
 }
 
