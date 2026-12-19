@@ -9,7 +9,8 @@ const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
 export function parseRequest(searchParams) {
   const lat = Number(searchParams.get("lat"));
   const lng = Number(searchParams.get("lng"));
-  if (searchParams.get("lat") === null || searchParams.get("lng") === null || !Number.isFinite(lat) || !Number.isFinite(lng)) {
+  const blank = (k) => !(searchParams.get(k) ?? "").trim(); // Number("") would be 0
+  if (blank("lat") || blank("lng") || !Number.isFinite(lat) || !Number.isFinite(lng)) {
     return { error: "lat and lng are required numbers" };
   }
   const raw = (searchParams.get("cuisines") || "").split(",").map((s) => s.trim()).filter(Boolean);

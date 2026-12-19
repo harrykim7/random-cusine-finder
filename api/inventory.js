@@ -13,7 +13,7 @@ function send(res, status, body) {
 export default async function handler(req, res) {
   const sp = new URL(req.url, "http://localhost").searchParams;
   const lat = Number(sp.get("lat")), lng = Number(sp.get("lng"));
-  if (sp.get("lat") === null || sp.get("lng") === null || !Number.isFinite(lat) || !Number.isFinite(lng)) {
+  if (!sp.get("lat")?.trim() || !sp.get("lng")?.trim() || !Number.isFinite(lat) || !Number.isFinite(lng)) {
     return send(res, 400, { error: "lat and lng are required numbers" });
   }
   const r = Number(sp.get("radiusKm"));
