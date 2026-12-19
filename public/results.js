@@ -218,6 +218,22 @@ function renderResult(res) {
   map.fitBounds(bounds, { padding: [48, 48], maxZoom: 15 });
 }
 
+// One anonymous event per results page (first search only): no coordinates or addresses.
+let logged = false;
+function logEvent(res) {
+  if (logged) return;
+  logged = true;
+  const body = JSON.stringify({
+    country: country.code,
+    matchedCuisine: res.primary?.cuisine ?? null,
+    tier: res.tier,
+    resultCount: (res.primary?.places.length ?? 0) + (res.secondary?.places.length ?? 0),
+    radiusKm: res.radiusKm,
+    guaranteed: localStorage.getItem("guaranteed") === "1"
+  });
+  fetch("/api/event", { method: "POST", headers: { "Content-Type": "application/json" }, body, keepalive: true }).catch(() => {});
+}
+
 let searchSeq = 0;
 async function runSearch() {
   const mine = ++searchSeq;
@@ -233,7 +249,7 @@ async function runSearch() {
     const r = await fetch("/api/restaurants?" + qs);
     if (!r.ok) throw new Error((await r.json()).error || "Search failed");
     const res = await r.json();
-    if (mine === searchSeq) renderResult(res);
+    if (mine === searchSeq) { renderResult(res); logEvent(res); }
   } catch {
     if (mine !== searchSeq) return;
     notice.className = "notice is-fallback";
