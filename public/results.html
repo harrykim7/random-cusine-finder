@@ -3,30 +3,54 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Random Cuisine: Results</title>
+  <title>Random Cuisine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="results">
-  <div id="map" aria-label="Map of nearby restaurants"></div>
-  <aside id="sidebar">
-    <div class="topbar">
-      <a href="index.html" class="back">← Change location</a>
-      <button id="again">🎲 Spin again</button>
-    </div>
-    <header id="head"></header>
-    <section id="facts"></section>
-    <section>
-      <h3>🍽️ What to order</h3>
-      <div id="dishes"></div>
-    </section>
-    <section>
-      <h3>📍 Nearby restaurants</h3>
-      <p id="notice"></p>
-      <ul id="places"></ul>
-    </section>
-  </aside>
+<body class="page-results">
+  <div class="results">
+    <div id="map" class="results-map" aria-label="Map of nearby restaurants"></div>
+
+    <aside class="panel" id="panel">
+      <div class="panel-bar">
+        <a href="index.html" class="link-back"><span data-icon="arrowLeft"></span>Change location</a>
+        <button id="again" class="btn btn-secondary btn-sm" type="button"><span data-dice></span>Spin again</button>
+      </div>
+
+      <div class="panel-body" id="panel-body">
+        <header class="hero" id="hero"></header>
+
+        <section class="section" aria-labelledby="h-glance">
+          <div class="section-head"><h2 id="h-glance">At a glance</h2></div>
+          <dl class="facts" id="facts"></dl>
+          <p class="eyebrow">Similar cuisines</p>
+          <div class="tags" id="similar"></div>
+          <a class="text-link" id="cuisine-link" target="_blank" rel="noopener"></a>
+        </section>
+
+        <section class="section" aria-labelledby="h-order">
+          <div class="section-head"><h2 id="h-order">What to order</h2><span class="section-meta" id="dish-count"></span></div>
+          <div class="dishes" id="dishes"></div>
+        </section>
+
+        <section class="section" aria-labelledby="h-near">
+          <div class="section-head"><h2 id="h-near">Nearby</h2><span class="section-meta" id="place-count"></span></div>
+          <p class="notice" id="notice"></p>
+          <ol class="places" id="places"></ol>
+        </section>
+
+        <p class="panel-foot">Dish photos and summaries from Wikipedia. Places from OpenStreetMap contributors via Geoapify.</p>
+      </div>
+    </aside>
+  </div>
+
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.1.4/leaflet-maplibre-gl.js"></script>
   <script type="module" src="results.js"></script>
 </body>
 </html>

@@ -1,4 +1,8 @@
+import { addBasemap, hydrateIcons, icons, rollDice } from "./ui.js";
+
 const $ = (id) => document.getElementById(id);
+hydrateIcons();
+
 const params = new URLSearchParams(location.search);
 const lat = parseFloat(params.get("lat")), lng = parseFloat(params.get("lng"));
 const countries = await fetch("data/countries.json").then((r) => r.json());
@@ -9,109 +13,176 @@ if (!country || !Number.isFinite(lat) || !Number.isFinite(lng)) {
   throw new Error("missing params");
 }
 
-const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+const el = (tag, cls, text) => {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+};
 const wikiUrl = (t) => "https://en.wikipedia.org/wiki/" + encodeURIComponent(t.replace(/ /g, "_"));
+const linkTo = (text, href) => {
+  const a = el("a", "text-link");
+  a.href = href; a.target = "_blank"; a.rel = "noopener";
+  a.append(text);
+  a.insertAdjacentHTML("beforeend", icons.arrowUpRight);
+  return a;
+};
+
+document.title = `${country.name} · Random Cuisine`;
 
 // ---- Map ----
-const map = L.map("map").setView([lat, lng], 12);
-L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-  maxZoom: 19, attribution: "&copy; OpenStreetMap contributors"
-}).addTo(map);
-L.circleMarker([lat, lng], { radius: 8, color: "#fff", weight: 3, fillColor: "#2b7de9", fillOpacity: 1 })
-  .addTo(map).bindTooltip("You are here");
+const map = L.map("map", { zoomControl: false }).setView([lat, lng], 13);
+L.control.zoom({ position: "bottomleft" }).addTo(map);
+addBasemap(map);
+L.marker([lat, lng], {
+  icon: L.divIcon({ className: "", html: '<div class="you-marker"></div>', iconSize: [18, 18], iconAnchor: [9, 9] }),
+  keyboard: false, zIndexOffset: -100
+}).addTo(map).bindTooltip("You", { direction: "top", offset: [0, -8] });
 
-// ---- Sidebar header + facts ----
-document.title = `${country.name} · Random Cuisine`;
-const head = $("head");
-head.append(el("div", "flag", country.flag), el("h1", "", country.name), el("p", "cuisine-name", country.cuisine + " cuisine · " + country.region));
+// ---- Hero ----
+const hero = $("hero");
+hero.append(
+  el("div", "flag", country.flag),
+  el("p", "eyebrow", country.region),
+  Object.assign(el("h1", "display", country.name)),
+  el("p", "subtitle", `${country.cuisine} cuisine`)
+);
 const place = params.get("place");
-if (place) head.append(el("p", "from", "Searching near " + place.split(",").slice(0, 2).join(",")));
-
-const facts = $("facts");
-const similar = el("div", "block");
-similar.append(el("h3", "", "🌐 Similar cuisines"));
-const chips = el("div", "chips");
-country.similar.forEach((s) => chips.append(el("span", "chip", s)));
-similar.append(chips);
-const info = el("div", "block");
-info.append(el("h3", "", "📖 Cuisine essentials"));
-const dl = el("dl");
-for (const [k, v] of [["Flavors", country.flavors], ["Staples", country.staples.join(", ")], ["Fun fact", country.fact]]) {
-  dl.append(el("dt", "", k), el("dd", "", v));
+if (place) {
+  const near = el("p", "near");
+  near.insertAdjacentHTML("afterbegin", icons.pin);
+  near.append(`Near ${place.split(",").slice(0, 2).join(",")}`);
+  hero.append(near);
 }
-info.append(dl);
-const more = el("a", "more", `Read about ${country.cuisine} cuisine ↗`);
-more.href = wikiUrl(country.cuisineWiki); more.target = "_blank"; more.rel = "noopener";
-info.append(more);
-facts.append(similar, info);
 
-// ---- Dishes (images + summaries from Wikipedia) ----
+// ---- At a glance ----
+for (const [k, v] of [["Flavor", country.flavors], ["Staples", country.staples.join(", ")], ["Did you know", country.fact]]) {
+  const row = el("div");
+  row.append(el("dt", "eyebrow", k), el("dd", "", v));
+  $("facts").append(row);
+}
+country.similar.forEach((s) => $("similar").append(el("span", "tag", s)));
+const cl = $("cuisine-link");
+cl.href = wikiUrl(country.cuisineWiki);
+cl.textContent = `Read about ${country.cuisine} cuisine`;
+cl.insertAdjacentHTML("beforeend", icons.arrowUpRight);
+
+// ---- Dishes ----
+const vegCount = country.dishes.filter((d) => d.vegetarian).length;
+$("dish-count").textContent = `${country.dishes.length} dishes${vegCount ? ` · ${vegCount} vegetarian` : ""}`;
+
 for (const d of country.dishes) {
   const card = el("article", "dish");
-  const img = el("div", "dish-img", "🍽️");
+  const media = el("div", "dish-media");
   const body = el("div", "dish-body");
-  const title = el("h4", "", d.name);
-  if (d.vegetarian) title.append(el("span", "veg", "🌱 Vegetarian"));
-  body.append(title, el("p", "", d.description));
-  const link = el("a", "more", "Learn more ↗");
-  link.href = wikiUrl(d.wiki); link.target = "_blank"; link.rel = "noopener";
-  body.append(link);
-  card.append(img, body);
+  const title = el("div", "dish-title");
+  title.append(el("h3", "", d.name));
+  if (d.vegetarian) {
+    const tag = el("span", "tag tag-veg");
+    tag.insertAdjacentHTML("afterbegin", icons.leaf);
+    tag.append("Vegetarian");
+    title.append(tag);
+  }
+  const extract = el("p", "dish-extract");
+  body.append(title, el("p", "dish-desc", d.description), extract, linkTo("Read on Wikipedia", wikiUrl(d.wiki)));
+  card.append(media, body);
   $("dishes").append(card);
 
+  const empty = () => { media.classList.add("is-empty"); media.innerHTML = icons.plate; };
   fetch("https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(d.wiki.replace(/ /g, "_")))
     .then((r) => (r.ok ? r.json() : Promise.reject()))
     .then((s) => {
-      if (s.thumbnail?.source) {
-        const im = new Image();
-        im.alt = d.name;
-        im.onload = () => { img.textContent = ""; img.append(im); };
-        im.src = s.thumbnail.source;
-      }
-      if (s.extract) {
-        const ex = el("p", "extract", s.extract.length > 220 ? s.extract.slice(0, 217).replace(/\s+\S*$/, "") + "…" : s.extract);
-        body.insertBefore(ex, link);
-      }
+      const src = s.originalimage?.source && s.originalimage.width <= 1600 ? s.originalimage.source : s.thumbnail?.source;
+      if (src) {
+        const img = new Image();
+        img.alt = d.name;
+        img.onload = () => media.classList.add("is-loaded");
+        img.onerror = empty;
+        img.src = src;
+        media.append(img);
+      } else empty();
+      if (s.extract) extract.textContent = s.extract;
+      else extract.remove();
     })
-    .catch(() => {});
+    .catch(() => { empty(); extract.remove(); });
 }
 
 // ---- Restaurants ----
-const markers = [];
-const pinIcon = L.divIcon({ className: "pin", html: "🍴", iconSize: [34, 34], iconAnchor: [17, 17], popupAnchor: [0, -14] });
+const notice = $("notice");
+const rows = [], markers = [];
+let activeIdx = -1;
+
+function setActive(i, { pan = false, scroll = false } = {}) {
+  if (activeIdx >= 0) {
+    rows[activeIdx].classList.remove("is-active");
+    markers[activeIdx].getElement()?.querySelector(".pin")?.classList.remove("is-active");
+  }
+  activeIdx = i;
+  rows[i].classList.add("is-active");
+  markers[i].getElement()?.querySelector(".pin")?.classList.add("is-active");
+  markers[i].setZIndexOffset(1000);
+  markers.forEach((m, j) => j !== i && m.setZIndexOffset(0));
+  if (pan) map.flyTo(markers[i].getLatLng(), Math.max(map.getZoom(), 15), { duration: 0.6 });
+  if (scroll) rows[i].scrollIntoView({ behavior: "smooth", block: "center" });
+}
 
 function renderPlaces(found) {
   const ul = $("places");
   if (!found.places.length) {
-    $("notice").textContent = "Nothing found nearby. Try a different location, or cook one of these dishes at home!";
+    notice.className = "notice";
+    notice.textContent = "Nothing found within 8 km. Try another location, or cook one of these dishes at home.";
+    $("place-count").textContent = "";
     return;
   }
-  $("notice").textContent = found.cuisine === country.cuisine
-    ? `Showing ${country.cuisine} restaurants near you.`
-    : `No ${country.cuisine} spots nearby, so here are ${found.cuisine} restaurants instead.`;
+  const exact = found.cuisine === country.cuisine;
+  notice.className = exact ? "notice" : "notice is-fallback";
+  notice.textContent = exact
+    ? `${country.cuisine} restaurants within 8 km, nearest first.`
+    : `No ${country.cuisine} restaurants nearby, so here are ${found.cuisine} ones instead.`;
+  $("place-count").textContent = `${found.places.length} places`;
+
+  // Drop the trailing country (and postcode) from long addresses: everything is local anyway.
+  const shortAddr = (a) => {
+    const parts = (a || "").split(",").map((s) => s.trim()).filter(Boolean);
+    if (parts.length >= 3) parts.pop();
+    return parts.join(", ").replace(/,\s*[A-Z]{2}\s+[A-Z0-9]{3}\s?[A-Z0-9]{3}$/, "");
+  };
   const bounds = L.latLngBounds([[lat, lng]]);
-  found.places.forEach((p) => {
-    const m = L.marker([p.lat, p.lng], { icon: pinIcon }).addTo(map);
-    const pop = el("div", "popup");
-    pop.append(el("strong", "", p.name), el("div", "", p.address || ""), el("div", "meta", `${p.distanceKm} km away${p.rating ? " · ★ " + p.rating : ""}`));
-    const dir = el("a", "", "Directions ↗");
-    dir.href = `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}`; dir.target = "_blank"; dir.rel = "noopener";
-    pop.append(dir);
-    m.bindPopup(pop);
+  found.places.forEach((p, i) => {
+    p = { ...p, address: shortAddr(p.address) };
+    const n = i + 1;
+    const m = L.marker([p.lat, p.lng], {
+      icon: L.divIcon({ className: "", html: `<div class="pin">${n}</div>`, iconSize: [28, 28], iconAnchor: [14, 14], popupAnchor: [0, -16] }),
+      title: p.name, riseOnHover: true
+    }).addTo(map);
+
+    const pop = el("div");
+    pop.append(el("div", "popup-name", p.name), el("div", "popup-meta", [p.address, `${p.distanceKm} km away`].filter(Boolean).join(" · ")));
+    pop.append(linkTo("Directions", `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}`));
+    m.bindPopup(pop, { closeButton: false });
+    m.on("click", () => setActive(i, { scroll: true }));
     markers.push(m);
     bounds.extend([p.lat, p.lng]);
 
     const li = el("li");
-    const name = el("button", "place", p.name);
-    name.append(el("span", "meta", `${p.distanceKm} km${p.address ? " · " + p.address : ""}`));
-    name.addEventListener("click", () => { map.setView([p.lat, p.lng], Math.max(map.getZoom(), 15)); m.openPopup(); });
-    li.append(name);
+    const row = el("button", "place");
+    row.type = "button";
+    const info = el("span");
+    info.append(el("span", "place-name", p.name));
+    if (p.address) info.append(el("span", "place-addr", p.address));
+    row.append(el("span", "place-num", String(n).padStart(2, "0")), info, el("span", "place-dist", `${p.distanceKm} km`));
+    row.addEventListener("click", () => { setActive(i, { pan: true }); m.openPopup(); });
+    row.addEventListener("mouseenter", () => m.getElement()?.querySelector(".pin")?.classList.add("is-active"));
+    row.addEventListener("mouseleave", () => i !== activeIdx && m.getElement()?.querySelector(".pin")?.classList.remove("is-active"));
+    li.append(row);
     ul.append(li);
+    rows.push(row);
   });
-  map.fitBounds(bounds.pad(0.2));
+  map.fitBounds(bounds, { padding: [48, 48], maxZoom: 15 });
 }
 
-$("notice").textContent = "Searching for restaurants…";
+notice.className = "notice is-loading";
+notice.innerHTML = '<span class="spinner" aria-hidden="true"></span>Finding restaurants near you…';
 try {
   const order = [country.cuisine, ...country.similar];
   const r = await fetch(`/api/restaurants?lat=${lat}&lng=${lng}&cuisines=${encodeURIComponent(order.join(","))}`);
@@ -119,14 +190,21 @@ try {
   const by = await r.json();
   const hit = order.find((c) => by[c]?.length >= 2) ?? order.find((c) => by[c]?.length);
   renderPlaces(hit ? { cuisine: hit, places: by[hit] } : { cuisine: null, places: [] });
-} catch (e) {
-  $("notice").textContent = "Restaurant search failed. The free map service may be busy; try again in a moment.";
+} catch {
+  notice.className = "notice is-fallback";
+  notice.textContent = "Restaurant search is unavailable right now. Please try again in a moment.";
 }
 
 // ---- Spin again ----
-$("again").addEventListener("click", () => {
+const again = $("again");
+again.addEventListener("click", async () => {
+  again.disabled = true;
+  $("panel-body").classList.add("is-leaving");
   const pool = countries.filter((c) => c.code !== country.code);
   const pick = pool[Math.floor(Math.random() * pool.length)];
+  localStorage.setItem("last", pick.code);
+  await rollDice(again);
   params.set("country", pick.code);
   location.search = params.toString();
 });
+addEventListener("pageshow", () => { again.disabled = false; $("panel-body").classList.remove("is-leaving"); });

@@ -3,32 +3,59 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Random Cuisine</title>
+  <title>Random Cuisine: let the world choose dinner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="home">
-  <main>
-    <h1>🌍 Random Cuisine</h1>
-    <p class="sub">Spin for a country, then eat your way there.</p>
+<body class="page-home">
+  <header class="site-header">
+    <a class="wordmark" href="index.html">Random <em>Cuisine</em></a>
+    <span class="header-meta" id="country-count"></span>
+  </header>
 
-    <section class="card" id="location">
-      <h2>1. Where are you?</h2>
-      <div class="search-wrap">
-        <input id="loc-input" placeholder="Search for a city or address…" autocomplete="off" aria-label="City or address" role="combobox" aria-expanded="false" aria-controls="suggestions">
-        <button id="use-gps" type="button" title="Use my current location">📍 Use my location</button>
-        <ul id="suggestions" role="listbox" hidden></ul>
-      </div>
-      <p class="hint">…or click the map to drop a pin.</p>
-      <div id="picker-map"></div>
-      <p id="loc-status" class="status">No location chosen yet.</p>
+  <main class="home">
+    <section class="home-intro">
+      <p class="eyebrow">Dinner roulette</p>
+      <h1 class="display">Let the world <em>choose dinner.</em></h1>
+      <p class="lead">Spin to land on a country. We'll show you what to order and where to find it near you.</p>
+
+      <ol class="steps">
+        <li>
+          <div class="step-head"><span class="step-num">01</span><h2 class="step-title">Set your location</h2></div>
+          <div class="field">
+            <span class="field-icon" data-icon="search"></span>
+            <input id="loc-input" class="input" placeholder="Search a city or address" autocomplete="off"
+                   aria-label="City or address" role="combobox" aria-expanded="false" aria-controls="suggestions" aria-autocomplete="list">
+            <ul id="suggestions" class="listbox" role="listbox" hidden></ul>
+          </div>
+          <div class="field-row">
+            <button id="use-gps" class="btn btn-ghost btn-sm" type="button"><span data-icon="locate"></span>Use my location</button>
+            <span class="sep" aria-hidden="true"></span>
+            <span>or drop a pin on the map</span>
+          </div>
+        </li>
+        <li>
+          <div class="step-head"><span class="step-num">02</span><h2 class="step-title">Spin the globe</h2></div>
+          <button id="spin" class="btn btn-primary btn-lg" type="button"><span data-dice></span>Spin</button>
+          <div id="reveal" class="reveal" aria-live="polite"></div>
+        </li>
+      </ol>
     </section>
 
-    <h2 class="step">2. Pick a country</h2>
-    <button id="spin">Spin!</button>
-    <div id="slot" aria-live="polite"></div>
+    <section class="home-map" aria-label="Location map">
+      <div id="picker-map"></div>
+      <span class="map-hint">Click to drop a pin</span>
+      <div id="map-caption" class="map-caption"><span class="dot"></span><span id="loc-status">No location set</span></div>
+    </section>
   </main>
+
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.1.4/leaflet-maplibre-gl.js"></script>
   <script type="module" src="home.js"></script>
 </body>
 </html>

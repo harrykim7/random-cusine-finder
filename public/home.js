@@ -1,22 +1,32 @@
+import { addBasemap, hydrateIcons, icons, rollDice, wait } from "./ui.js";
+
 const $ = (id) => document.getElementById(id);
+hydrateIcons();
+
 const countries = await fetch("data/countries.json").then((r) => r.json());
+$("country-count").textContent = `${countries.length} countries`;
 
 let loc = null; // { lat, lng, label }
 try { loc = JSON.parse(localStorage.getItem("loc")); } catch {}
 
+// ---- Status caption ----
+function setStatus(text, state = "") {
+  $("loc-status").textContent = text;
+  $("map-caption").className = "map-caption" + (state ? " is-" + state : "");
+}
+
 // ---- Map picker ----
-const map = L.map("picker-map").setView(loc ? [loc.lat, loc.lng] : [20, 0], loc ? 11 : 2);
-L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-  maxZoom: 19, attribution: "&copy; OpenStreetMap contributors"
-}).addTo(map);
+const map = L.map("picker-map", { zoomControl: true }).setView(loc ? [loc.lat, loc.lng] : [25, 10], loc ? 12 : 2);
+addBasemap(map);
+const youIcon = L.divIcon({ className: "", html: '<div class="you-marker"></div>', iconSize: [18, 18], iconAnchor: [9, 9] });
 let pin = null;
 
 function setLoc(lat, lng, label, { fly = true } = {}) {
   loc = { lat, lng, label };
   localStorage.setItem("loc", JSON.stringify(loc));
-  if (pin) pin.setLatLng([lat, lng]); else pin = L.marker([lat, lng]).addTo(map);
-  if (fly) map.setView([lat, lng], Math.max(map.getZoom(), 11));
-  $("loc-status").textContent = "📍 " + label;
+  if (pin) pin.setLatLng([lat, lng]); else pin = L.marker([lat, lng], { icon: youIcon }).addTo(map);
+  if (fly) map.flyTo([lat, lng], Math.max(map.getZoom(), 12), { duration: 0.8 });
+  setStatus(label, "set");
 }
 if (loc) setLoc(loc.lat, loc.lng, loc.label, { fly: false });
 
@@ -24,9 +34,9 @@ map.on("click", async (e) => {
   const { lat, lng } = e.latlng;
   setLoc(lat, lng, "Dropped pin", { fly: false });
   try {
-    const r = await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=10&lat=${lat}&lon=${lng}`).then((r) => r.json());
+    const r = await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=14&lat=${lat}&lon=${lng}`).then((r) => r.json());
     const a = r.address || {};
-    const name = [a.city || a.town || a.village || a.county, a.state, a.country].filter(Boolean).join(", ");
+    const name = [a.neighbourhood || a.suburb, a.city || a.town || a.village || a.county, a.country].filter(Boolean).join(", ");
     if (name && loc.lat === lat) setLoc(lat, lng, name, { fly: false });
   } catch {}
 });
@@ -36,12 +46,16 @@ const input = $("loc-input"), list = $("suggestions");
 let timer, results = [], active = -1, seq = 0;
 
 function closeList() { list.hidden = true; input.setAttribute("aria-expanded", "false"); active = -1; }
-function highlight() { [...list.children].forEach((li, i) => li.classList.toggle("active", i === active)); }
+function highlight() {
+  [...list.children].forEach((li, i) => li.classList.toggle("active", i === active));
+  list.children[active]?.scrollIntoView({ block: "nearest" });
+}
 function choose(i) {
   const r = results[i]; if (!r) return;
-  input.value = r.short;
-  setLoc(r.lat, r.lng, r.label);
+  input.value = r.primary;
+  setLoc(r.lat, r.lng, [r.primary, r.country].filter(Boolean).join(", "));
   closeList();
+  input.blur();
 }
 
 input.addEventListener("input", () => {
@@ -52,23 +66,25 @@ input.addEventListener("input", () => {
     const mine = ++seq;
     try {
       const data = await fetch("https://nominatim.openstreetmap.org/search?format=jsonv2&limit=6&addressdetails=1&q=" + encodeURIComponent(q)).then((r) => r.json());
-      if (mine !== seq) return; // stale response
-      results = data.map((d) => ({
-        lat: +d.lat, lng: +d.lon, label: d.display_name,
-        short: d.display_name.split(",").slice(0, 2).join(",").trim()
-      }));
+      if (mine !== seq) return;
+      results = data.map((d) => {
+        const parts = d.display_name.split(",").map((s) => s.trim());
+        return { lat: +d.lat, lng: +d.lon, primary: d.name || parts[0], secondary: parts.slice(1).join(", "), country: d.address?.country };
+      });
       list.innerHTML = "";
-      if (!results.length) { list.innerHTML = '<li class="none">No matches</li>'; }
+      if (!results.length) list.innerHTML = '<li class="empty">No matches found</li>';
       results.forEach((r, i) => {
         const li = document.createElement("li");
         li.setAttribute("role", "option");
-        li.textContent = r.label;
+        const p = document.createElement("span"); p.className = "primary"; p.textContent = r.primary;
+        const s = document.createElement("span"); s.className = "secondary"; s.textContent = r.secondary;
+        li.append(p, s);
         li.addEventListener("mousedown", (e) => { e.preventDefault(); choose(i); });
         list.append(li);
       });
       list.hidden = false; input.setAttribute("aria-expanded", "true"); active = -1;
     } catch { closeList(); }
-  }, 350);
+  }, 300);
 });
 
 input.addEventListener("keydown", (e) => {
@@ -81,28 +97,51 @@ input.addEventListener("keydown", (e) => {
 input.addEventListener("blur", closeList);
 
 $("use-gps").addEventListener("click", () => {
-  $("loc-status").textContent = "Finding you…";
+  setStatus("Finding you…");
   navigator.geolocation?.getCurrentPosition(
     (p) => { input.value = ""; setLoc(p.coords.latitude, p.coords.longitude, "Your current location"); },
-    () => { $("loc-status").textContent = "Couldn't get your location. Search or click the map instead."; }
+    () => setStatus("Location unavailable. Search or drop a pin instead.", "warning")
   );
 });
 
 // ---- Spin ----
-$("spin").addEventListener("click", async () => {
-  if (!loc) { $("loc-status").textContent = "⚠️ Choose a location first (search, GPS, or click the map)."; $("location").scrollIntoView({ behavior: "smooth" }); return; }
-  $("spin").disabled = true;
+const spinBtn = $("spin"), reveal = $("reveal");
+
+function showCountry(c) {
+  reveal.innerHTML = "";
+  const f = document.createElement("span"); f.className = "flag"; f.textContent = c.flag;
+  const n = document.createElement("span"); n.className = "name"; n.textContent = c.name;
+  reveal.append(f, n);
+}
+
+spinBtn.addEventListener("click", async () => {
+  if (!loc) {
+    setStatus("Set a location first", "warning");
+    input.focus();
+    return;
+  }
+  spinBtn.disabled = true;
+  reveal.classList.remove("settled");
+
   const pool = countries.filter((c) => c.code !== localStorage.getItem("last"));
   const pick = pool[Math.floor(Math.random() * pool.length)];
-  const slot = $("slot");
-  const end = Date.now() + 1400;
-  while (Date.now() < end) {
-    slot.textContent = countries[Math.floor(Math.random() * countries.length)].flag;
-    await new Promise((r) => setTimeout(r, 80));
+
+  // Slot-machine shuffle that decelerates, running alongside the dice roll.
+  const dice = rollDice(spinBtn);
+  const steps = 16;
+  for (let i = 0; i < steps; i++) {
+    showCountry(countries[Math.floor(Math.random() * countries.length)]);
+    await wait(40 + Math.pow(i / steps, 2.2) * 220);
   }
-  slot.textContent = pick.flag + " " + pick.name + "!";
+  await dice;
+  showCountry(pick);
+  reveal.classList.add("settled");
   localStorage.setItem("last", pick.code);
-  await new Promise((r) => setTimeout(r, 700));
+
+  await wait(900);
   const q = new URLSearchParams({ country: pick.code, lat: loc.lat, lng: loc.lng, place: loc.label });
   location.href = "results.html?" + q;
 });
+
+// Re-enable the button if the user comes back via the browser's back button.
+addEventListener("pageshow", () => { spinBtn.disabled = false; });
