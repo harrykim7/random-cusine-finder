@@ -3209,5 +3209,1456 @@
     "vegetarian": true
    }
   ]
+ },
+ {
+  "code": "TJ",
+  "name": "Tajikistan",
+  "flag": "🇹🇯",
+  "cuisine": "Tajik",
+  "similar": [
+   {
+    "cuisine": "Uzbek",
+    "sharedDishes": [
+     "Plov",
+     "Samsa",
+     "Manti"
+    ]
+   },
+   {
+    "cuisine": "Afghan",
+    "sharedDishes": [
+     "Mantu",
+     "Pulao"
+    ]
+   },
+   {
+    "cuisine": "Persian",
+    "sharedDishes": [
+     "Kebabs",
+     "Rice pilafs"
+    ]
+   }
+  ],
+  "aliases": [
+   "tajik",
+   "tajikistan",
+   "dushanbe",
+   "pamir",
+   "qurutob"
+  ],
+  "region": "Central Asia",
+  "cuisineWiki": "Tajik cuisine",
+  "staples": [
+   "Rice",
+   "Lamb",
+   "Flatbread",
+   "Dried yogurt (qurut)"
+  ],
+  "flavors": "Rustic and comforting: rice, lamb, bread and tangy dried yogurt, with fresh herbs and onions.",
+  "fact": "Qurutob, the national dish, is shared by hand from a single wooden platter.",
+  "dishes": [
+   {
+    "name": "Qurutob",
+    "wiki": "Qurutob",
+    "description": "Torn flatbread soaked in qurut sauce, topped with onions and herbs",
+    "vegetarian": true
+   },
+   {
+    "name": "Oshi palov",
+    "wiki": "Pilaf",
+    "description": "Rice cooked with lamb, carrots and chickpeas"
+   },
+   {
+    "name": "Sambusa",
+    "wiki": "Samosa",
+    "description": "Tandoor-baked pastry filled with spiced lamb and onion"
+   },
+   {
+    "name": "Mantu",
+    "wiki": "Manti (food)",
+    "description": "Steamed dumplings of minced lamb and onion"
+   },
+   {
+    "name": "Shashlik",
+    "wiki": "Shashlik",
+    "description": "Charcoal-grilled skewers of marinated meat"
+   }
+  ]
+ },
+ {
+  "code": "KG",
+  "name": "Kyrgyzstan",
+  "flag": "🇰🇬",
+  "cuisine": "Kyrgyz",
+  "similar": [
+   {
+    "cuisine": "Uzbek",
+    "sharedDishes": [
+     "Lagman",
+     "Plov",
+     "Manti"
+    ]
+   },
+   {
+    "cuisine": "Kazakh",
+    "sharedDishes": [
+     "Beshbarmak",
+     "Boorsok"
+    ]
+   },
+   {
+    "cuisine": "Russian",
+    "sharedDishes": [
+     "Dumplings"
+    ]
+   }
+  ],
+  "aliases": [
+   "kyrgyz",
+   "kyrgyzstan",
+   "bishkek",
+   "issyk"
+  ],
+  "region": "Central Asia",
+  "cuisineWiki": "Kyrgyz cuisine",
+  "staples": [
+   "Mutton",
+   "Noodles",
+   "Dairy",
+   "Flatbread"
+  ],
+  "flavors": "Nomadic and hearty: boiled and stewed meats, hand-pulled noodles, fermented milk.",
+  "fact": "Beshbarmak means \"five fingers\", because it is traditionally eaten by hand.",
+  "dishes": [
+   {
+    "name": "Beshbarmak",
+    "wiki": "Beshbarmak",
+    "description": "Boiled meat over flat noodles with onion broth"
+   },
+   {
+    "name": "Lagman",
+    "wiki": "Laghman (food)",
+    "description": "Hand-pulled noodles with stir-fried meat and vegetables"
+   },
+   {
+    "name": "Kuurdak",
+    "wiki": "Kuurdak",
+    "description": "Fried meat and offal with onions"
+   },
+   {
+    "name": "Manti",
+    "wiki": "Manti (food)",
+    "description": "Large steamed dumplings with lamb and pumpkin"
+   },
+   {
+    "name": "Boorsok",
+    "wiki": "Baursak",
+    "description": "Puffy fried dough pieces served at every celebration",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "KZ",
+  "name": "Kazakhstan",
+  "flag": "🇰🇿",
+  "cuisine": "Kazakh",
+  "similar": [
+   {
+    "cuisine": "Uzbek",
+    "sharedDishes": [
+     "Plov",
+     "Manti",
+     "Lagman"
+    ]
+   },
+   {
+    "cuisine": "Kyrgyz",
+    "sharedDishes": [
+     "Beshbarmak"
+    ]
+   },
+   {
+    "cuisine": "Russian",
+    "sharedDishes": [
+     "Pelmeni"
+    ]
+   }
+  ],
+  "aliases": [
+   "kazakh",
+   "kazakhstan",
+   "almaty",
+   "astana",
+   "beshbarmak"
+  ],
+  "region": "Central Asia",
+  "cuisineWiki": "Kazakh cuisine",
+  "staples": [
+   "Horse meat",
+   "Mutton",
+   "Dairy",
+   "Noodles"
+  ],
+  "flavors": "Meat-centred steppe cooking, gently seasoned, with plenty of dairy and bread.",
+  "fact": "The wild ancestors of the apple grow in Kazakhstan; Almaty's name is linked to apples.",
+  "dishes": [
+   {
+    "name": "Beshbarmak",
+    "wiki": "Beshbarmak",
+    "description": "Boiled meat and flat noodles, the national dish"
+   },
+   {
+    "name": "Kazy",
+    "wiki": "Kazy",
+    "description": "Spiced horse-meat sausage"
+   },
+   {
+    "name": "Manti",
+    "wiki": "Manti (food)",
+    "description": "Steamed dumplings filled with lamb and onion"
+   },
+   {
+    "name": "Baursak",
+    "wiki": "Baursak",
+    "description": "Golden fried dough, served with tea",
+    "vegetarian": true
+   },
+   {
+    "name": "Kurt",
+    "wiki": "Qurut",
+    "description": "Salty dried balls of strained yogurt",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "BT",
+  "name": "Bhutan",
+  "flag": "🇧🇹",
+  "cuisine": "Bhutanese",
+  "similar": [
+   {
+    "cuisine": "Nepalese",
+    "sharedDishes": [
+     "Momo",
+     "Thukpa"
+    ]
+   },
+   {
+    "cuisine": "Indian",
+    "sharedDishes": [
+     "Curries",
+     "Dal"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "bhutanese",
+   "bhutan",
+   "thimphu",
+   "ema datshi"
+  ],
+  "region": "South Asia",
+  "cuisineWiki": "Bhutanese cuisine",
+  "staples": [
+   "Red rice",
+   "Chillies",
+   "Cheese",
+   "Buckwheat"
+  ],
+  "flavors": "Fiery and cheesy: chillies are cooked as a vegetable, not a seasoning.",
+  "fact": "Ema datshi, chillies stewed with cheese, is the national dish.",
+  "dishes": [
+   {
+    "name": "Ema datshi",
+    "wiki": "Ema datshi",
+    "description": "Green chillies stewed in a melted cheese sauce",
+    "vegetarian": true
+   },
+   {
+    "name": "Red rice",
+    "wiki": "Bhutanese red rice",
+    "description": "Nutty, semi-milled rice grown at high altitude",
+    "vegetarian": true
+   },
+   {
+    "name": "Momo",
+    "wiki": "Momo (food)",
+    "description": "Steamed dumplings with meat or cheese"
+   },
+   {
+    "name": "Thukpa",
+    "wiki": "Thukpa",
+    "description": "Hearty noodle soup with vegetables or meat"
+   },
+   {
+    "name": "Suja",
+    "wiki": "Butter tea",
+    "description": "Salted tea churned with butter",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "PY",
+  "name": "Paraguay",
+  "flag": "🇵🇾",
+  "cuisine": "Paraguayan",
+  "similar": [
+   {
+    "cuisine": "Argentinian",
+    "sharedDishes": [
+     "Asado",
+     "Empanadas"
+    ]
+   },
+   {
+    "cuisine": "Brazilian",
+    "sharedDishes": [
+     "Grilled meats",
+     "Cheese breads"
+    ]
+   },
+   {
+    "cuisine": "Latin American",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "paraguayan",
+   "paraguay",
+   "asuncion",
+   "chipa"
+  ],
+  "region": "South America",
+  "cuisineWiki": "Paraguayan cuisine",
+  "staples": [
+   "Corn",
+   "Cassava",
+   "Cheese",
+   "Beef"
+  ],
+  "flavors": "Corn, cassava and cheese, with grilled beef and Guaraní roots.",
+  "fact": "Paraguay is officially bilingual, and many dish names, like mbejú, come from Guaraní.",
+  "dishes": [
+   {
+    "name": "Sopa paraguaya",
+    "wiki": "Sopa paraguaya",
+    "description": "Savory cornbread with cheese and onion: a 'solid soup'",
+    "vegetarian": true
+   },
+   {
+    "name": "Chipa",
+    "wiki": "Chipa",
+    "description": "Small cheese and cassava-starch breads",
+    "vegetarian": true
+   },
+   {
+    "name": "Mbejú",
+    "wiki": "Mbejú",
+    "description": "Cassava-starch and cheese pancake",
+    "vegetarian": true
+   },
+   {
+    "name": "Chipa guasu",
+    "wiki": "Chipa guasu",
+    "description": "Baked fresh-corn and cheese pie",
+    "vegetarian": true
+   },
+   {
+    "name": "Asado",
+    "wiki": "Asado",
+    "description": "Beef and sausages slow-grilled over wood"
+   }
+  ]
+ },
+ {
+  "code": "UY",
+  "name": "Uruguay",
+  "flag": "🇺🇾",
+  "cuisine": "Uruguayan",
+  "similar": [
+   {
+    "cuisine": "Argentinian",
+    "sharedDishes": [
+     "Asado",
+     "Milanesa",
+     "Choripán"
+    ]
+   },
+   {
+    "cuisine": "Brazilian",
+    "sharedDishes": [
+     "Grilled meats"
+    ]
+   },
+   {
+    "cuisine": "Latin American",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "uruguayan",
+   "uruguay",
+   "montevideo",
+   "chivito"
+  ],
+  "region": "South America",
+  "cuisineWiki": "Uruguayan cuisine",
+  "staples": [
+   "Beef",
+   "Bread",
+   "Dulce de leche",
+   "Mate"
+  ],
+  "flavors": "Grill-centred and generous, with Italian and Spanish touches.",
+  "fact": "Uruguayans eat more beef per person than almost anyone else in the world.",
+  "dishes": [
+   {
+    "name": "Chivito",
+    "wiki": "Chivito (sandwich)",
+    "description": "Steak sandwich with ham, cheese, egg and more"
+   },
+   {
+    "name": "Asado",
+    "wiki": "Asado",
+    "description": "Mixed cuts grilled slowly over embers"
+   },
+   {
+    "name": "Choripán",
+    "wiki": "Choripán",
+    "description": "Grilled chorizo in crusty bread with chimichurri"
+   },
+   {
+    "name": "Torta frita",
+    "wiki": "Torta frita",
+    "description": "Fried dough eaten on rainy days",
+    "vegetarian": true
+   },
+   {
+    "name": "Fainá",
+    "wiki": "Farinata",
+    "description": "Thin, crisp chickpea-flour flatbread",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "LK",
+  "name": "Sri Lanka",
+  "flag": "🇱🇰",
+  "cuisine": "Sri Lankan",
+  "similar": [
+   {
+    "cuisine": "Indian",
+    "sharedDishes": [
+     "Dosa",
+     "Curries",
+     "Biryani"
+    ]
+   },
+   {
+    "cuisine": "Malaysian",
+    "sharedDishes": [
+     "Roti",
+     "Curries"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "sri lankan",
+   "sri lanka",
+   "lankan",
+   "ceylon",
+   "colombo",
+   "kottu"
+  ],
+  "region": "South Asia",
+  "cuisineWiki": "Sri Lankan cuisine",
+  "staples": [
+   "Rice",
+   "Coconut",
+   "Chilli",
+   "Curry leaves"
+  ],
+  "flavors": "Coconut-rich and spicy, with roasted curry powders and sour tamarind.",
+  "fact": "Sri Lanka is one of the world's largest tea exporters, sold as Ceylon tea.",
+  "dishes": [
+   {
+    "name": "Kiribath",
+    "wiki": "Kiribath",
+    "description": "Coconut milk rice, served at celebrations with chilli sambol",
+    "vegetarian": true
+   },
+   {
+    "name": "Hoppers",
+    "wiki": "Appam",
+    "description": "Bowl-shaped crispy rice-flour and coconut pancakes",
+    "vegetarian": true
+   },
+   {
+    "name": "Kottu",
+    "wiki": "Kottu",
+    "description": "Chopped flatbread stir-fried with vegetables, egg and meat"
+   },
+   {
+    "name": "String hoppers",
+    "wiki": "Idiyappam",
+    "description": "Steamed nests of rice noodles",
+    "vegetarian": true
+   },
+   {
+    "name": "Lamprais",
+    "wiki": "Lamprais",
+    "description": "Rice and curries baked in a banana leaf"
+   }
+  ]
+ },
+ {
+  "code": "MM",
+  "name": "Myanmar",
+  "flag": "🇲🇲",
+  "cuisine": "Burmese",
+  "similar": [
+   {
+    "cuisine": "Thai",
+    "sharedDishes": [
+     "Curries",
+     "Noodle soups"
+    ]
+   },
+   {
+    "cuisine": "Indian",
+    "sharedDishes": [
+     "Curries",
+     "Biryani"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "burmese",
+   "burma",
+   "myanmar",
+   "yangon",
+   "rangoon",
+   "mandalay",
+   "mohinga"
+  ],
+  "region": "Southeast Asia",
+  "cuisineWiki": "Burmese cuisine",
+  "staples": [
+   "Rice",
+   "Noodles",
+   "Fish sauce",
+   "Fermented tea leaves"
+  ],
+  "flavors": "Savory, sour and earthy, with fermented flavours and crunchy textures.",
+  "fact": "Myanmar is one of the few places where tea is eaten as well as drunk.",
+  "dishes": [
+   {
+    "name": "Mohinga",
+    "wiki": "Mohinga",
+    "description": "Fish and lemongrass noodle soup, the national breakfast"
+   },
+   {
+    "name": "Tea leaf salad",
+    "wiki": "Lahpet",
+    "description": "Fermented tea leaves with crunchy beans and nuts"
+   },
+   {
+    "name": "Ohn no khao swè",
+    "wiki": "Ohn no khao swè",
+    "description": "Coconut chicken noodle soup"
+   },
+   {
+    "name": "Burmese curry",
+    "wiki": "Burmese curry",
+    "description": "Slow-cooked curries rich with oil and spice"
+   },
+   {
+    "name": "Burmese tofu",
+    "wiki": "Burmese tofu",
+    "description": "Chickpea-flour tofu, fried or in salads",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "KH",
+  "name": "Cambodia",
+  "flag": "🇰🇭",
+  "cuisine": "Cambodian",
+  "similar": [
+   {
+    "cuisine": "Vietnamese",
+    "sharedDishes": [
+     "Noodle soups",
+     "Baguette sandwiches"
+    ]
+   },
+   {
+    "cuisine": "Thai",
+    "sharedDishes": [
+     "Curries",
+     "Papaya salad"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "cambodian",
+   "cambodia",
+   "khmer",
+   "phnom penh",
+   "angkor",
+   "amok"
+  ],
+  "region": "Southeast Asia",
+  "cuisineWiki": "Cambodian cuisine",
+  "staples": [
+   "Rice",
+   "Fish",
+   "Kroeung paste",
+   "Palm sugar"
+  ],
+  "flavors": "Balanced and herbal, built on kroeung paste and fermented fish.",
+  "fact": "Prahok, a fermented fish paste, is so central to Khmer cooking it's called Cambodian cheese.",
+  "dishes": [
+   {
+    "name": "Fish amok",
+    "wiki": "Fish amok",
+    "description": "Fish steamed in coconut curry custard in a banana leaf"
+   },
+   {
+    "name": "Lok lak",
+    "wiki": "Beef lok lak",
+    "description": "Stir-fried beef with lime-pepper dip"
+   },
+   {
+    "name": "Kuy teav",
+    "wiki": "Kuy teav",
+    "description": "Pork broth noodle soup, eaten for breakfast"
+   },
+   {
+    "name": "Num banh chok",
+    "wiki": "Num banhchok",
+    "description": "Rice noodles with fish and lemongrass curry"
+   },
+   {
+    "name": "Num ansom chek",
+    "wiki": "Num ansom",
+    "description": "Sticky rice and banana steamed in a banana leaf",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "LA",
+  "name": "Laos",
+  "flag": "🇱🇦",
+  "cuisine": "Lao",
+  "similar": [
+   {
+    "cuisine": "Thai",
+    "sharedDishes": [
+     "Larb",
+     "Papaya salad",
+     "Sticky rice"
+    ]
+   },
+   {
+    "cuisine": "Vietnamese",
+    "sharedDishes": [
+     "Noodle soups"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "laotian",
+   "laos",
+   "vientiane",
+   "luang prabang"
+  ],
+  "region": "Southeast Asia",
+  "cuisineWiki": "Lao cuisine",
+  "staples": [
+   "Sticky rice",
+   "Fresh herbs",
+   "Fish sauce",
+   "Chillies"
+  ],
+  "flavors": "Fresh, herbal and punchy: lime, chilli and toasted rice.",
+  "fact": "Laos eats more sticky rice per person than any other country.",
+  "dishes": [
+   {
+    "name": "Larb",
+    "wiki": "Larb",
+    "description": "Minced meat salad with lime, herbs and toasted rice"
+   },
+   {
+    "name": "Tam mak hoong",
+    "wiki": "Green papaya salad",
+    "description": "Pounded green papaya salad"
+   },
+   {
+    "name": "Sticky rice",
+    "wiki": "Glutinous rice",
+    "description": "Steamed sticky rice, eaten by hand",
+    "vegetarian": true
+   },
+   {
+    "name": "Khao piak sen",
+    "wiki": "Khao piak sen",
+    "description": "Thick tapioca noodle soup"
+   },
+   {
+    "name": "Khao poon",
+    "wiki": "Khao poon",
+    "description": "Spicy rice-vermicelli soup"
+   }
+  ]
+ },
+ {
+  "code": "MN",
+  "name": "Mongolia",
+  "flag": "🇲🇳",
+  "cuisine": "Mongolian",
+  "similar": [
+   {
+    "cuisine": "Chinese",
+    "sharedDishes": [
+     "Dumplings",
+     "Noodles"
+    ]
+   },
+   {
+    "cuisine": "Russian",
+    "sharedDishes": [
+     "Dumplings (pelmeni)"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "mongolian",
+   "mongolia",
+   "ulaanbaatar",
+   "buuz"
+  ],
+  "region": "East Asia",
+  "cuisineWiki": "Mongolian cuisine",
+  "staples": [
+   "Mutton",
+   "Dairy",
+   "Flour",
+   "Beef"
+  ],
+  "flavors": "Simple, hearty food for a harsh climate: meat, dough and dairy.",
+  "fact": "Herders traditionally eat dairy \"white foods\" in summer and meat \"red foods\" in winter.",
+  "dishes": [
+   {
+    "name": "Buuz",
+    "wiki": "Buuz",
+    "description": "Steamed meat dumplings, a Lunar New Year staple"
+   },
+   {
+    "name": "Khuushuur",
+    "wiki": "Khuushuur",
+    "description": "Fried flat meat pastries"
+   },
+   {
+    "name": "Tsuivan",
+    "wiki": "Tsuivan",
+    "description": "Stir-fried noodles with meat and vegetables"
+   },
+   {
+    "name": "Khorkhog",
+    "wiki": "Khorkhog",
+    "description": "Mutton cooked with hot stones in a sealed pot"
+   },
+   {
+    "name": "Aaruul",
+    "wiki": "Aaruul",
+    "description": "Dried curds, a common snack",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "AM",
+  "name": "Armenia",
+  "flag": "🇦🇲",
+  "cuisine": "Armenian",
+  "similar": [
+   {
+    "cuisine": "Lebanese",
+    "sharedDishes": [
+     "Dolma",
+     "Kebabs"
+    ]
+   },
+   {
+    "cuisine": "Georgian",
+    "sharedDishes": [
+     "Grilled meats",
+     "Cheese breads"
+    ]
+   },
+   {
+    "cuisine": "Middle Eastern",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "armenian",
+   "armenia",
+   "yerevan",
+   "ararat",
+   "khorovats"
+  ],
+  "region": "Caucasus",
+  "cuisineWiki": "Armenian cuisine",
+  "staples": [
+   "Lavash",
+   "Lamb",
+   "Apricots",
+   "Herbs"
+  ],
+  "flavors": "Herbal and smoky, with grilled meats, stuffed vegetables and dried fruit.",
+  "fact": "Armenian lavash-making is on UNESCO's intangible heritage list.",
+  "dishes": [
+   {
+    "name": "Khorovats",
+    "wiki": "Khorovats",
+    "description": "Grilled skewers of pork or lamb"
+   },
+   {
+    "name": "Dolma",
+    "wiki": "Dolma",
+    "description": "Vine leaves stuffed with meat, rice and herbs"
+   },
+   {
+    "name": "Lavash",
+    "wiki": "Lavash",
+    "description": "Thin, soft flatbread",
+    "vegetarian": true
+   },
+   {
+    "name": "Harissa",
+    "wiki": "Harissa (dish)",
+    "description": "Slow-cooked wheat and chicken porridge"
+   },
+   {
+    "name": "Ghapama",
+    "wiki": "Ghapama",
+    "description": "Pumpkin stuffed with rice, nuts and dried fruit",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "AZ",
+  "name": "Azerbaijan",
+  "flag": "🇦🇿",
+  "cuisine": "Azerbaijani",
+  "similar": [
+   {
+    "cuisine": "Turkish",
+    "sharedDishes": [
+     "Kebabs",
+     "Dolma",
+     "Pide"
+    ]
+   },
+   {
+    "cuisine": "Persian",
+    "sharedDishes": [
+     "Rice pilafs",
+     "Kebabs"
+    ]
+   },
+   {
+    "cuisine": "Middle Eastern",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "azerbaijani",
+   "azeri",
+   "azerbaijan",
+   "baku"
+  ],
+  "region": "Caucasus",
+  "cuisineWiki": "Azerbaijani cuisine",
+  "staples": [
+   "Rice",
+   "Lamb",
+   "Saffron",
+   "Herbs"
+  ],
+  "flavors": "Fragrant and herb-heavy, with saffron, chestnuts, sumac and dried fruit.",
+  "fact": "Azerbaijan's tradition of making and sharing dolma is on UNESCO's list.",
+  "dishes": [
+   {
+    "name": "Plov",
+    "wiki": "Pilaf",
+    "description": "Saffron rice with lamb, chestnuts and dried fruit"
+   },
+   {
+    "name": "Dolma",
+    "wiki": "Dolma",
+    "description": "Vine leaves or vegetables stuffed with meat and rice"
+   },
+   {
+    "name": "Qutab",
+    "wiki": "Qutab",
+    "description": "Thin stuffed flatbreads with herbs or meat",
+    "vegetarian": true
+   },
+   {
+    "name": "Dushbara",
+    "wiki": "Dushbara",
+    "description": "Tiny lamb dumplings in broth"
+   },
+   {
+    "name": "Lula kebab",
+    "wiki": "Lula kebab",
+    "description": "Minced lamb kebab grilled on a skewer"
+   }
+  ]
+ },
+ {
+  "code": "SN",
+  "name": "Senegal",
+  "flag": "🇸🇳",
+  "cuisine": "Senegalese",
+  "similar": [
+   {
+    "cuisine": "West African",
+    "sharedDishes": [
+     "Jollof rice",
+     "Peanut stew"
+    ]
+   },
+   {
+    "cuisine": "Nigerian",
+    "sharedDishes": [
+     "Jollof rice",
+     "Akara"
+    ]
+   },
+   {
+    "cuisine": "African",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "senegalese",
+   "senegal",
+   "dakar",
+   "teranga",
+   "thieboudienne"
+  ],
+  "region": "West Africa",
+  "cuisineWiki": "Senegalese cuisine",
+  "staples": [
+   "Rice",
+   "Fish",
+   "Peanuts",
+   "Onions"
+  ],
+  "flavors": "Bold and tangy: onions, lime, peanuts and slow-cooked fish.",
+  "fact": "Thiéboudienne, the national dish, was added to UNESCO's heritage list in 2021.",
+  "dishes": [
+   {
+    "name": "Thiéboudienne",
+    "wiki": "Thieboudienne",
+    "description": "Fish and broken rice cooked in tomato sauce"
+   },
+   {
+    "name": "Yassa",
+    "wiki": "Yassa (food)",
+    "description": "Chicken or fish in lemon and caramelised onion"
+   },
+   {
+    "name": "Mafé",
+    "wiki": "Maafe",
+    "description": "Peanut stew with meat and vegetables"
+   },
+   {
+    "name": "Akara",
+    "wiki": "Akara",
+    "description": "Black-eyed pea fritters",
+    "vegetarian": true
+   },
+   {
+    "name": "Thiakry",
+    "wiki": "Thiakry",
+    "description": "Millet couscous with sweet yogurt",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "GH",
+  "name": "Ghana",
+  "flag": "🇬🇭",
+  "cuisine": "Ghanaian",
+  "similar": [
+   {
+    "cuisine": "Nigerian",
+    "sharedDishes": [
+     "Jollof rice",
+     "Fufu",
+     "Suya"
+    ]
+   },
+   {
+    "cuisine": "West African",
+    "sharedDishes": [
+     "Jollof rice"
+    ]
+   },
+   {
+    "cuisine": "African",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "ghanaian",
+   "ghana",
+   "accra",
+   "kumasi",
+   "waakye",
+   "kelewele"
+  ],
+  "region": "West Africa",
+  "cuisineWiki": "Ghanaian cuisine",
+  "staples": [
+   "Cassava",
+   "Plantain",
+   "Rice",
+   "Palm oil"
+  ],
+  "flavors": "Spicy and comforting, with soups, stews and fermented doughs.",
+  "fact": "Ghana and Nigeria have a long, friendly rivalry over who makes the best jollof.",
+  "dishes": [
+   {
+    "name": "Jollof rice",
+    "wiki": "Jollof rice",
+    "description": "Rice cooked in spicy tomato sauce"
+   },
+   {
+    "name": "Fufu",
+    "wiki": "Fufu",
+    "description": "Pounded cassava and plantain with light soup"
+   },
+   {
+    "name": "Waakye",
+    "wiki": "Waakye",
+    "description": "Rice and beans cooked with sorghum leaves",
+    "vegetarian": true
+   },
+   {
+    "name": "Kelewele",
+    "wiki": "Kelewele",
+    "description": "Spiced fried plantain cubes",
+    "vegetarian": true
+   },
+   {
+    "name": "Kenkey",
+    "wiki": "Kenkey",
+    "description": "Fermented corn dumpling, often with fried fish and pepper sauce"
+   }
+  ]
+ },
+ {
+  "code": "KE",
+  "name": "Kenya",
+  "flag": "🇰🇪",
+  "cuisine": "Kenyan",
+  "similar": [
+   {
+    "cuisine": "Ethiopian",
+    "sharedDishes": [
+     "Stews with greens"
+    ]
+   },
+   {
+    "cuisine": "Indian",
+    "sharedDishes": [
+     "Chapati",
+     "Pilau",
+     "Samosas"
+    ]
+   },
+   {
+    "cuisine": "African",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "kenyan",
+   "kenya",
+   "nairobi",
+   "mombasa",
+   "swahili",
+   "nyama choma"
+  ],
+  "region": "East Africa",
+  "cuisineWiki": "Kenyan cuisine",
+  "staples": [
+   "Maize",
+   "Greens",
+   "Beans",
+   "Goat"
+  ],
+  "flavors": "Simple and satisfying, with Swahili coast spices and Indian influence.",
+  "fact": "Chapati and pilau arrived through Indian Ocean trade and are now everyday Kenyan food.",
+  "dishes": [
+   {
+    "name": "Ugali",
+    "wiki": "Ugali",
+    "description": "Firm maize-flour porridge eaten by hand",
+    "vegetarian": true
+   },
+   {
+    "name": "Nyama choma",
+    "wiki": "Nyama choma",
+    "description": "Grilled goat or beef"
+   },
+   {
+    "name": "Sukuma wiki",
+    "wiki": "Sukuma wiki",
+    "description": "Collard greens sautéed with onion and tomato",
+    "vegetarian": true
+   },
+   {
+    "name": "Pilau",
+    "wiki": "Pilau",
+    "description": "Spiced rice with meat"
+   },
+   {
+    "name": "Mandazi",
+    "wiki": "Mandazi",
+    "description": "Lightly sweet fried dough",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "TN",
+  "name": "Tunisia",
+  "flag": "🇹🇳",
+  "cuisine": "Tunisian",
+  "similar": [
+   {
+    "cuisine": "Moroccan",
+    "sharedDishes": [
+     "Couscous",
+     "Tagines"
+    ]
+   },
+   {
+    "cuisine": "Lebanese",
+    "sharedDishes": [
+     "Mezze"
+    ]
+   },
+   {
+    "cuisine": "Mediterranean",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "tunisian",
+   "tunisia",
+   "tunis",
+   "carthage",
+   "brik"
+  ],
+  "region": "North Africa",
+  "cuisineWiki": "Tunisian cuisine",
+  "staples": [
+   "Semolina",
+   "Olive oil",
+   "Harissa",
+   "Chickpeas"
+  ],
+  "flavors": "Spicy and bright, with harissa, olive oil, caraway and preserved lemon.",
+  "fact": "Couscous traditions of Tunisia, Algeria, Mauritania and Morocco are jointly UNESCO-listed.",
+  "dishes": [
+   {
+    "name": "Couscous",
+    "wiki": "Couscous",
+    "description": "Steamed semolina with spicy fish or lamb stew"
+   },
+   {
+    "name": "Brik",
+    "wiki": "Brik",
+    "description": "Crisp fried pastry with egg and tuna"
+   },
+   {
+    "name": "Shakshouka",
+    "wiki": "Shakshouka",
+    "description": "Eggs poached in spicy tomato and pepper sauce",
+    "vegetarian": true
+   },
+   {
+    "name": "Lablabi",
+    "wiki": "Lablabi",
+    "description": "Chickpea soup with cumin and harissa over bread",
+    "vegetarian": true
+   },
+   {
+    "name": "Makroudh",
+    "wiki": "Makroudh",
+    "description": "Semolina pastries filled with dates",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "DZ",
+  "name": "Algeria",
+  "flag": "🇩🇿",
+  "cuisine": "Algerian",
+  "similar": [
+   {
+    "cuisine": "Moroccan",
+    "sharedDishes": [
+     "Couscous",
+     "Tagines",
+     "Harira"
+    ]
+   },
+   {
+    "cuisine": "Tunisian",
+    "sharedDishes": [
+     "Brik",
+     "Couscous"
+    ]
+   },
+   {
+    "cuisine": "Mediterranean",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "algerian",
+   "algeria",
+   "algiers",
+   "kabyle"
+  ],
+  "region": "North Africa",
+  "cuisineWiki": "Algerian cuisine",
+  "staples": [
+   "Semolina",
+   "Lamb",
+   "Chickpeas",
+   "Olive oil"
+  ],
+  "flavors": "Warmly spiced, mixing Berber, Arab, Ottoman and French influences.",
+  "fact": "Algeria is Africa's largest country, and couscous is eaten across it.",
+  "dishes": [
+   {
+    "name": "Couscous",
+    "wiki": "Couscous",
+    "description": "Steamed semolina with lamb and vegetables"
+   },
+   {
+    "name": "Chakhchoukha",
+    "wiki": "Chakhchoukha",
+    "description": "Torn flatbread in a spicy lamb stew"
+   },
+   {
+    "name": "Chorba frik",
+    "wiki": "Chorba frik",
+    "description": "Lamb and cracked green wheat soup"
+   },
+   {
+    "name": "Mhadjeb",
+    "wiki": "Mhadjeb",
+    "description": "Folded semolina flatbread with tomato and onion",
+    "vegetarian": true
+   },
+   {
+    "name": "Karantika",
+    "wiki": "Karantika",
+    "description": "Baked chickpea-flour flan, a street snack",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "IQ",
+  "name": "Iraq",
+  "flag": "🇮🇶",
+  "cuisine": "Iraqi",
+  "similar": [
+   {
+    "cuisine": "Turkish",
+    "sharedDishes": [
+     "Kebabs",
+     "Dolma"
+    ]
+   },
+   {
+    "cuisine": "Persian",
+    "sharedDishes": [
+     "Rice and kebabs",
+     "Dolma"
+    ]
+   },
+   {
+    "cuisine": "Middle Eastern",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "iraqi",
+   "iraq",
+   "baghdad",
+   "mosul",
+   "kurdish",
+   "kurdistan",
+   "erbil",
+   "masgouf"
+  ],
+  "region": "Middle East",
+  "cuisineWiki": "Iraqi cuisine",
+  "staples": [
+   "Rice",
+   "Lamb",
+   "Dates",
+   "Flatbread"
+  ],
+  "flavors": "Rich and aromatic, with slow-cooked lamb, rice and sour notes of dried lime.",
+  "fact": "Some of the oldest known written recipes are on Babylonian clay tablets from Mesopotamia.",
+  "dishes": [
+   {
+    "name": "Masgouf",
+    "wiki": "Masgouf",
+    "description": "Butterflied carp grilled by an open fire"
+   },
+   {
+    "name": "Dolma",
+    "wiki": "Dolma",
+    "description": "Vegetables and vine leaves stuffed with rice and meat"
+   },
+   {
+    "name": "Quzi",
+    "wiki": "Quzi",
+    "description": "Slow-roasted lamb over spiced rice"
+   },
+   {
+    "name": "Kubba",
+    "wiki": "Kibbeh",
+    "description": "Bulgur or rice shells stuffed with spiced meat"
+   },
+   {
+    "name": "Kleicha",
+    "wiki": "Kleicha",
+    "description": "Date-filled cookies with cardamom",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "YE",
+  "name": "Yemen",
+  "flag": "🇾🇪",
+  "cuisine": "Yemeni",
+  "similar": [
+   {
+    "cuisine": "Lebanese",
+    "sharedDishes": [
+     "Flatbreads",
+     "Grilled meats"
+    ]
+   },
+   {
+    "cuisine": "Turkish",
+    "sharedDishes": [
+     "Kebabs"
+    ]
+   },
+   {
+    "cuisine": "Middle Eastern",
+    "sharedDishes": [
+     "Mandi",
+     "Kabsa"
+    ]
+   }
+  ],
+  "aliases": [
+   "yemeni",
+   "yemen",
+   "sanaa",
+   "aden",
+   "haneeth"
+  ],
+  "region": "Middle East",
+  "cuisineWiki": "Yemeni cuisine",
+  "staples": [
+   "Lamb",
+   "Rice",
+   "Flatbread",
+   "Fenugreek"
+  ],
+  "flavors": "Deeply spiced and slow-cooked, with fenugreek froth and hawaij spice.",
+  "fact": "Yemen's port of Mocha gave its name to mocha coffee.",
+  "dishes": [
+   {
+    "name": "Saltah",
+    "wiki": "Saltah",
+    "description": "Bubbling meat stew topped with fenugreek froth"
+   },
+   {
+    "name": "Mandi",
+    "wiki": "Mandi (food)",
+    "description": "Rice and meat slow-cooked in an underground oven"
+   },
+   {
+    "name": "Fahsa",
+    "wiki": "Fahsa",
+    "description": "Shredded lamb stew in a stone pot"
+   },
+   {
+    "name": "Bint al-sahn",
+    "wiki": "Bint al-sahn",
+    "description": "Layered honey bread",
+    "vegetarian": true
+   },
+   {
+    "name": "Malawach",
+    "wiki": "Malawach",
+    "description": "Flaky fried flatbread",
+    "vegetarian": true
+   }
+  ]
  }
 ]
