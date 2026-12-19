@@ -9,6 +9,10 @@ $("country-count").textContent = `${countries.length} countries`;
 let loc = null; // { lat, lng, label }
 try { loc = JSON.parse(localStorage.getItem("loc")); } catch {}
 
+// Shared links land here as index.html?country=GE when no location is saved yet:
+// once a location is set we spin straight to that country.
+const preselect = countries.find((c) => c.code === new URLSearchParams(location.search).get("country")) ?? null;
+
 // ---- Status caption ----
 function setStatus(text, state = "") {
   $("loc-status").textContent = text;
@@ -27,7 +31,9 @@ function setLoc(lat, lng, label, { fly = true } = {}) {
   if (pin) pin.setLatLng([lat, lng]); else pin = L.marker([lat, lng], { icon: youIcon }).addTo(map);
   if (fly) map.flyTo([lat, lng], Math.max(map.getZoom(), 12), { duration: 0.8 });
   setStatus(label, "set");
+  if (pendingSpin && label !== "Dropped pin") { pendingSpin = false; spin(preselect); }
 }
+let pendingSpin = false;
 if (loc) setLoc(loc.lat, loc.lng, loc.label, { fly: false });
 
 map.on("click", async (e) => {
@@ -128,7 +134,7 @@ function showCountry(c) {
   reveal.append(f, n);
 }
 
-spinBtn.addEventListener("click", async () => {
+async function spin(forced = null) {
   if (!loc) {
     setStatus("Set a location first", "warning");
     input.focus();
@@ -138,7 +144,7 @@ spinBtn.addEventListener("click", async () => {
   reveal.classList.remove("settled");
 
   const pool = countries.filter((c) => c.code !== localStorage.getItem("last"));
-  const pick = pool[Math.floor(Math.random() * pool.length)];
+  const pick = forced ?? pool[Math.floor(Math.random() * pool.length)];
 
   // Slot-machine shuffle that decelerates, running alongside the dice roll.
   const dice = rollDice(spinBtn);
@@ -153,9 +159,21 @@ spinBtn.addEventListener("click", async () => {
   localStorage.setItem("last", pick.code);
 
   await wait(900);
-  const q = new URLSearchParams({ country: pick.code, lat: loc.lat, lng: loc.lng, place: loc.label });
-  location.href = "results.html?" + q;
-});
+  location.href = "results.html?country=" + pick.code; // location stays in localStorage, not the URL
+}
+spinBtn.addEventListener("click", () => spin());
+
+if (preselect) {
+  if (loc) spin(preselect);
+  else {
+    pendingSpin = true;
+    showCountry(preselect);
+    const note = document.createElement("span");
+    note.className = "reveal-note";
+    note.textContent = "Set your location to see restaurants for this pick.";
+    reveal.append(note);
+  }
+}
 
 // Re-enable the button if the user comes back via the browser's back button.
 addEventListener("pageshow", () => { spinBtn.disabled = false; });

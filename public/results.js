@@ -3,15 +3,26 @@ import { addBasemap, hydrateIcons, icons, rollDice } from "./ui.js";
 const $ = (id) => document.getElementById(id);
 hydrateIcons();
 
+// The URL carries only the country, so shared links never expose anyone's location.
+// The location itself lives in localStorage ("loc"), set on the home page.
 const params = new URLSearchParams(location.search);
-const lat = parseFloat(params.get("lat")), lng = parseFloat(params.get("lng"));
 const countries = await fetch("data/countries.json").then((r) => r.json());
 const country = countries.find((c) => c.code === params.get("country"));
+let stored = null;
+try { stored = JSON.parse(localStorage.getItem("loc")); } catch {}
+const lat = Number(stored?.lat), lng = Number(stored?.lng);
 
-if (!country || !Number.isFinite(lat) || !Number.isFinite(lng)) {
+if (!country) {
   location.replace("index.html");
-  throw new Error("missing params");
+  throw new Error("unknown country");
 }
+if (!Number.isFinite(lat) || !Number.isFinite(lng)) {
+  // Opened from a shared link without a saved location: pick a location first, then land here.
+  location.replace("index.html?country=" + encodeURIComponent(country.code));
+  throw new Error("no location");
+}
+// Strip anything but the country from older links (they used to include lat/lng/place).
+if ([...params.keys()].some((k) => k !== "country")) history.replaceState(null, "", "?country=" + country.code);
 
 const el = (tag, cls, text) => {
   const e = document.createElement(tag);
@@ -47,7 +58,7 @@ hero.append(
   Object.assign(el("h1", "display", country.name)),
   el("p", "subtitle", `${country.cuisine} cuisine`)
 );
-const place = params.get("place");
+const place = stored?.label;
 if (place) {
   const near = el("p", "near");
   near.insertAdjacentHTML("afterbegin", icons.pin);
@@ -212,7 +223,6 @@ again.addEventListener("click", async () => {
   const pick = pool[Math.floor(Math.random() * pool.length)];
   localStorage.setItem("last", pick.code);
   await rollDice(again);
-  params.set("country", pick.code);
-  location.search = params.toString();
+  location.search = "?country=" + pick.code;
 });
 addEventListener("pageshow", () => { again.disabled = false; $("panel-body").classList.remove("is-leaving"); });
