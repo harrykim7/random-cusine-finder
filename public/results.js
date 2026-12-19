@@ -181,16 +181,20 @@ function renderResult(res) {
   const km = `${res.radiusKm} km`;
   if (!res.primary) {
     notice.className = "notice";
-    notice.textContent = `Nothing found within ${km}. Try another location, or cook one of these dishes at home.`;
+    notice.textContent = res.widerKm > res.radiusKm
+      ? `No ${country.cuisine} restaurants within ${res.widerKm} km, and no close matches within ${km}. Try a wider distance, or cook one of these dishes at home.`
+      : `No ${country.cuisine} restaurants or close matches within ${km}. Try another location, or cook one of these dishes at home.`;
     $("place-count").textContent = "";
     return;
   }
-  const exact = res.tier === "exact";
   const p = res.primary;
-  notice.className = exact ? "notice" : "notice is-fallback";
-  notice.textContent = exact
-    ? `${country.cuisine} restaurants within ${km}, nearest first.`
-    : `No ${country.cuisine} restaurants within ${km}, so here are ${p.cuisine} ones instead.`;
+  const messages = {
+    exact: `${country.cuisine} restaurants within ${km}, nearest first.`,
+    "exact-wider": `No ${country.cuisine} restaurants within ${km}. The nearest is ${res.nearestKm} km away.`,
+    fallback: `No ${country.cuisine} restaurants within ${km}, so here are ${p.cuisine} ones instead.`
+  };
+  notice.className = res.tier === "exact" ? "notice" : "notice is-fallback";
+  notice.textContent = messages[res.tier];
 
   const bounds = L.latLngBounds([[lat, lng]]);
   p.places.forEach((pl) => bounds.extend(addPlace(pl)));
