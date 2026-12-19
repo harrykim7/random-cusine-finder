@@ -1,4 +1,5 @@
-import { addBasemap, hydrateIcons, icons, rollDice, radiusControl, getRadius } from "./ui.js";
+import { isOpenAt } from "./hours.js";
+import { addBasemap, hydrateIcons, icons, rollDice, radiusControl, getRadius, inRegion, inPassport, togglePassport } from "./ui.js";
 
 const $ = (id) => document.getElementById(id);
 hydrateIcons();
@@ -68,6 +69,20 @@ if (place) {
   hero.append(near);
 }
 
+// Passport stamp: mark this country as eaten (localStorage only)
+{
+  const btn = el("button", "chip chip-stamp");
+  btn.type = "button";
+  const render = (on) => {
+    btn.setAttribute("aria-pressed", String(on));
+    btn.innerHTML = on ? icons.check : icons.stamp;
+    btn.append(on ? "In your passport" : "I ate this");
+  };
+  render(inPassport(country.code));
+  btn.addEventListener("click", () => render(togglePassport(country.code)));
+  hero.append(btn);
+}
+
 // ---- At a glance ----
 for (const [k, v] of [["Flavor", country.flavors], ["Staples", country.staples.join(", ")], ["Did you know", country.fact]]) {
   const row = el("div");
@@ -91,7 +106,7 @@ const vegCount = country.dishes.filter((d) => d.vegetarian).length;
 $("dish-count").textContent = `${country.dishes.length} dishes${vegCount ? ` · ${vegCount} vegetarian` : ""}`;
 
 for (const d of country.dishes) {
-  const card = el("article", "dish");
+  const card = el("article", d.vegetarian ? "dish is-veg" : "dish");
   const media = el("div", "dish-media");
   const body = el("div", "dish-body");
   const title = el("div", "dish-title");
@@ -103,7 +118,11 @@ for (const d of country.dishes) {
     title.append(tag);
   }
   const extract = el("p", "dish-extract");
-  body.append(title, el("p", "dish-desc", d.description), extract, linkTo("Read on Wikipedia", wikiUrl(d.wiki)));
+  const links = el("div", "dish-links");
+  const recipe = linkTo("Find a recipe", "https://duckduckgo.com/?q=" + encodeURIComponent(`${d.name} ${country.cuisine} recipe`));
+  recipe.classList.add("dish-recipe"); // shown only when nothing is nearby
+  links.append(linkTo("Read on Wikipedia", wikiUrl(d.wiki)), recipe);
+  body.append(title, el("p", "dish-desc", d.description), extract, links);
   card.append(media, body);
   $("dishes").append(card);
 
@@ -124,6 +143,21 @@ for (const d of country.dishes) {
       else extract.remove();
     })
     .catch(() => { empty(); extract.remove(); });
+}
+
+// Vegetarian-only filter (saved across pages)
+{
+  const btn = $("veg-only"), list = $("dishes");
+  const set = (on) => {
+    btn.setAttribute("aria-pressed", String(on));
+    list.classList.toggle("is-veg-only", on);
+    localStorage.setItem("vegOnly", on ? "1" : "0");
+  };
+  if (vegCount && vegCount < country.dishes.length) {
+    btn.hidden = false;
+    set(localStorage.getItem("vegOnly") === "1");
+    btn.addEventListener("click", () => set(btn.getAttribute("aria-pressed") !== "true"));
+  }
 }
 
 // ---- Restaurants ----
@@ -172,6 +206,12 @@ function addPlace(p, { alt = false } = {}) {
   row.type = "button";
   const info = el("span");
   info.append(el("span", "place-name", p.name));
+  const open = p.hours ? isOpenAt(p.hours) : null; // null: no or unparsable hours, so no badge
+  if (open !== null) {
+    const badge = el("span", open ? "tag tag-open" : "tag tag-closed", open ? "Open now" : "Closed now");
+    badge.title = p.hours;
+    info.querySelector(".place-name").append(" ", badge);
+  }
   if (p.address) info.append(el("span", "place-addr", p.address));
   row.append(el("span", "place-num", String(n).padStart(2, "0")), info, el("span", "place-dist", `${p.distanceKm} km`));
   row.addEventListener("click", () => { setActive(i, { pan: true }); m.openPopup(); });
@@ -187,11 +227,12 @@ const listFormat = new Intl.ListFormat("en", { style: "long", type: "conjunction
 
 function renderResult(res) {
   const km = `${res.radiusKm} km`;
+  $("dishes").classList.toggle("show-recipes", !res.primary);
   if (!res.primary) {
     notice.className = "notice";
     notice.textContent = res.widerKm > res.radiusKm
-      ? `No ${country.cuisine} restaurants within ${res.widerKm} km, and no close matches within ${km}. Try a wider distance, or cook one of these dishes at home.`
-      : `No ${country.cuisine} restaurants or close matches within ${km}. Try another location, or cook one of these dishes at home.`;
+      ? `No ${country.cuisine} restaurants within ${res.widerKm} km, and no close matches within ${km}. Try a wider distance, or cook one of these dishes at home: each has a recipe link below.`
+      : `No ${country.cuisine} restaurants or close matches within ${km}. Try another location, or cook one of these dishes at home: each has a recipe link below.`;
     $("place-count").textContent = "";
     return;
   }
@@ -315,7 +356,8 @@ const again = $("again");
 again.addEventListener("click", async () => {
   again.disabled = true;
   $("panel-body").classList.add("is-leaving");
-  const pool = countries.filter((c) => c.code !== country.code);
+  const regional = inRegion(countries).filter((c) => c.code !== country.code);
+  const pool = regional.length ? regional : countries.filter((c) => c.code !== country.code);
   const pick = pool[Math.floor(Math.random() * pool.length)];
   localStorage.setItem("last", pick.code);
   await rollDice(again);

@@ -32,7 +32,9 @@ export const icons = {
   locate: svg('<circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/><circle cx="12" cy="12" r="7"/>'),
   pin: svg('<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/>'),
   leaf: svg('<path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14Z"/><path d="M5 19 13 11"/>'),
-  plate: svg('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/>')
+  plate: svg('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/>'),
+  check: svg('<path d="m5 12.5 4.5 4.5L19 7.5"/>'),
+  stamp: svg('<rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/>')
 };
 
 // ---- Dice ----
@@ -127,4 +129,39 @@ export function radiusControl(host, onChange = () => {}) {
   select(getRadius(), false);
   host.replaceChildren(group);
   return { set: (km) => select(km, false) };
+}
+
+// ---- Region filter ----
+// Broad groups over the dataset's finer "region" values.
+export const REGION_GROUPS = {
+  Africa: ["East Africa", "West Africa", "North Africa"],
+  Americas: ["North America", "South America", "Caribbean"],
+  Asia: ["East Asia", "Southeast Asia", "South Asia", "Central Asia"],
+  Europe: ["Europe", "Eastern Europe"],
+  "Middle East & Caucasus": ["Middle East", "Eurasia", "Caucasus"]
+};
+export function getRegionGroup() {
+  const g = localStorage.getItem("regionGroup");
+  return g && g in REGION_GROUPS ? g : "";
+}
+/** Countries in the saved region group (all countries when no group is chosen). */
+export function inRegion(countries, group = getRegionGroup()) {
+  return group ? countries.filter((c) => REGION_GROUPS[group].includes(c.region)) : countries;
+}
+
+// ---- Passport: countries you've eaten ("ate this"), stored only in this browser ----
+export function getPassport() {
+  try {
+    const list = JSON.parse(localStorage.getItem("passport"));
+    return Array.isArray(list) ? list.filter((e) => e && typeof e.code === "string") : [];
+  } catch { return []; }
+}
+export function inPassport(code) { return getPassport().some((e) => e.code === code); }
+/** Adds or removes a country; returns true if it is now in the passport. */
+export function togglePassport(code) {
+  const list = getPassport();
+  const has = list.some((e) => e.code === code);
+  const next = has ? list.filter((e) => e.code !== code) : [...list, { code, date: new Date().toISOString().slice(0, 10) }];
+  localStorage.setItem("passport", JSON.stringify(next));
+  return !has;
 }

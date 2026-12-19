@@ -1,4 +1,4 @@
-import { addBasemap, hydrateIcons, icons, rollDice, wait, radiusControl, getRadius } from "./ui.js";
+import { addBasemap, hydrateIcons, icons, rollDice, wait, radiusControl, getRadius, REGION_GROUPS, getRegionGroup, inRegion, getPassport } from "./ui.js";
 
 const $ = (id) => document.getElementById(id);
 hydrateIcons();
@@ -182,6 +182,43 @@ function refreshInventory() {
   }, 250);
 }
 
+// ---- Passport ----
+{
+  const stamps = getPassport().map((e) => ({ ...e, country: countries.find((c) => c.code === e.code) })).filter((e) => e.country);
+  if (stamps.length) {
+    $("passport").hidden = false;
+    $("passport-count").textContent = `${stamps.length} of ${countries.length} countries`;
+    const pmap = L.map("passport-map", {
+      zoomControl: false, attributionControl: false, dragging: false, scrollWheelZoom: false,
+      doubleClickZoom: false, boxZoom: false, keyboard: false, touchZoom: false, worldCopyJump: true
+    }).setView([25, 15], 0);
+    addBasemap(pmap);
+    const bounds = [];
+    for (const s of stamps) {
+      L.circleMarker(s.country.center, { radius: 5, color: "#fff", weight: 1.5, fillColor: "#b5401d", fillOpacity: 1 })
+        .addTo(pmap).bindTooltip(`${s.country.flag} ${s.country.name}`);
+      bounds.push(s.country.center);
+      const li = document.createElement("li");
+      const a = document.createElement("a");
+      a.href = "results.html?country=" + s.code;
+      a.textContent = `${s.country.flag} ${s.country.name}`;
+      a.title = `Ate this on ${s.date}`;
+      li.append(a);
+      $("passport-list").append(li);
+    }
+    pmap.fitBounds(bounds, { padding: [24, 24], maxZoom: 3 });
+  }
+}
+
+// ---- Region filter ----
+{
+  const select = $("region");
+  select.append(new Option("Anywhere", ""));
+  for (const g of Object.keys(REGION_GROUPS)) select.append(new Option(g, g));
+  select.value = getRegionGroup();
+  select.addEventListener("change", () => localStorage.setItem("regionGroup", select.value));
+}
+
 // ---- Spin ----
 const spinBtn = $("spin"), reveal = $("reveal");
 
@@ -201,8 +238,13 @@ async function spin(forced = null) {
   spinBtn.disabled = true;
   reveal.classList.remove("settled");
 
-  let base = countries;
-  if (guaranteed.checked && nearby && !guaranteed.disabled) base = guaranteedPool();
+  let base = inRegion(countries);
+  if (guaranteed.checked && nearby && !guaranteed.disabled) base = base.filter((c) => guaranteedPool().includes(c));
+  if (!forced && !base.length) {
+    setStatus(`Nothing nearby in ${getRegionGroup()}: try another region or turn off Guaranteed`, "warning");
+    spinBtn.disabled = false;
+    return;
+  }
   const pool = base.length > 1 ? base.filter((c) => c.code !== localStorage.getItem("last")) : base;
   const pick = forced ?? pool[Math.floor(Math.random() * pool.length)];
 
