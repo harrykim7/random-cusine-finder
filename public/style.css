@@ -189,26 +189,29 @@ button { font: inherit; color: inherit; }
 .listbox li:hover, .listbox li.active { background: var(--paper); }
 .listbox li.empty { color: var(--ink-3); cursor: default; font-size: var(--text-sm); }
 
-/* ---------- Segmented control ---------- */
-.segmented {
-  display: inline-flex; align-items: center; gap: 2px;
-  padding: 3px;
-  background: var(--surface);
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-full);
+/* ---------- Distance slider ---------- */
+.slider { display: inline-flex; align-items: center; gap: var(--space-3); }
+.slider input[type="range"] {
+  --fill: 30%;
+  appearance: none; -webkit-appearance: none;
+  width: 180px; height: 24px; margin: 0; background: transparent; cursor: pointer;
 }
-.segmented button {
-  min-width: 34px; height: 28px; padding: 0 var(--space-2);
-  border: 0; border-radius: var(--radius-full);
-  background: transparent;
-  font-size: var(--text-sm); font-weight: 500; font-variant-numeric: tabular-nums;
-  color: var(--ink-2);
-  cursor: pointer;
-  transition: background var(--duration), color var(--duration);
+.slider input[type="range"]::-webkit-slider-runnable-track {
+  height: 4px; border-radius: 4px;
+  background: linear-gradient(to right, var(--ink) var(--fill), var(--line-strong) var(--fill));
 }
-.segmented button:hover { color: var(--ink); }
-.segmented button[aria-checked="true"] { background: var(--ink); color: var(--paper); }
-.segmented-unit { padding: 0 var(--space-2) 0 var(--space-1); font-size: var(--text-sm); color: var(--ink-3); }
+.slider input[type="range"]::-moz-range-track { height: 4px; border-radius: 4px; background: var(--line-strong); }
+.slider input[type="range"]::-moz-range-progress { height: 4px; border-radius: 4px; background: var(--ink); }
+.slider input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none;
+  width: 18px; height: 18px; margin-top: -7px; border-radius: 50%;
+  background: var(--surface); border: 2px solid var(--ink);
+  transition: transform var(--duration) var(--ease-out);
+}
+.slider input[type="range"]::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: var(--surface); border: 2px solid var(--ink); }
+.slider input[type="range"]:hover::-webkit-slider-thumb { transform: scale(1.12); }
+.slider input[type="range"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+.slider-value { min-width: 4ch; font-size: var(--text-sm); font-weight: 500; font-variant-numeric: tabular-nums; color: var(--ink); }
 .distance-row { display: flex; align-items: center; gap: var(--space-3); font-size: var(--text-sm); color: var(--ink-2); }
 
 /* ---------- Select ---------- */

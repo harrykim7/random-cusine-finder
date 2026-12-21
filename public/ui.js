@@ -77,56 +77,41 @@ export function rollDice(button) {
 export const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // ---- Search distance ----
-export const RADIUS_OPTIONS = [2, 5, 8, 15, 25];
+export const RADIUS = { min: 1, max: 25, default: 8 };
 export function getRadius() {
-  const v = Number(localStorage.getItem("radiusKm"));
-  return RADIUS_OPTIONS.includes(v) ? v : 8;
+  const v = Math.round(Number(localStorage.getItem("radiusKm")));
+  return v >= RADIUS.min && v <= RADIUS.max ? v : RADIUS.default;
 }
 
-/** Renders a segmented radio group of distances into `host`; calls onChange(km) after saving. */
+/**
+ * Renders a distance slider (1-25 km) into `host`. The label follows the thumb while dragging;
+ * the value is saved and onChange(km) fires when the thumb is released (or a key is pressed).
+ */
 export function radiusControl(host, onChange = () => {}) {
-  const group = document.createElement("div");
-  group.className = "segmented";
-  group.setAttribute("role", "radiogroup");
-  group.setAttribute("aria-label", "Search distance");
-  const buttons = RADIUS_OPTIONS.map((km) => {
-    const b = document.createElement("button");
-    b.type = "button";
-    b.setAttribute("role", "radio");
-    b.dataset.km = km;
-    b.textContent = km;
-    b.addEventListener("click", () => select(km, true));
-    group.append(b);
-    return b;
+  const wrap = document.createElement("div");
+  wrap.className = "slider";
+  const input = document.createElement("input");
+  input.type = "range";
+  input.min = RADIUS.min; input.max = RADIUS.max; input.step = 1;
+  input.setAttribute("aria-label", "Search distance in kilometres");
+  const out = document.createElement("output");
+  out.className = "slider-value";
+  const paint = () => {
+    out.textContent = `${input.value} km`;
+    input.setAttribute("aria-valuetext", `${input.value} kilometres`);
+    input.style.setProperty("--fill", ((input.value - RADIUS.min) / (RADIUS.max - RADIUS.min)) * 100 + "%");
+  };
+  input.value = getRadius();
+  paint();
+  input.addEventListener("input", paint);
+  input.addEventListener("change", () => {
+    const km = Number(input.value);
+    if (km === getRadius()) return;
+    localStorage.setItem("radiusKm", String(km));
+    onChange(km);
   });
-  const unit = document.createElement("span");
-  unit.className = "segmented-unit";
-  unit.textContent = "km";
-  group.append(unit);
-
-  function select(km, fromUser) {
-    buttons.forEach((b) => {
-      const on = Number(b.dataset.km) === km;
-      b.setAttribute("aria-checked", String(on));
-      b.tabIndex = on ? 0 : -1;
-    });
-    if (fromUser && km !== getRadius()) {
-      localStorage.setItem("radiusKm", String(km));
-      onChange(km);
-    }
-  }
-  group.addEventListener("keydown", (e) => {
-    const i = RADIUS_OPTIONS.indexOf(getRadius());
-    const next = e.key === "ArrowRight" || e.key === "ArrowDown" ? i + 1 : e.key === "ArrowLeft" || e.key === "ArrowUp" ? i - 1 : null;
-    if (next === null) return;
-    e.preventDefault();
-    const km = RADIUS_OPTIONS[Math.max(0, Math.min(RADIUS_OPTIONS.length - 1, next))];
-    select(km, true);
-    buttons[RADIUS_OPTIONS.indexOf(km)].focus();
-  });
-  select(getRadius(), false);
-  host.replaceChildren(group);
-  return { set: (km) => select(km, false) };
+  wrap.append(input, out);
+  host.replaceChildren(wrap);
 }
 
 // ---- Region filter ----
