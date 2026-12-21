@@ -26,10 +26,7 @@
    "nikkei"
   ],
   "region": "South America",
-  "center": [
-   -9.2,
-   -75.0
-  ],
+  "locator": "Peru (orthographic projection).svg",
   "cuisineWiki": "Peruvian cuisine",
   "staples": [
    "Potatoes",
@@ -96,10 +93,7 @@
    "burrito"
   ],
   "region": "North America",
-  "center": [
-   23.6,
-   -102.5
-  ],
+  "locator": "MEX orthographic.svg",
   "cuisineWiki": "Mexican cuisine",
   "staples": [
    "Corn",
@@ -167,10 +161,7 @@
    "pasta"
   ],
   "region": "Europe",
-  "center": [
-   42.8,
-   12.5
-  ],
+  "locator": "Italy on the globe (Europe centered).svg",
   "cuisineWiki": "Italian cuisine",
   "staples": [
    "Pasta",
@@ -245,10 +236,7 @@
    "tonkatsu"
   ],
   "region": "East Asia",
-  "center": [
-   36.2,
-   138.3
-  ],
+  "locator": "Japan on the globe (de-facto) (Japan centered).svg",
   "cuisineWiki": "Japanese cuisine",
   "staples": [
    "Rice",
@@ -320,10 +308,7 @@
    "kbbq"
   ],
   "region": "East Asia",
-  "center": [
-   36.5,
-   127.9
-  ],
+  "locator": "South Korea (orthographic projection).svg",
   "cuisineWiki": "Korean cuisine",
   "staples": [
    "Rice",
@@ -399,10 +384,7 @@
    "biryani"
   ],
   "region": "South Asia",
-  "center": [
-   22.0,
-   79.0
-  ],
+  "locator": "India (orthographic projection).svg",
   "cuisineWiki": "Indian cuisine",
   "staples": [
    "Lentils",
@@ -475,10 +457,7 @@
    "pad thai"
   ],
   "region": "Southeast Asia",
-  "center": [
-   15.9,
-   100.9
-  ],
+  "locator": "Thailand (orthographic projection).svg",
   "cuisineWiki": "Thai cuisine",
   "staples": [
    "Jasmine rice",
@@ -552,10 +531,7 @@
    "bánh mì"
   ],
   "region": "Southeast Asia",
-  "center": [
-   16.0,
-   107.8
-  ],
+  "locator": "Vietnam on the globe (Asia centered).svg",
   "cuisineWiki": "Vietnamese cuisine",
   "staples": [
    "Rice noodles",
@@ -623,10 +599,7 @@
    "hotpot"
   ],
   "region": "East Asia",
-  "center": [
-   35.0,
-   103.0
-  ],
+  "locator": "CHN orthographic.svg",
   "cuisineWiki": "Chinese cuisine",
   "staples": [
    "Rice",
@@ -693,10 +666,7 @@
    "injera"
   ],
   "region": "East Africa",
-  "center": [
-   9.1,
-   40.5
-  ],
+  "locator": "Ethiopia (Africa orthographic projection).svg",
   "cuisineWiki": "Ethiopian cuisine",
   "staples": [
    "Injera",
@@ -766,10 +736,7 @@
    "tagine"
   ],
   "region": "North Africa",
-  "center": [
-   31.8,
-   -7.1
-  ],
+  "locator": "Morocco WS-included (orthographic projection).svg",
   "cuisineWiki": "Moroccan cuisine",
   "staples": [
    "Couscous",
@@ -841,10 +808,7 @@
    "shawarma"
   ],
   "region": "Middle East",
-  "center": [
-   33.9,
-   35.9
-  ],
+  "locator": "Lebanon (orthographic projection).svg",
   "cuisineWiki": "Lebanese cuisine",
   "staples": [
    "Chickpeas",
@@ -920,10 +884,7 @@
    "kebab house"
   ],
   "region": "Eurasia",
-  "center": [
-   39.0,
-   35.2
-  ],
+  "locator": "Turkey (orthographic projection).svg",
   "cuisineWiki": "Turkish cuisine",
   "staples": [
    "Lamb",
@@ -996,10 +957,7 @@
    "athens"
   ],
   "region": "Europe",
-  "center": [
-   39.1,
-   22.0
-  ],
+  "locator": "Greece on the globe (Europe centered).svg",
   "cuisineWiki": "Greek cuisine",
   "staples": [
    "Olive oil",
@@ -1067,10 +1025,7 @@
    "madrid"
   ],
   "region": "Europe",
-  "center": [
-   40.4,
-   -3.7
-  ],
+  "locator": "Spain on the globe (Europe centered).svg",
   "cuisineWiki": "Spanish cuisine",
   "staples": [
    "Olive oil",
@@ -1137,10 +1092,7 @@
    "creperie"
   ],
   "region": "Europe",
-  "center": [
-   46.6,
-   2.4
-  ],
+  "locator": "EU-France (orthographic projection).svg",
   "cuisineWiki": "French cuisine",
   "staples": [
    "Butter",
@@ -1211,10 +1163,7 @@
    "brasil"
   ],
   "region": "South America",
-  "center": [
-   -10.8,
-   -52.9
-  ],
+  "locator": "BRA orthographic.svg",
   "cuisineWiki": "Brazilian cuisine",
   "staples": [
    "Black beans",
@@ -1282,10 +1231,7 @@
    "burger"
   ],
   "region": "North America",
-  "center": [
-   39.8,
-   -98.6
-  ],
+  "locator": "United States - Location Map (2013) - USA - UNOCHA.svg",
   "cuisineWiki": "American cuisine",
   "staples": [
    "Beef",
@@ -1353,10 +1299,7 @@
    "suya"
   ],
   "region": "West Africa",
-  "center": [
-   9.1,
-   8.7
-  ],
+  "locator": "Nigeria (orthographic projection).svg",
   "cuisineWiki": "Nigerian cuisine",
   "staples": [
    "Yams",
@@ -1423,10 +1366,7 @@
    "adobo"
   ],
   "region": "Southeast Asia",
-  "center": [
-   12.9,
-   121.8
-  ],
+  "locator": "Philippines on the globe (Philippines centered).svg",
   "cuisineWiki": "Filipino cuisine",
   "staples": [
    "Rice",
@@ -1497,10 +1437,7 @@
    "empanada"
   ],
   "region": "South America",
-  "center": [
-   -34.6,
-   -64.0
-  ],
+  "locator": "ARG orthographic.svg",
   "cuisineWiki": "Argentine cuisine",
   "staples": [
    "Beef",
@@ -1565,10 +1502,7 @@
    "habana"
   ],
   "region": "Caribbean",
-  "center": [
-   21.5,
-   -79.5
-  ],
+  "locator": "Cuba (orthographic projection).svg",
   "cuisineWiki": "Cuban cuisine",
   "staples": [
    "Rice and black beans",
@@ -1639,10 +1573,7 @@
    "yardie"
   ],
   "region": "Caribbean",
-  "center": [
-   18.1,
-   -77.3
-  ],
+  "locator": "Jamaica (orthographic projection).svg",
   "cuisineWiki": "Jamaican cuisine",
   "staples": [
    "Allspice",
@@ -1712,10 +1643,7 @@
    "saltena"
   ],
   "region": "South America",
-  "center": [
-   -16.3,
-   -63.6
-  ],
+  "locator": "BOL orthographic.svg",
   "cuisineWiki": "Bolivian cuisine",
   "staples": [
    "Potatoes",
@@ -1787,10 +1715,7 @@
    "bavarian"
   ],
   "region": "Europe",
-  "center": [
-   51.2,
-   10.4
-  ],
+  "locator": "Germany (orthographic projection).svg",
   "cuisineWiki": "German cuisine",
   "staples": [
    "Potatoes",
@@ -1862,10 +1787,7 @@
    "schnitzel"
   ],
   "region": "Europe",
-  "center": [
-   47.5,
-   14.6
-  ],
+  "locator": "EU-Austria.svg",
   "cuisineWiki": "Austrian cuisine",
   "staples": [
    "Veal and pork",
@@ -1932,10 +1854,7 @@
    "frites"
   ],
   "region": "Europe",
-  "center": [
-   50.5,
-   4.5
-  ],
+  "locator": "EU-Belgium.svg",
   "cuisineWiki": "Belgian cuisine",
   "staples": [
    "Potatoes",
@@ -2008,10 +1927,7 @@
    "churrasqueira"
   ],
   "region": "Europe",
-  "center": [
-   39.6,
-   -8.0
-  ],
+  "locator": "Portugal on the globe (Europe centered).svg",
   "cuisineWiki": "Portuguese cuisine",
   "staples": [
    "Salt cod",
@@ -2075,10 +1991,7 @@
    "galway"
   ],
   "region": "Europe",
-  "center": [
-   53.4,
-   -8.2
-  ],
+  "locator": "EU-Ireland.svg",
   "cuisineWiki": "Irish cuisine",
   "staples": [
    "Potatoes",
@@ -2153,10 +2066,7 @@
    "csárda"
   ],
   "region": "Europe",
-  "center": [
-   47.2,
-   19.5
-  ],
+  "locator": "EU-Hungary.svg",
   "cuisineWiki": "Hungarian cuisine",
   "staples": [
    "Paprika",
@@ -2228,10 +2138,7 @@
    "trdelnik"
   ],
   "region": "Europe",
-  "center": [
-   49.8,
-   15.5
-  ],
+  "locator": "EU-Czech Republic.svg",
   "cuisineWiki": "Czech cuisine",
   "staples": [
    "Pork",
@@ -2303,10 +2210,7 @@
    "konoba"
   ],
   "region": "Europe",
-  "center": [
-   45.1,
-   15.2
-  ],
+  "locator": "EU-Croatia (orthographic projection).png",
   "cuisineWiki": "Croatian cuisine",
   "staples": [
    "Seafood",
@@ -2378,10 +2282,7 @@
    "fika"
   ],
   "region": "Europe",
-  "center": [
-   62.0,
-   15.0
-  ],
+  "locator": "Sweden on the globe (Europe centered).svg",
   "cuisineWiki": "Swedish cuisine",
   "staples": [
    "Potatoes",
@@ -2453,10 +2354,7 @@
    "smorrebrod"
   ],
   "region": "Europe",
-  "center": [
-   56.0,
-   10.0
-  ],
+  "locator": "Denmark (orthographic projection).svg",
   "cuisineWiki": "Danish cuisine",
   "staples": [
    "Rye bread",
@@ -2529,10 +2427,7 @@
    "blini"
   ],
   "region": "Eastern Europe",
-  "center": [
-   61.5,
-   99.0
-  ],
+  "locator": "LocationRussia.svg",
   "cuisineWiki": "Russian cuisine",
   "staples": [
    "Rye bread",
@@ -2603,10 +2498,7 @@
    "varenyky"
   ],
   "region": "Eastern Europe",
-  "center": [
-   48.4,
-   31.2
-  ],
+  "locator": "Ukraine (orthographic projection).svg",
   "cuisineWiki": "Ukrainian cuisine",
   "staples": [
    "Beets",
@@ -2677,10 +2569,7 @@
    "khinkali"
   ],
   "region": "Caucasus",
-  "center": [
-   42.3,
-   43.4
-  ],
+  "locator": "Europe-Georgia.svg",
   "cuisineWiki": "Georgian cuisine",
   "staples": [
    "Walnuts",
@@ -2754,10 +2643,7 @@
    "kabob"
   ],
   "region": "Middle East",
-  "center": [
-   32.4,
-   53.7
-  ],
+  "locator": "Iran (orthographic projection).svg",
   "cuisineWiki": "Iranian cuisine",
   "staples": [
    "Rice",
@@ -2830,10 +2716,7 @@
    "bolani"
   ],
   "region": "Central Asia",
-  "center": [
-   33.9,
-   67.7
-  ],
+  "locator": "Afghanistan (orthographic projection).svg",
   "cuisineWiki": "Afghan cuisine",
   "staples": [
    "Rice",
@@ -2905,10 +2788,7 @@
    "aleppo"
   ],
   "region": "Middle East",
-  "center": [
-   35.0,
-   38.5
-  ],
+  "locator": "Syria (orthographic projection).svg",
   "cuisineWiki": "Syrian cuisine",
   "staples": [
    "Bulgur",
@@ -2982,10 +2862,7 @@
    "nihari"
   ],
   "region": "South Asia",
-  "center": [
-   30.4,
-   69.3
-  ],
+  "locator": "Pakistan on the globe (de-facto and claimed hatched) (Afro-Eurasia centered).svg",
   "cuisineWiki": "Pakistani cuisine",
   "staples": [
    "Wheat flatbread",
@@ -3058,10 +2935,7 @@
    "momo"
   ],
   "region": "South Asia",
-  "center": [
-   28.4,
-   84.1
-  ],
+  "locator": "Nepal (orthographic projection).svg",
   "cuisineWiki": "Nepalese cuisine",
   "staples": [
    "Rice",
@@ -3129,10 +3003,7 @@
    "nasi goreng"
   ],
   "region": "Southeast Asia",
-  "center": [
-   -2.5,
-   118.0
-  ],
+  "locator": "Indonesia (orthographic projection).svg",
   "cuisineWiki": "Indonesian cuisine",
   "staples": [
    "Rice",
@@ -3204,10 +3075,7 @@
    "laksa"
   ],
   "region": "Southeast Asia",
-  "center": [
-   3.5,
-   102.5
-  ],
+  "locator": "Malaysia (orthographic projection).svg",
   "cuisineWiki": "Malaysian cuisine",
   "staples": [
    "Rice",
@@ -3272,10 +3140,7 @@
    "beef noodle"
   ],
   "region": "East Asia",
-  "center": [
-   23.7,
-   121.0
-  ],
+  "locator": "Locator map of the ROC Taiwan.svg",
   "cuisineWiki": "Taiwanese cuisine",
   "staples": [
    "Rice",
@@ -3352,10 +3217,7 @@
    "central asian"
   ],
   "region": "Central Asia",
-  "center": [
-   41.4,
-   64.6
-  ],
+  "locator": "Uzbekistan in Central Asia.svg",
   "cuisineWiki": "Uzbek cuisine",
   "staples": [
    "Rice",
@@ -3431,10 +3293,7 @@
    "qurutob"
   ],
   "region": "Central Asia",
-  "center": [
-   38.9,
-   71.3
-  ],
+  "locator": "Tajikistan (orthographic projection).svg",
   "cuisineWiki": "Tajik cuisine",
   "staples": [
    "Rice",
@@ -3508,10 +3367,7 @@
    "issyk"
   ],
   "region": "Central Asia",
-  "center": [
-   41.2,
-   74.8
-  ],
+  "locator": "Kyrgyzstan on the globe (Eurasia centered).svg",
   "cuisineWiki": "Kyrgyz cuisine",
   "staples": [
    "Mutton",
@@ -3585,10 +3441,7 @@
    "beshbarmak"
   ],
   "region": "Central Asia",
-  "center": [
-   48.0,
-   67.0
-  ],
+  "locator": "Kazakhstan (orthographic projection).svg",
   "cuisineWiki": "Kazakh cuisine",
   "staples": [
    "Horse meat",
@@ -3660,10 +3513,7 @@
    "ema datshi"
   ],
   "region": "South Asia",
-  "center": [
-   27.5,
-   90.4
-  ],
+  "locator": "Bhutan (orthographic projection).svg",
   "cuisineWiki": "Bhutanese cuisine",
   "staples": [
    "Red rice",
@@ -3736,10 +3586,7 @@
    "chipa"
   ],
   "region": "South America",
-  "center": [
-   -23.4,
-   -58.4
-  ],
+  "locator": "PRY orthographic.svg",
   "cuisineWiki": "Paraguayan cuisine",
   "staples": [
    "Corn",
@@ -3813,10 +3660,7 @@
    "chivito"
   ],
   "region": "South America",
-  "center": [
-   -32.5,
-   -55.8
-  ],
+  "locator": "URY orthographic.svg",
   "cuisineWiki": "Uruguayan cuisine",
   "staples": [
    "Beef",
@@ -3891,10 +3735,7 @@
    "kottu"
   ],
   "region": "South Asia",
-  "center": [
-   7.9,
-   80.8
-  ],
+  "locator": "Sri Lanka (orthographic projection).svg",
   "cuisineWiki": "Sri Lankan cuisine",
   "staples": [
    "Rice",
@@ -3970,10 +3811,7 @@
    "mohinga"
   ],
   "region": "Southeast Asia",
-  "center": [
-   21.9,
-   95.9
-  ],
+  "locator": "Myanmar on the globe (Myanmar centered).svg",
   "cuisineWiki": "Burmese cuisine",
   "staples": [
    "Rice",
@@ -4046,10 +3884,7 @@
    "amok"
   ],
   "region": "Southeast Asia",
-  "center": [
-   12.6,
-   104.9
-  ],
+  "locator": "Cambodia on the globe (Asia centered).svg",
   "cuisineWiki": "Cambodian cuisine",
   "staples": [
    "Rice",
@@ -4120,10 +3955,7 @@
    "luang prabang"
   ],
   "region": "Southeast Asia",
-  "center": [
-   19.9,
-   102.5
-  ],
+  "locator": "Laos on the globe (Asia centered).svg",
   "cuisineWiki": "Lao cuisine",
   "staples": [
    "Sticky rice",
@@ -4193,10 +4025,7 @@
    "buuz"
   ],
   "region": "East Asia",
-  "center": [
-   46.9,
-   103.8
-  ],
+  "locator": "Mongolia (orthographic projection).svg",
   "cuisineWiki": "Mongolian cuisine",
   "staples": [
    "Mutton",
@@ -4268,10 +4097,7 @@
    "khorovats"
   ],
   "region": "Caucasus",
-  "center": [
-   40.1,
-   45.0
-  ],
+  "locator": "Armenia (orthographic projection).svg",
   "cuisineWiki": "Armenian cuisine",
   "staples": [
    "Lavash",
@@ -4344,10 +4170,7 @@
    "baku"
   ],
   "region": "Caucasus",
-  "center": [
-   40.1,
-   47.6
-  ],
+  "locator": "Azerbaijan orthographic projection.svg",
   "cuisineWiki": "Azerbaijani cuisine",
   "staples": [
    "Rice",
@@ -4419,10 +4242,7 @@
    "thieboudienne"
   ],
   "region": "West Africa",
-  "center": [
-   14.5,
-   -14.5
-  ],
+  "locator": "Senegal (orthographic projection).svg",
   "cuisineWiki": "Senegalese cuisine",
   "staples": [
    "Rice",
@@ -4496,10 +4316,7 @@
    "kelewele"
   ],
   "region": "West Africa",
-  "center": [
-   7.9,
-   -1.0
-  ],
+  "locator": "Ghana (orthographic projection).svg",
   "cuisineWiki": "Ghanaian cuisine",
   "staples": [
    "Cassava",
@@ -4573,10 +4390,7 @@
    "nyama choma"
   ],
   "region": "East Africa",
-  "center": [
-   0.0,
-   37.9
-  ],
+  "locator": "Kenya (orthographic projection).svg",
   "cuisineWiki": "Kenyan cuisine",
   "staples": [
    "Maize",
@@ -4649,10 +4463,7 @@
    "brik"
   ],
   "region": "North Africa",
-  "center": [
-   34.0,
-   9.5
-  ],
+  "locator": "Tunisia (orthographic projection).svg",
   "cuisineWiki": "Tunisian cuisine",
   "staples": [
    "Semolina",
@@ -4726,10 +4537,7 @@
    "kabyle"
   ],
   "region": "North Africa",
-  "center": [
-   28.0,
-   1.7
-  ],
+  "locator": "Algeria (centered orthographic projection).svg",
   "cuisineWiki": "Algerian cuisine",
   "staples": [
    "Semolina",
@@ -4805,10 +4613,7 @@
    "masgouf"
   ],
   "region": "Middle East",
-  "center": [
-   33.2,
-   43.7
-  ],
+  "locator": "Iraq (orthographic-projection).svg",
   "cuisineWiki": "Iraqi cuisine",
   "staples": [
    "Rice",
@@ -4882,10 +4687,7 @@
    "haneeth"
   ],
   "region": "Middle East",
-  "center": [
-   15.6,
-   48.5
-  ],
+  "locator": "Yemen orthographic.svg",
   "cuisineWiki": "Yemeni cuisine",
   "staples": [
    "Lamb",

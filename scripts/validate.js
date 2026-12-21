@@ -24,7 +24,7 @@ const own = new Set(countries.map((c) => c.cuisine));
 const seen = new Set();
 for (const [i, c] of countries.entries()) {
   const at = c?.code ?? `#${i}`;
-  for (const k of ["code", "name", "flag", "cuisine", "region", "cuisineWiki", "flavors", "fact"]) {
+  for (const k of ["code", "name", "flag", "cuisine", "region", "locator", "cuisineWiki", "flavors", "fact"]) {
     if (!isText(c[k])) err(at, `missing or empty "${k}"`);
   }
   if (typeof c.code === "string") {
@@ -37,8 +37,7 @@ for (const [i, c] of countries.entries()) {
     if (seen.has(c.code)) err(at, "duplicate code");
     seen.add(c.code);
   }
-  const [clat, clng] = Array.isArray(c.center) ? c.center : [];
-  if (!(Math.abs(clat) <= 90 && Math.abs(clng) <= 180)) err(at, "center must be [lat, lng]");
+
   if (!Array.isArray(c.staples) || !c.staples.length || !c.staples.every(isText)) err(at, "staples must be a non-empty list of strings");
   if (!Array.isArray(c.aliases) || !c.aliases.length || !c.aliases.every(isText)) err(at, "aliases must be a non-empty list of strings");
   else if (c.aliases.some((a) => a !== a.toLowerCase())) err(at, "aliases must be lower case");

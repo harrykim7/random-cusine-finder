@@ -53,10 +53,12 @@ L.marker([lat, lng], {
 
 // ---- Hero ----
 const hero = $("hero");
-hero.append(
-  el("div", "flag", country.flag),
-  el("p", "eyebrow", country.region),
-  Object.assign(el("h1", "display", country.name)),
+const heroMain = el("div", "hero-main");
+const eyebrow = el("p", "eyebrow");
+eyebrow.append(el("span", "flag", country.flag), country.region);
+heroMain.append(
+  eyebrow,
+  el("h1", "display", country.name),
   el("p", "subtitle", `${country.cuisine} cuisine`)
 );
 const place = stored?.label;
@@ -66,7 +68,24 @@ if (place) {
   const text = el("span", "near-text", `Near ${place}`);
   text.title = place; // full address on hover if it gets clamped to two lines
   near.append(text);
-  hero.append(near);
+  heroMain.append(near);
+}
+hero.append(heroMain);
+
+// Locator map (country outlined): the image Wikidata lists as the country's locator map,
+// served by Wikimedia Commons. It is decorative, so a failed load simply removes it.
+if (country.locator) {
+  const fig = el("a", "hero-locator");
+  fig.href = wikiUrl(country.name);
+  fig.target = "_blank"; fig.rel = "noopener";
+  fig.title = `${country.name} on Wikipedia`;
+  const img = new Image();
+  img.alt = `Map showing where ${country.name} is`;
+  img.decoding = "async";
+  img.onerror = () => fig.remove();
+  img.src = "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(country.locator) + "?width=360";
+  fig.append(img);
+  hero.append(fig);
 }
 
 // ---- At a glance ----
