@@ -4726,5 +4726,2246 @@
     "vegetarian": true
    }
   ]
+ },
+ {
+  "code": "PL",
+  "name": "Poland",
+  "flag": "🇵🇱",
+  "cuisine": "Polish",
+  "similar": [
+   {
+    "cuisine": "Ukrainian",
+    "sharedDishes": [
+     "Dumplings (varenyky)",
+     "Borscht"
+    ]
+   },
+   {
+    "cuisine": "Czech",
+    "sharedDishes": [
+     "Pork with dumplings"
+    ]
+   },
+   {
+    "cuisine": "European",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "polish",
+   "poland",
+   "pierogi",
+   "kielbasa",
+   "warsaw"
+  ],
+  "region": "Eastern Europe",
+  "locator": "Poland on the globe (Europe centered).svg",
+  "cuisineWiki": "Polish cuisine",
+  "staples": [
+   "Potatoes",
+   "Cabbage",
+   "Pork",
+   "Rye bread"
+  ],
+  "flavors": "Hearty and comforting, with sour cream, dill, mushrooms and cabbage.",
+  "fact": "Poland has a tradition of 12 meatless dishes on Christmas Eve.",
+  "dishes": [
+   {
+    "name": "Pierogi",
+    "wiki": "Pierogi",
+    "description": "Dumplings filled with potato and cheese",
+    "vegetarian": true
+   },
+   {
+    "name": "Bigos",
+    "wiki": "Bigos",
+    "description": "Hunter's stew of sauerkraut, cabbage and meats"
+   },
+   {
+    "name": "Żurek",
+    "wiki": "Żurek",
+    "description": "Sour rye soup with sausage and egg"
+   },
+   {
+    "name": "Gołąbki",
+    "wiki": "Gołąbki",
+    "description": "Cabbage rolls stuffed with pork and rice"
+   },
+   {
+    "name": "Placki ziemniaczane",
+    "wiki": "Potato pancake",
+    "description": "Crisp fried potato pancakes",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "NL",
+  "name": "Netherlands",
+  "flag": "🇳🇱",
+  "cuisine": "Dutch",
+  "similar": [
+   {
+    "cuisine": "Belgian",
+    "sharedDishes": [
+     "Fries",
+     "Stews"
+    ]
+   },
+   {
+    "cuisine": "German",
+    "sharedDishes": [
+     "Sausages",
+     "Stamppot-style mash"
+    ]
+   },
+   {
+    "cuisine": "European",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "dutch",
+   "netherlands",
+   "holland",
+   "stroopwafel",
+   "bitterballen"
+  ],
+  "region": "Europe",
+  "locator": "Kingdom of the Netherlands in its region (special marker).svg",
+  "cuisineWiki": "Dutch cuisine",
+  "staples": [
+   "Potatoes",
+   "Cheese",
+   "Herring",
+   "Bread"
+  ],
+  "flavors": "Simple and filling, built on potatoes, dairy and good bread.",
+  "fact": "The Dutch eat raw herring with onions, often straight from a street stall.",
+  "dishes": [
+   {
+    "name": "Stamppot",
+    "wiki": "Stamppot",
+    "description": "Mashed potato with kale or sauerkraut, served with sausage"
+   },
+   {
+    "name": "Bitterballen",
+    "wiki": "Bitterballen",
+    "description": "Crisp fried ragout balls served with mustard"
+   },
+   {
+    "name": "Erwtensoep",
+    "wiki": "Erwtensoep",
+    "description": "Thick split-pea soup with smoked sausage"
+   },
+   {
+    "name": "Poffertjes",
+    "wiki": "Poffertjes",
+    "description": "Tiny fluffy pancakes with butter and sugar",
+    "vegetarian": true
+   },
+   {
+    "name": "Stroopwafel",
+    "wiki": "Stroopwafel",
+    "description": "Two thin waffles filled with caramel syrup",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "CH",
+  "name": "Switzerland",
+  "flag": "🇨🇭",
+  "cuisine": "Swiss",
+  "similar": [
+   {
+    "cuisine": "German",
+    "sharedDishes": [
+     "Sausages",
+     "Rösti-style potatoes"
+    ]
+   },
+   {
+    "cuisine": "Italian",
+    "sharedDishes": [
+     "Pasta",
+     "Polenta"
+    ]
+   },
+   {
+    "cuisine": "European",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "swiss",
+   "switzerland",
+   "fondue",
+   "raclette",
+   "rosti"
+  ],
+  "region": "Europe",
+  "locator": "Switzerland on the globe (Europe centered).svg",
+  "cuisineWiki": "Swiss cuisine",
+  "staples": [
+   "Cheese",
+   "Potatoes",
+   "Chocolate",
+   "Bread"
+  ],
+  "flavors": "Rich and alpine, with melted cheese, cream and cured meats.",
+  "fact": "Switzerland makes hundreds of kinds of cheese, including Gruyère and Emmental.",
+  "dishes": [
+   {
+    "name": "Cheese fondue",
+    "wiki": "Fondue",
+    "description": "Melted cheese and wine, eaten with bread on long forks",
+    "vegetarian": true
+   },
+   {
+    "name": "Raclette",
+    "wiki": "Raclette",
+    "description": "Melted cheese scraped over potatoes and pickles"
+   },
+   {
+    "name": "Rösti",
+    "wiki": "Rösti",
+    "description": "Golden crisp grated potato cake",
+    "vegetarian": true
+   },
+   {
+    "name": "Zürcher Geschnetzeltes",
+    "wiki": "Zürcher Geschnetzeltes",
+    "description": "Sliced veal in cream and mushroom sauce"
+   },
+   {
+    "name": "Birchermüesli",
+    "wiki": "Bircher muesli",
+    "description": "Oats soaked in milk with apple and nuts",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "FI",
+  "name": "Finland",
+  "flag": "🇫🇮",
+  "cuisine": "Finnish",
+  "similar": [
+   {
+    "cuisine": "Swedish",
+    "sharedDishes": [
+     "Meatballs",
+     "Cured salmon"
+    ]
+   },
+   {
+    "cuisine": "Russian",
+    "sharedDishes": [
+     "Pies",
+     "Blini"
+    ]
+   },
+   {
+    "cuisine": "European",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "finnish",
+   "finland",
+   "karelian",
+   "helsinki"
+  ],
+  "region": "Europe",
+  "locator": "Finland on the globe (Europe centered).svg",
+  "cuisineWiki": "Finnish cuisine",
+  "staples": [
+   "Rye",
+   "Fish",
+   "Berries",
+   "Potatoes"
+  ],
+  "flavors": "Clean, rustic and seasonal, with rye bread, fish and wild berries.",
+  "fact": "Finns drink more coffee per person than anyone else in the world.",
+  "dishes": [
+   {
+    "name": "Karjalanpiirakka",
+    "wiki": "Karelian pasty",
+    "description": "Rye-crust pastry filled with rice porridge",
+    "vegetarian": true
+   },
+   {
+    "name": "Lohikeitto",
+    "wiki": "Lohikeitto",
+    "description": "Creamy salmon and potato soup"
+   },
+   {
+    "name": "Poronkäristys",
+    "wiki": "Poronkäristys",
+    "description": "Sautéed reindeer served with mashed potato and lingonberries"
+   },
+   {
+    "name": "Kalakukko",
+    "wiki": "Kalakukko",
+    "description": "Rye loaf baked with fish and pork inside"
+   },
+   {
+    "name": "Korvapuusti",
+    "wiki": "Korvapuusti",
+    "description": "Cardamom cinnamon buns",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "NO",
+  "name": "Norway",
+  "flag": "🇳🇴",
+  "cuisine": "Norwegian",
+  "similar": [
+   {
+    "cuisine": "Swedish",
+    "sharedDishes": [
+     "Meatballs",
+     "Cured salmon"
+    ]
+   },
+   {
+    "cuisine": "Danish",
+    "sharedDishes": [
+     "Open sandwiches"
+    ]
+   },
+   {
+    "cuisine": "European",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "norwegian",
+   "norway",
+   "lutefisk",
+   "lefse"
+  ],
+  "region": "Europe",
+  "locator": "Europe-Norway.svg",
+  "cuisineWiki": "Norwegian cuisine",
+  "staples": [
+   "Salmon",
+   "Cod",
+   "Lamb",
+   "Potatoes"
+  ],
+  "flavors": "Fresh and preserved: salmon, cod and lamb, with smoking, curing and brown cheese.",
+  "fact": "Norway's national dish is often said to be fårikål, lamb and cabbage stew.",
+  "dishes": [
+   {
+    "name": "Fårikål",
+    "wiki": "Fårikål",
+    "description": "Lamb and cabbage stewed with whole peppercorns"
+   },
+   {
+    "name": "Lutefisk",
+    "wiki": "Lutefisk",
+    "description": "Dried whitefish soaked in lye and boiled"
+   },
+   {
+    "name": "Kjøttkaker",
+    "wiki": "Meatball",
+    "description": "Norwegian meatballs in brown gravy"
+   },
+   {
+    "name": "Lefse",
+    "wiki": "Lefse",
+    "description": "Soft flatbread of potato, served with butter and sugar",
+    "vegetarian": true
+   },
+   {
+    "name": "Raspeballer",
+    "wiki": "Raspeballer",
+    "description": "Potato dumplings served with meat or butter"
+   }
+  ]
+ },
+ {
+  "code": "RO",
+  "name": "Romania",
+  "flag": "🇷🇴",
+  "cuisine": "Romanian",
+  "similar": [
+   {
+    "cuisine": "Hungarian",
+    "sharedDishes": [
+     "Goulash",
+     "Stuffed cabbage"
+    ]
+   },
+   {
+    "cuisine": "Bulgarian",
+    "sharedDishes": [
+     "Stuffed vine leaves"
+    ]
+   },
+   {
+    "cuisine": "European",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "romanian",
+   "romania",
+   "transylvanian",
+   "mamaliga"
+  ],
+  "region": "Eastern Europe",
+  "locator": "Romania on the globe (Europe centered).svg",
+  "cuisineWiki": "Romanian cuisine",
+  "staples": [
+   "Cornmeal",
+   "Pork",
+   "Cabbage",
+   "Sour cream"
+  ],
+  "flavors": "Rustic and tangy, with sour soups, cornmeal and smoked meat.",
+  "fact": "Mămăligă, a cornmeal porridge, was the everyday food of Romanian villages.",
+  "dishes": [
+   {
+    "name": "Sarmale",
+    "wiki": "Sarma (food)",
+    "description": "Cabbage rolls stuffed with minced meat and rice"
+   },
+   {
+    "name": "Mămăligă",
+    "wiki": "Mămăligă",
+    "description": "Creamy cornmeal porridge with cheese and sour cream",
+    "vegetarian": true
+   },
+   {
+    "name": "Mici",
+    "wiki": "Mititei",
+    "description": "Grilled skinless sausages with mustard"
+   },
+   {
+    "name": "Ciorbă",
+    "wiki": "Ciorbă",
+    "description": "Sour soup with meatballs or vegetables"
+   },
+   {
+    "name": "Papanași",
+    "wiki": "Papanași",
+    "description": "Fried cheese doughnuts with jam and sour cream",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "BG",
+  "name": "Bulgaria",
+  "flag": "🇧🇬",
+  "cuisine": "Bulgarian",
+  "similar": [
+   {
+    "cuisine": "Turkish",
+    "sharedDishes": [
+     "Kebabs",
+     "Pastries"
+    ]
+   },
+   {
+    "cuisine": "Greek",
+    "sharedDishes": [
+     "Salads",
+     "Yogurt dishes"
+    ]
+   },
+   {
+    "cuisine": "Balkan",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "bulgarian",
+   "bulgaria",
+   "shopska",
+   "banitsa"
+  ],
+  "region": "Eastern Europe",
+  "locator": "Bulgaria (orthographic projection).svg",
+  "cuisineWiki": "Bulgarian cuisine",
+  "staples": [
+   "Yogurt",
+   "Feta-style cheese",
+   "Peppers",
+   "Lamb"
+  ],
+  "flavors": "Fresh and sour, with yogurt, white cheese and grilled meats.",
+  "fact": "Bulgaria is credited with the bacteria that gives yogurt its tang, Lactobacillus bulgaricus.",
+  "dishes": [
+   {
+    "name": "Shopska salad",
+    "wiki": "Shopska salad",
+    "description": "Tomato, cucumber and pepper salad under grated white cheese",
+    "vegetarian": true
+   },
+   {
+    "name": "Banitsa",
+    "wiki": "Banitsa",
+    "description": "Flaky pastry layered with eggs and cheese",
+    "vegetarian": true
+   },
+   {
+    "name": "Tarator",
+    "wiki": "Tarator",
+    "description": "Cold yogurt and cucumber soup with walnuts",
+    "vegetarian": true
+   },
+   {
+    "name": "Kavarma",
+    "wiki": "Kavarma",
+    "description": "Slow-cooked pork or chicken stew in a clay pot"
+   },
+   {
+    "name": "Kebapche",
+    "wiki": "Kebapche",
+    "description": "Spiced grilled minced-meat sausages"
+   }
+  ]
+ },
+ {
+  "code": "RS",
+  "name": "Serbia",
+  "flag": "🇷🇸",
+  "cuisine": "Serbian",
+  "similar": [
+   {
+    "cuisine": "Croatian",
+    "sharedDishes": [
+     "Ćevapi",
+     "Stuffed cabbage"
+    ]
+   },
+   {
+    "cuisine": "Turkish",
+    "sharedDishes": [
+     "Burek",
+     "Kebabs"
+    ]
+   },
+   {
+    "cuisine": "Balkan",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "serbian",
+   "serbia",
+   "belgrade",
+   "cevapi",
+   "pljeskavica"
+  ],
+  "region": "Eastern Europe",
+  "locator": "Europe-Serbia (2006–2008).svg",
+  "cuisineWiki": "Serbian cuisine",
+  "staples": [
+   "Pork",
+   "Peppers",
+   "Cream (kajmak)",
+   "Bread"
+  ],
+  "flavors": "Smoky and generous: grilled meat, rich cheese and sweet peppers.",
+  "fact": "Serbians often start a meal with rakija and a plate of cured meats and kajmak.",
+  "dishes": [
+   {
+    "name": "Ćevapi",
+    "wiki": "Ćevapi",
+    "description": "Small grilled minced-meat sausages with onion and flatbread"
+   },
+   {
+    "name": "Pljeskavica",
+    "wiki": "Pljeskavica",
+    "description": "Large spiced grilled meat patty"
+   },
+   {
+    "name": "Sarma",
+    "wiki": "Sarma (food)",
+    "description": "Cabbage rolls stuffed with meat and rice"
+   },
+   {
+    "name": "Gibanica",
+    "wiki": "Gibanica",
+    "description": "Cheese and egg filo pie",
+    "vegetarian": true
+   },
+   {
+    "name": "Karađorđeva šnicla",
+    "wiki": "Karađorđeva šnicla",
+    "description": "Rolled breaded cutlet stuffed with kajmak"
+   }
+  ]
+ },
+ {
+  "code": "BA",
+  "name": "Bosnia and Herzegovina",
+  "flag": "🇧🇦",
+  "cuisine": "Bosnian",
+  "similar": [
+   {
+    "cuisine": "Serbian",
+    "sharedDishes": [
+     "Ćevapi",
+     "Sarma"
+    ]
+   },
+   {
+    "cuisine": "Turkish",
+    "sharedDishes": [
+     "Burek",
+     "Baklava"
+    ]
+   },
+   {
+    "cuisine": "Balkan",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "bosnian",
+   "bosnia",
+   "sarajevo",
+   "cevapi"
+  ],
+  "region": "Eastern Europe",
+  "locator": "Bosnia and Herzegovina (orthographic projection).svg",
+  "cuisineWiki": "Bosnia and Herzegovina cuisine",
+  "staples": [
+   "Beef",
+   "Lamb",
+   "Onions",
+   "Flatbread (somun)"
+  ],
+  "flavors": "Ottoman-influenced and unfussy, with grilled meat, filo pies and strong coffee.",
+  "fact": "Bosnian coffee is served in a copper džezva with a sugar cube and rahat lokum.",
+  "dishes": [
+   {
+    "name": "Burek",
+    "wiki": "Burek",
+    "description": "Spiral filo pie filled with minced meat"
+   },
+   {
+    "name": "Bosnian pot",
+    "wiki": "Bosnian pot",
+    "description": "Layered meat and vegetable stew"
+   },
+   {
+    "name": "Begova čorba",
+    "wiki": "Begova čorba",
+    "description": "Creamy chicken and okra soup"
+   },
+   {
+    "name": "Klepe",
+    "wiki": "Manti (food)",
+    "description": "Small meat dumplings with yogurt and garlic"
+   },
+   {
+    "name": "Tufahija",
+    "wiki": "Tufahija",
+    "description": "Poached apple stuffed with walnuts and cream",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "AL",
+  "name": "Albania",
+  "flag": "🇦🇱",
+  "cuisine": "Albanian",
+  "similar": [
+   {
+    "cuisine": "Greek",
+    "sharedDishes": [
+     "Moussaka",
+     "Filo pies"
+    ]
+   },
+   {
+    "cuisine": "Turkish",
+    "sharedDishes": [
+     "Byrek",
+     "Baklava"
+    ]
+   },
+   {
+    "cuisine": "Balkan",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "albanian",
+   "albania",
+   "tirana",
+   "byrek"
+  ],
+  "region": "Europe",
+  "locator": "Albania (orthographic projection).svg",
+  "cuisineWiki": "Albanian cuisine",
+  "staples": [
+   "Lamb",
+   "Yogurt",
+   "Olive oil",
+   "Peppers"
+  ],
+  "flavors": "Mediterranean and mountain cooking: lamb, olive oil, yogurt and baked pies.",
+  "fact": "Tavë kosi, baked lamb with yogurt, is widely considered Albania's national dish.",
+  "dishes": [
+   {
+    "name": "Tavë kosi",
+    "wiki": "Tavë kosi",
+    "description": "Baked lamb and rice under a yogurt-egg custard"
+   },
+   {
+    "name": "Byrek",
+    "wiki": "Byrek",
+    "description": "Flaky filo pie with spinach and cheese",
+    "vegetarian": true
+   },
+   {
+    "name": "Fërgesë",
+    "wiki": "Fërgesë",
+    "description": "Baked peppers, tomatoes and cheese",
+    "vegetarian": true
+   },
+   {
+    "name": "Qofte",
+    "wiki": "Qofte",
+    "description": "Grilled spiced meatballs"
+   },
+   {
+    "name": "Trilece",
+    "wiki": "Tres leches cake",
+    "description": "Three-milk sponge cake",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "IL",
+  "name": "Israel",
+  "flag": "🇮🇱",
+  "cuisine": "Israeli",
+  "similar": [
+   {
+    "cuisine": "Lebanese",
+    "sharedDishes": [
+     "Hummus",
+     "Falafel",
+     "Mezze"
+    ]
+   },
+   {
+    "cuisine": "Turkish",
+    "sharedDishes": [
+     "Kebabs",
+     "Pastries"
+    ]
+   },
+   {
+    "cuisine": "Middle Eastern",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "israeli",
+   "israel",
+   "tel aviv",
+   "jerusalem",
+   "sabich"
+  ],
+  "region": "Middle East",
+  "locator": "Israel (orthographic projection) with disputed territories.svg",
+  "cuisineWiki": "Israeli cuisine",
+  "staples": [
+   "Chickpeas",
+   "Tahini",
+   "Olive oil",
+   "Vegetables"
+  ],
+  "flavors": "Fresh and bright, with tahini, herbs and chopped salads, drawing on many migrant kitchens.",
+  "fact": "Israeli breakfast usually means a big spread of salads, cheeses, eggs and dips.",
+  "dishes": [
+   {
+    "name": "Hummus",
+    "wiki": "Hummus",
+    "description": "Smooth chickpea and tahini dip with olive oil",
+    "vegetarian": true
+   },
+   {
+    "name": "Falafel",
+    "wiki": "Falafel",
+    "description": "Crisp chickpea fritters in pita",
+    "vegetarian": true
+   },
+   {
+    "name": "Shakshuka",
+    "wiki": "Shakshouka",
+    "description": "Eggs poached in spicy tomato and pepper sauce",
+    "vegetarian": true
+   },
+   {
+    "name": "Sabich",
+    "wiki": "Sabich",
+    "description": "Pita with fried aubergine, egg and tahini",
+    "vegetarian": true
+   },
+   {
+    "name": "Jerusalem mixed grill",
+    "wiki": "Jerusalem mixed grill",
+    "description": "Chicken hearts, liver and meat grilled with onion and spices"
+   }
+  ]
+ },
+ {
+  "code": "JO",
+  "name": "Jordan",
+  "flag": "🇯🇴",
+  "cuisine": "Jordanian",
+  "similar": [
+   {
+    "cuisine": "Lebanese",
+    "sharedDishes": [
+     "Hummus",
+     "Falafel",
+     "Mezze"
+    ]
+   },
+   {
+    "cuisine": "Syrian",
+    "sharedDishes": [
+     "Maqluba",
+     "Kibbeh"
+    ]
+   },
+   {
+    "cuisine": "Middle Eastern",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "jordanian",
+   "amman",
+   "mansaf",
+   "musakhan"
+  ],
+  "region": "Middle East",
+  "locator": "Jordan on the globe (Afro-Eurasia centered).svg",
+  "cuisineWiki": "Jordanian cuisine",
+  "staples": [
+   "Lamb",
+   "Rice",
+   "Yogurt",
+   "Bread"
+  ],
+  "flavors": "Generous Bedouin-style hospitality: lamb, rice, yogurt and flatbread.",
+  "fact": "Mansaf, lamb cooked in fermented dried yogurt, is Jordan's national dish.",
+  "dishes": [
+   {
+    "name": "Mansaf",
+    "wiki": "Mansaf",
+    "description": "Lamb in dried-yogurt sauce over rice"
+   },
+   {
+    "name": "Maqluba",
+    "wiki": "Maqluba",
+    "description": "Upside-down rice with meat and vegetables"
+   },
+   {
+    "name": "Shawarma",
+    "wiki": "Shawarma",
+    "description": "Spit-roasted meat shaved into flatbread with pickles and garlic sauce"
+   },
+   {
+    "name": "Musakhan",
+    "wiki": "Musakhan",
+    "description": "Roast chicken with sumac and onions on taboon bread"
+   },
+   {
+    "name": "Knafeh",
+    "wiki": "Knafeh",
+    "description": "Sweet cheese pastry soaked in syrup",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "SA",
+  "name": "Saudi Arabia",
+  "flag": "🇸🇦",
+  "cuisine": "Saudi",
+  "similar": [
+   {
+    "cuisine": "Yemeni",
+    "sharedDishes": [
+     "Mandi",
+     "Saltah"
+    ]
+   },
+   {
+    "cuisine": "Lebanese",
+    "sharedDishes": [
+     "Flatbreads",
+     "Grilled meats"
+    ]
+   },
+   {
+    "cuisine": "Middle Eastern",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "saudi",
+   "riyadh",
+   "jeddah",
+   "kabsa",
+   "arabian"
+  ],
+  "region": "Middle East",
+  "locator": "Saudi Arabia (orthographic projection).svg",
+  "cuisineWiki": "Saudi Arabian cuisine",
+  "staples": [
+   "Rice",
+   "Lamb",
+   "Dates",
+   "Cardamom"
+  ],
+  "flavors": "Aromatic and warming: rice and lamb scented with cardamom, saffron and dried lime.",
+  "fact": "Dates and Arabic coffee are offered to guests as a sign of hospitality.",
+  "dishes": [
+   {
+    "name": "Kabsa",
+    "wiki": "Kabsa",
+    "description": "Spiced rice with chicken or lamb"
+   },
+   {
+    "name": "Harees",
+    "wiki": "Harees",
+    "description": "Slow-cooked wheat and meat porridge"
+   },
+   {
+    "name": "Mutabbaq",
+    "wiki": "Murtabak",
+    "description": "Stuffed fried pastry with meat or banana"
+   },
+   {
+    "name": "Saleeg",
+    "wiki": "Saleeg",
+    "description": "Creamy rice cooked in milk with chicken"
+   },
+   {
+    "name": "Ful medames",
+    "wiki": "Ful medames",
+    "description": "Slow-cooked fava beans with olive oil and lemon",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "EG",
+  "name": "Egypt",
+  "flag": "🇪🇬",
+  "cuisine": "Egyptian",
+  "similar": [
+   {
+    "cuisine": "Lebanese",
+    "sharedDishes": [
+     "Falafel",
+     "Hummus",
+     "Stuffed vegetables"
+    ]
+   },
+   {
+    "cuisine": "Turkish",
+    "sharedDishes": [
+     "Kebabs",
+     "Baklava"
+    ]
+   },
+   {
+    "cuisine": "Middle Eastern",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "egyptian",
+   "egypt",
+   "cairo",
+   "koshari",
+   "koshary"
+  ],
+  "region": "North Africa",
+  "locator": "EGY orthographic.svg",
+  "cuisineWiki": "Egyptian cuisine",
+  "staples": [
+   "Fava beans",
+   "Rice",
+   "Lentils",
+   "Flatbread"
+  ],
+  "flavors": "Humble and satisfying: beans, lentils, rice and herbs, with plenty of garlic and cumin.",
+  "fact": "Koshari, a mix of rice, lentils, pasta and tomato sauce, is often called Egypt's national dish.",
+  "dishes": [
+   {
+    "name": "Koshari",
+    "wiki": "Koshari",
+    "description": "Rice, lentils and pasta with spicy tomato sauce and fried onions",
+    "vegetarian": true
+   },
+   {
+    "name": "Ful medames",
+    "wiki": "Ful medames",
+    "description": "Slow-cooked fava beans with olive oil and lemon",
+    "vegetarian": true
+   },
+   {
+    "name": "Molokhia",
+    "wiki": "Molokhia",
+    "description": "Garlicky jute-leaf soup served with rice"
+   },
+   {
+    "name": "Mahshi",
+    "wiki": "Mahshi",
+    "description": "Vegetables stuffed with herbed rice"
+   },
+   {
+    "name": "Hawawshi",
+    "wiki": "Hawawshi",
+    "description": "Baked pita stuffed with spiced minced meat"
+   }
+  ]
+ },
+ {
+  "code": "CO",
+  "name": "Colombia",
+  "flag": "🇨🇴",
+  "cuisine": "Colombian",
+  "similar": [
+   {
+    "cuisine": "Venezuelan",
+    "sharedDishes": [
+     "Arepas",
+     "Empanadas"
+    ]
+   },
+   {
+    "cuisine": "Peruvian",
+    "sharedDishes": [
+     "Ceviche",
+     "Potato soups"
+    ]
+   },
+   {
+    "cuisine": "Latin American",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "colombian",
+   "colombia",
+   "arepa",
+   "bandeja",
+   "paisa"
+  ],
+  "region": "South America",
+  "locator": "COL orthographic (San Andrés and Providencia special).svg",
+  "cuisineWiki": "Colombian cuisine",
+  "staples": [
+   "Corn",
+   "Plantain",
+   "Beans",
+   "Potatoes"
+  ],
+  "flavors": "Hearty and varied, from coastal seafood to mountain soups, with corn at the centre.",
+  "fact": "Colombia is one of the world's biggest coffee producers.",
+  "dishes": [
+   {
+    "name": "Bandeja paisa",
+    "wiki": "Bandeja paisa",
+    "description": "Platter of beans, rice, pork, egg, plantain and arepa"
+   },
+   {
+    "name": "Ajiaco",
+    "wiki": "Ajiaco",
+    "description": "Chicken and three-potato soup with corn and capers"
+   },
+   {
+    "name": "Arepa",
+    "wiki": "Arepa",
+    "description": "Grilled corn cake, often stuffed with cheese",
+    "vegetarian": true
+   },
+   {
+    "name": "Sancocho",
+    "wiki": "Sancocho",
+    "description": "Hearty soup of meat, plantain and cassava"
+   },
+   {
+    "name": "Buñuelo",
+    "wiki": "Buñuelo",
+    "description": "Fried cheese-and-corn dough balls",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "VE",
+  "name": "Venezuela",
+  "flag": "🇻🇪",
+  "cuisine": "Venezuelan",
+  "similar": [
+   {
+    "cuisine": "Colombian",
+    "sharedDishes": [
+     "Arepas",
+     "Empanadas"
+    ]
+   },
+   {
+    "cuisine": "Cuban",
+    "sharedDishes": [
+     "Black beans and rice",
+     "Plantains"
+    ]
+   },
+   {
+    "cuisine": "Latin American",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "venezuelan",
+   "venezuela",
+   "arepera",
+   "cachapa"
+  ],
+  "region": "South America",
+  "locator": "VEN orthographic.svg",
+  "cuisineWiki": "Venezuelan cuisine",
+  "staples": [
+   "Corn flour",
+   "Black beans",
+   "Plantain",
+   "Cheese"
+  ],
+  "flavors": "Corn, beans and plantain, with salty white cheese and slow-cooked meat.",
+  "fact": "Arepas can be eaten at any meal, split open and stuffed.",
+  "dishes": [
+   {
+    "name": "Arepa",
+    "wiki": "Arepa",
+    "description": "Grilled corn cake stuffed with cheese, meat or beans"
+   },
+   {
+    "name": "Pabellón criollo",
+    "wiki": "Pabellón criollo",
+    "description": "Shredded beef, black beans, rice and fried plantain"
+   },
+   {
+    "name": "Cachapa",
+    "wiki": "Cachapa",
+    "description": "Sweet corn pancake folded over cheese",
+    "vegetarian": true
+   },
+   {
+    "name": "Hallaca",
+    "wiki": "Hallaca",
+    "description": "Banana-leaf tamale of stewed meat and olives"
+   },
+   {
+    "name": "Tequeños",
+    "wiki": "Tequeños",
+    "description": "Cheese sticks wrapped in dough and fried",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "CL",
+  "name": "Chile",
+  "flag": "🇨🇱",
+  "cuisine": "Chilean",
+  "similar": [
+   {
+    "cuisine": "Peruvian",
+    "sharedDishes": [
+     "Ceviche",
+     "Empanadas"
+    ]
+   },
+   {
+    "cuisine": "Argentinian",
+    "sharedDishes": [
+     "Empanadas",
+     "Asado"
+    ]
+   },
+   {
+    "cuisine": "Latin American",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "chilean",
+   "santiago",
+   "curanto",
+   "sopaipilla"
+  ],
+  "region": "South America",
+  "locator": "CHL orthographic (+all claims).svg",
+  "cuisineWiki": "Chilean cuisine",
+  "staples": [
+   "Corn",
+   "Seafood",
+   "Beef",
+   "Potatoes"
+  ],
+  "flavors": "Pacific seafood and Andean corn and potatoes, with mild peppers and pebre salsa.",
+  "fact": "Chile has one of the longest coastlines in the world, so seafood is everywhere.",
+  "dishes": [
+   {
+    "name": "Pastel de choclo",
+    "wiki": "Pastel de choclo",
+    "description": "Baked corn pie over beef, chicken and olives"
+   },
+   {
+    "name": "Curanto",
+    "wiki": "Curanto",
+    "description": "Seafood, meat and potatoes steamed in a pit"
+   },
+   {
+    "name": "Empanada de pino",
+    "wiki": "Empanada",
+    "description": "Baked pastry filled with beef, onion and egg"
+   },
+   {
+    "name": "Cazuela",
+    "wiki": "Cazuela",
+    "description": "Hearty soup of meat, potato, corn and pumpkin"
+   },
+   {
+    "name": "Sopaipilla",
+    "wiki": "Sopaipilla",
+    "description": "Fried pumpkin-dough rounds with pebre or sweet sauce",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "EC",
+  "name": "Ecuador",
+  "flag": "🇪🇨",
+  "cuisine": "Ecuadorian",
+  "similar": [
+   {
+    "cuisine": "Peruvian",
+    "sharedDishes": [
+     "Ceviche",
+     "Potato soups"
+    ]
+   },
+   {
+    "cuisine": "Colombian",
+    "sharedDishes": [
+     "Sancocho",
+     "Empanadas"
+    ]
+   },
+   {
+    "cuisine": "Latin American",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "ecuadorian",
+   "ecuador",
+   "llapingacho",
+   "encebollado"
+  ],
+  "region": "South America",
+  "locator": "ECU orthographic.svg",
+  "cuisineWiki": "Ecuadorian cuisine",
+  "staples": [
+   "Potatoes",
+   "Corn",
+   "Plantain",
+   "Seafood"
+  ],
+  "flavors": "Andean potatoes and corn, coastal seafood and plantain, with fresh ají hot sauce.",
+  "fact": "Ecuador's coast, Andes and Amazon each have their own cooking.",
+  "dishes": [
+   {
+    "name": "Encebollado",
+    "wiki": "Encebollado",
+    "description": "Tuna, cassava and pickled onion soup"
+   },
+   {
+    "name": "Llapingachos",
+    "wiki": "Llapingacho",
+    "description": "Cheese-filled potato patties",
+    "vegetarian": true
+   },
+   {
+    "name": "Locro de papa",
+    "wiki": "Locro",
+    "description": "Creamy potato and cheese soup",
+    "vegetarian": true
+   },
+   {
+    "name": "Fanesca",
+    "wiki": "Fanesca",
+    "description": "Thick Easter soup of beans, grains and salt cod"
+   },
+   {
+    "name": "Hornado",
+    "wiki": "Hornado",
+    "description": "Slow-roasted pork with mote and llapingachos"
+   }
+  ]
+ },
+ {
+  "code": "DO",
+  "name": "Dominican Republic",
+  "flag": "🇩🇴",
+  "cuisine": "Dominican",
+  "similar": [
+   {
+    "cuisine": "Cuban",
+    "sharedDishes": [
+     "Rice and beans",
+     "Fried plantains"
+    ]
+   },
+   {
+    "cuisine": "Jamaican",
+    "sharedDishes": [
+     "Stewed meats"
+    ]
+   },
+   {
+    "cuisine": "Caribbean",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "dominican",
+   "mangu",
+   "dominicana"
+  ],
+  "region": "Caribbean",
+  "locator": "Dominican Republic (orthographic projection).svg",
+  "cuisineWiki": "Dominican Republic cuisine",
+  "staples": [
+   "Rice",
+   "Beans",
+   "Plantain",
+   "Pork"
+  ],
+  "flavors": "Savoury and comforting, with rice and beans, plantain and sofrito seasoning.",
+  "fact": "La bandera, rice, beans and meat, is called 'the flag' and is the everyday lunch.",
+  "dishes": [
+   {
+    "name": "Moro de guandules",
+    "wiki": "Moro de guandules",
+    "description": "Rice cooked with pigeon peas and coconut or sofrito"
+   },
+   {
+    "name": "Mangú",
+    "wiki": "Mangú",
+    "description": "Mashed green plantain with pickled onions",
+    "vegetarian": true
+   },
+   {
+    "name": "Sancocho",
+    "wiki": "Sancocho",
+    "description": "Seven-meat and root vegetable stew"
+   },
+   {
+    "name": "Tostones",
+    "wiki": "Tostones",
+    "description": "Twice-fried green plantain discs",
+    "vegetarian": true
+   },
+   {
+    "name": "Habichuelas con dulce",
+    "wiki": "Habichuelas con dulce",
+    "description": "Sweet creamy red-bean dessert with spices and milk",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "CR",
+  "name": "Costa Rica",
+  "flag": "🇨🇷",
+  "cuisine": "Costa Rican",
+  "similar": [
+   {
+    "cuisine": "Mexican",
+    "sharedDishes": [
+     "Tamales",
+     "Rice and beans"
+    ]
+   },
+   {
+    "cuisine": "Colombian",
+    "sharedDishes": [
+     "Plantain dishes"
+    ]
+   },
+   {
+    "cuisine": "Latin American",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "costa rican",
+   "tico",
+   "gallo pinto",
+   "costa rica"
+  ],
+  "region": "Central America",
+  "locator": "Costa Rica (orthographic projection).svg",
+  "cuisineWiki": "Costa Rican cuisine",
+  "staples": [
+   "Rice",
+   "Black beans",
+   "Plantain",
+   "Tropical fruit"
+  ],
+  "flavors": "Mild, fresh and wholesome, built on rice, beans and tropical produce.",
+  "fact": "Gallo pinto, rice and beans, is the traditional breakfast, often with eggs.",
+  "dishes": [
+   {
+    "name": "Gallo pinto",
+    "wiki": "Gallo pinto",
+    "description": "Rice and black beans fried with onion and cilantro",
+    "vegetarian": true
+   },
+   {
+    "name": "Casado",
+    "wiki": "Casado",
+    "description": "Plate of rice, beans, salad, plantain and meat"
+   },
+   {
+    "name": "Olla de carne",
+    "wiki": "Olla de carne",
+    "description": "Beef soup with yuca, corn and squash"
+   },
+   {
+    "name": "Arroz con pollo",
+    "wiki": "Arroz con pollo",
+    "description": "Chicken and rice with vegetables"
+   },
+   {
+    "name": "Tres leches cake",
+    "wiki": "Tres leches cake",
+    "description": "Sponge soaked in three kinds of milk",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "GT",
+  "name": "Guatemala",
+  "flag": "🇬🇹",
+  "cuisine": "Guatemalan",
+  "similar": [
+   {
+    "cuisine": "Mexican",
+    "sharedDishes": [
+     "Tamales",
+     "Tortillas"
+    ]
+   },
+   {
+    "cuisine": "Colombian",
+    "sharedDishes": [
+     "Soups"
+    ]
+   },
+   {
+    "cuisine": "Latin American",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "guatemalan",
+   "guatemala",
+   "pepian",
+   "kak'ik"
+  ],
+  "region": "Central America",
+  "locator": "Guatemala on the globe (Americas centered).svg",
+  "cuisineWiki": "Guatemalan cuisine",
+  "staples": [
+   "Corn",
+   "Black beans",
+   "Chilies",
+   "Squash"
+  ],
+  "flavors": "Maya-rooted and earthy, with corn, roasted chilies, squash seeds and tomatoes.",
+  "fact": "Fiambre, a huge cold salad of meats and vegetables, is made for All Saints' Day.",
+  "dishes": [
+   {
+    "name": "Pepián",
+    "wiki": "Pepián",
+    "description": "Meat stew thickened with roasted seeds and chilies"
+   },
+   {
+    "name": "Kak'ik",
+    "wiki": "Kak'ik",
+    "description": "Spicy turkey soup in Maya tradition"
+   },
+   {
+    "name": "Fiambre",
+    "wiki": "Fiambre",
+    "description": "Elaborate cold salad of meats, cheeses and pickled vegetables"
+   },
+   {
+    "name": "Tamales",
+    "wiki": "Tamale",
+    "description": "Corn dough steamed in leaves with meat or sauce"
+   },
+   {
+    "name": "Atol de elote",
+    "wiki": "Atole",
+    "description": "Warm sweet drink of fresh corn",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "SG",
+  "name": "Singapore",
+  "flag": "🇸🇬",
+  "cuisine": "Singaporean",
+  "similar": [
+   {
+    "cuisine": "Malaysian",
+    "sharedDishes": [
+     "Laksa",
+     "Nasi lemak",
+     "Char kway teow"
+    ]
+   },
+   {
+    "cuisine": "Chinese",
+    "sharedDishes": [
+     "Noodles",
+     "Dim sum"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "singaporean",
+   "singapore",
+   "hawker",
+   "chilli crab",
+   "kopitiam"
+  ],
+  "region": "Southeast Asia",
+  "locator": "Singapore on the globe (Southeast Asia centered) zoom.svg",
+  "cuisineWiki": "Singaporean cuisine",
+  "staples": [
+   "Rice",
+   "Noodles",
+   "Coconut",
+   "Seafood"
+  ],
+  "flavors": "A hawker-centre mix of Chinese, Malay and Indian cooking: spicy, sweet and fragrant.",
+  "fact": "Singapore's hawker culture was added to UNESCO's heritage list in 2020.",
+  "dishes": [
+   {
+    "name": "Hainanese chicken rice",
+    "wiki": "Hainanese chicken rice",
+    "description": "Poached chicken with fragrant rice and chili sauce"
+   },
+   {
+    "name": "Chilli crab",
+    "wiki": "Chilli crab",
+    "description": "Crab in a sweet, savoury and spicy tomato-chili sauce"
+   },
+   {
+    "name": "Laksa",
+    "wiki": "Laksa",
+    "description": "Spicy coconut noodle soup"
+   },
+   {
+    "name": "Char kway teow",
+    "wiki": "Char kway teow",
+    "description": "Wok-fried flat rice noodles with prawns and egg"
+   },
+   {
+    "name": "Kaya toast",
+    "wiki": "Kaya toast",
+    "description": "Toast with coconut jam and butter, with soft eggs",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "BD",
+  "name": "Bangladesh",
+  "flag": "🇧🇩",
+  "cuisine": "Bangladeshi",
+  "similar": [
+   {
+    "cuisine": "Indian",
+    "sharedDishes": [
+     "Biryani",
+     "Curries",
+     "Dal"
+    ]
+   },
+   {
+    "cuisine": "Pakistani",
+    "sharedDishes": [
+     "Biryani",
+     "Kebabs"
+    ]
+   },
+   {
+    "cuisine": "Asian",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "bangladeshi",
+   "bangladesh",
+   "bengali",
+   "dhaka",
+   "hilsa"
+  ],
+  "region": "South Asia",
+  "locator": "Bangladesh (orthographic projection).svg",
+  "cuisineWiki": "Bangladeshi cuisine",
+  "staples": [
+   "Rice",
+   "Fish",
+   "Lentils",
+   "Mustard oil"
+  ],
+  "flavors": "Rice and river fish with mustard oil, green chilies and warm spices.",
+  "fact": "Ilish, the hilsa fish, is Bangladesh's national fish and a point of pride.",
+  "dishes": [
+   {
+    "name": "Ilish",
+    "wiki": "Ilish",
+    "description": "Hilsa fish in mustard sauce"
+   },
+   {
+    "name": "Panta bhat",
+    "wiki": "Panta bhat",
+    "description": "Fermented rice with chili, onion and fried fish"
+   },
+   {
+    "name": "Kacchi biryani",
+    "wiki": "Kacchi biryani",
+    "description": "Layered rice with raw marinated mutton, slow cooked"
+   },
+   {
+    "name": "Khichuri",
+    "wiki": "Khichdi",
+    "description": "Rice and lentils cooked together with spices",
+    "vegetarian": true
+   },
+   {
+    "name": "Pitha",
+    "wiki": "Pitha",
+    "description": "Sweet rice-flour cakes with coconut and jaggery",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "ZA",
+  "name": "South Africa",
+  "flag": "🇿🇦",
+  "cuisine": "South African",
+  "similar": [
+   {
+    "cuisine": "Indian",
+    "sharedDishes": [
+     "Bunny chow",
+     "Curries"
+    ]
+   },
+   {
+    "cuisine": "Dutch",
+    "sharedDishes": [
+     "Stews",
+     "Sausages"
+    ]
+   },
+   {
+    "cuisine": "African",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "south african",
+   "braai",
+   "bunny chow",
+   "cape malay",
+   "boerewors"
+  ],
+  "region": "Southern Africa",
+  "locator": "South Africa (centered orthographic projection).svg",
+  "cuisineWiki": "South African cuisine",
+  "staples": [
+   "Corn",
+   "Beef",
+   "Lamb",
+   "Chutneys"
+  ],
+  "flavors": "Fire-cooked and spiced, shaped by Dutch, Malay, Indian and African traditions.",
+  "fact": "Heritage Day in South Africa is also unofficially National Braai Day.",
+  "dishes": [
+   {
+    "name": "Bobotie",
+    "wiki": "Bobotie",
+    "description": "Baked spiced minced meat with an egg custard top"
+   },
+   {
+    "name": "Biltong",
+    "wiki": "Biltong",
+    "description": "Air-dried, spiced cured meat"
+   },
+   {
+    "name": "Bunny chow",
+    "wiki": "Bunny chow",
+    "description": "Hollowed bread loaf filled with curry"
+   },
+   {
+    "name": "Boerewors",
+    "wiki": "Boerewors",
+    "description": "Coiled spiced sausage grilled on a braai"
+   },
+   {
+    "name": "Malva pudding",
+    "wiki": "Malva pudding",
+    "description": "Warm sponge with apricot jam and cream sauce",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "ER",
+  "name": "Eritrea",
+  "flag": "🇪🇷",
+  "cuisine": "Eritrean",
+  "similar": [
+   {
+    "cuisine": "Ethiopian",
+    "sharedDishes": [
+     "Injera",
+     "Tibs",
+     "Shiro"
+    ]
+   },
+   {
+    "cuisine": "Italian",
+    "sharedDishes": [
+     "Pasta",
+     "Bread"
+    ]
+   },
+   {
+    "cuisine": "African",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "eritrean",
+   "eritrea",
+   "asmara",
+   "zigni",
+   "habesha"
+  ],
+  "region": "East Africa",
+  "locator": "Eritrea (Africa orthographic projection).svg",
+  "cuisineWiki": "Eritrean cuisine",
+  "staples": [
+   "Teff",
+   "Berbere",
+   "Lentils",
+   "Beef"
+  ],
+  "flavors": "Spicy and fragrant, with berbere, ghee and sour injera, plus an Italian pasta influence.",
+  "fact": "Eritrean coffee ceremonies are a social ritual that can last for hours.",
+  "dishes": [
+   {
+    "name": "Zigni",
+    "wiki": "Zigni",
+    "description": "Spicy beef stew with berbere"
+   },
+   {
+    "name": "Injera",
+    "wiki": "Injera",
+    "description": "Spongy sour flatbread used to scoop food",
+    "vegetarian": true
+   },
+   {
+    "name": "Tsebhi derho",
+    "wiki": "Doro wat",
+    "description": "Chicken stew with boiled eggs"
+   },
+   {
+    "name": "Shiro",
+    "wiki": "Shiro (food)",
+    "description": "Chickpea stew with garlic and berbere",
+    "vegetarian": true
+   },
+   {
+    "name": "Tibs",
+    "wiki": "Tibs",
+    "description": "Sautéed cubes of beef or lamb with onion and chili"
+   }
+  ]
+ },
+ {
+  "code": "SO",
+  "name": "Somalia",
+  "flag": "🇸🇴",
+  "cuisine": "Somali",
+  "similar": [
+   {
+    "cuisine": "Yemeni",
+    "sharedDishes": [
+     "Mandi",
+     "Rice dishes"
+    ]
+   },
+   {
+    "cuisine": "Ethiopian",
+    "sharedDishes": [
+     "Flatbreads",
+     "Stews"
+    ]
+   },
+   {
+    "cuisine": "African",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "somali",
+   "somalia",
+   "mogadishu",
+   "bariis",
+   "canjeero"
+  ],
+  "region": "East Africa",
+  "locator": "Somalia (orthographic projection)2.svg",
+  "cuisineWiki": "Somali cuisine",
+  "staples": [
+   "Rice",
+   "Goat",
+   "Camel milk",
+   "Spices"
+  ],
+  "flavors": "Aromatic, with cardamom, cumin and cloves, and Italian, Arab and Indian touches.",
+  "fact": "Somali tea (shaah) is spiced with cardamom and cinnamon and often drunk with milk.",
+  "dishes": [
+   {
+    "name": "Bariis",
+    "wiki": "Bariis iskukaris",
+    "description": "Spiced rice with meat and raisins"
+   },
+   {
+    "name": "Canjeero",
+    "wiki": "Canjeero",
+    "description": "Spongy fermented pancake served with ghee and sugar",
+    "vegetarian": true
+   },
+   {
+    "name": "Suqaar",
+    "wiki": "Suqaar",
+    "description": "Sautéed cubed meat with onion and pepper"
+   },
+   {
+    "name": "Sambusa",
+    "wiki": "Samosa",
+    "description": "Crisp triangle pastry with spiced meat or lentils"
+   },
+   {
+    "name": "Xalwo",
+    "wiki": "Halva",
+    "description": "Sticky sweet made with sugar and cardamom",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "UG",
+  "name": "Uganda",
+  "flag": "🇺🇬",
+  "cuisine": "Ugandan",
+  "similar": [
+   {
+    "cuisine": "Kenyan",
+    "sharedDishes": [
+     "Ugali",
+     "Nyama choma"
+    ]
+   },
+   {
+    "cuisine": "Indian",
+    "sharedDishes": [
+     "Chapati",
+     "Curries"
+    ]
+   },
+   {
+    "cuisine": "African",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "ugandan",
+   "uganda",
+   "kampala",
+   "matoke",
+   "luwombo"
+  ],
+  "region": "East Africa",
+  "locator": "Uganda (orthographic projection).svg",
+  "cuisineWiki": "Ugandan cuisine",
+  "staples": [
+   "Matoke (green banana)",
+   "Groundnuts",
+   "Cassava",
+   "Beans"
+  ],
+  "flavors": "Earthy and filling, with steamed bananas, groundnut sauces and grilled meat.",
+  "fact": "The Rolex, a rolled egg chapati, is a beloved Ugandan street food.",
+  "dishes": [
+   {
+    "name": "Matoke",
+    "wiki": "Matoke",
+    "description": "Steamed green bananas mashed and served with sauce",
+    "vegetarian": true
+   },
+   {
+    "name": "Rolex",
+    "wiki": "Rolex (food)",
+    "description": "Egg omelette rolled in a chapati"
+   },
+   {
+    "name": "Luwombo",
+    "wiki": "Luwombo",
+    "description": "Meat or chicken steamed in banana leaves"
+   },
+   {
+    "name": "Groundnut stew",
+    "wiki": "Groundnut stew",
+    "description": "Peanut sauce with vegetables or meat"
+   },
+   {
+    "name": "Posho",
+    "wiki": "Ugali",
+    "description": "Firm maize-flour porridge",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "AU",
+  "name": "Australia",
+  "flag": "🇦🇺",
+  "cuisine": "Australian",
+  "similar": [
+   {
+    "cuisine": "New Zealand",
+    "sharedDishes": [
+     "Meat pie",
+     "Pavlova"
+    ]
+   },
+   {
+    "cuisine": "British",
+    "sharedDishes": [
+     "Fish and chips",
+     "Roast dinner"
+    ]
+   },
+   {
+    "cuisine": "American",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "australian",
+   "aussie",
+   "outback",
+   "barramundi"
+  ],
+  "region": "Oceania",
+  "locator": "AUS orthographic.svg",
+  "cuisineWiki": "Australian cuisine",
+  "staples": [
+   "Lamb",
+   "Beef",
+   "Seafood",
+   "Native herbs and fruit"
+  ],
+  "flavors": "Relaxed and fresh, with grilled meat, seafood and multicultural influences.",
+  "fact": "Vegemite, a salty yeast spread, is spread thinly on toast across Australia.",
+  "dishes": [
+   {
+    "name": "Meat pie",
+    "wiki": "Meat pie",
+    "description": "Hand-held pastry filled with minced meat and gravy"
+   },
+   {
+    "name": "Chicken parmigiana",
+    "wiki": "Chicken parmigiana",
+    "description": "Breaded chicken with tomato sauce and melted cheese"
+   },
+   {
+    "name": "Barramundi",
+    "wiki": "Barramundi",
+    "description": "Pan-seared native fish with a crisp skin"
+   },
+   {
+    "name": "Lamington",
+    "wiki": "Lamington",
+    "description": "Sponge squares coated in chocolate and coconut",
+    "vegetarian": true
+   },
+   {
+    "name": "Pavlova",
+    "wiki": "Pavlova",
+    "description": "Crisp meringue with cream and fruit",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "NZ",
+  "name": "New Zealand",
+  "flag": "🇳🇿",
+  "cuisine": "New Zealand",
+  "similar": [
+   {
+    "cuisine": "Australian",
+    "sharedDishes": [
+     "Meat pie",
+     "Pavlova"
+    ]
+   },
+   {
+    "cuisine": "British",
+    "sharedDishes": [
+     "Fish and chips",
+     "Roast dinner"
+    ]
+   },
+   {
+    "cuisine": "American",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "new zealand",
+   "kiwi",
+   "maori",
+   "hangi"
+  ],
+  "region": "Oceania",
+  "locator": "NZL orthographic.svg",
+  "cuisineWiki": "New Zealand cuisine",
+  "staples": [
+   "Lamb",
+   "Seafood",
+   "Kumara",
+   "Dairy"
+  ],
+  "flavors": "Fresh and simple: lamb, seafood and sweet potato, with Māori earth-oven cooking.",
+  "fact": "Hāngi is food slow-cooked underground on heated stones by Māori for centuries.",
+  "dishes": [
+   {
+    "name": "Hāngi",
+    "wiki": "Hāngi",
+    "description": "Meat and vegetables steamed in an earth oven"
+   },
+   {
+    "name": "Pavlova",
+    "wiki": "Pavlova",
+    "description": "Meringue dessert topped with cream and fruit",
+    "vegetarian": true
+   },
+   {
+    "name": "Fish and chips",
+    "wiki": "Fish and chips",
+    "description": "Battered fish with chips, eaten from paper"
+   },
+   {
+    "name": "Meat pie",
+    "wiki": "Meat pie",
+    "description": "Handheld pie of minced meat and gravy"
+   },
+   {
+    "name": "Kūmara",
+    "wiki": "Sweet potato",
+    "description": "Roasted or fried sweet potato",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "CA",
+  "name": "Canada",
+  "flag": "🇨🇦",
+  "cuisine": "Canadian",
+  "similar": [
+   {
+    "cuisine": "American",
+    "sharedDishes": [
+     "Burgers",
+     "Barbecue"
+    ]
+   },
+   {
+    "cuisine": "French",
+    "sharedDishes": [
+     "Pastries",
+     "Tourtière"
+    ]
+   },
+   {
+    "cuisine": "British",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "canadian",
+   "poutine",
+   "timbits",
+   "nanaimo"
+  ],
+  "region": "North America",
+  "locator": "CAN orthographic.svg",
+  "cuisineWiki": "Canadian cuisine",
+  "staples": [
+   "Maple syrup",
+   "Salmon",
+   "Wheat",
+   "Potatoes"
+  ],
+  "flavors": "Regional and comforting: maple, Pacific salmon, Quebec pies and poutine.",
+  "fact": "Canada produces most of the world's maple syrup, mainly in Quebec.",
+  "dishes": [
+   {
+    "name": "Poutine",
+    "wiki": "Poutine",
+    "description": "Fries with cheese curds and gravy"
+   },
+   {
+    "name": "Tourtière",
+    "wiki": "Tourtière",
+    "description": "Spiced meat pie from Quebec"
+   },
+   {
+    "name": "Montreal-style smoked meat",
+    "wiki": "Montreal-style smoked meat",
+    "description": "Cured smoked beef brisket on rye"
+   },
+   {
+    "name": "Butter tart",
+    "wiki": "Butter tart",
+    "description": "Flaky pastry with a sweet, gooey filling",
+    "vegetarian": true
+   },
+   {
+    "name": "Nanaimo bar",
+    "wiki": "Nanaimo bar",
+    "description": "No-bake layered chocolate and custard bar",
+    "vegetarian": true
+   }
+  ]
+ },
+ {
+  "code": "GB",
+  "name": "United Kingdom",
+  "flag": "🇬🇧",
+  "cuisine": "British",
+  "similar": [
+   {
+    "cuisine": "Irish",
+    "sharedDishes": [
+     "Stews",
+     "Fish and chips"
+    ]
+   },
+   {
+    "cuisine": "Indian",
+    "sharedDishes": [
+     "Curries"
+    ]
+   },
+   {
+    "cuisine": "European",
+    "sharedDishes": []
+   }
+  ],
+  "aliases": [
+   "british",
+   "scottish",
+   "welsh",
+   "gastropub",
+   "pie and mash"
+  ],
+  "region": "Europe",
+  "locator": "Europe-UK.svg",
+  "cuisineWiki": "British cuisine",
+  "staples": [
+   "Potatoes",
+   "Beef",
+   "Fish",
+   "Peas"
+  ],
+  "flavors": "Comforting and hearty: roasts, pies and puddings, with Indian curry as a national favourite.",
+  "fact": "Chicken tikka masala is often described as one of Britain's most popular dishes.",
+  "dishes": [
+   {
+    "name": "Fish and chips",
+    "wiki": "Fish and chips",
+    "description": "Battered fish with thick chips and mushy peas"
+   },
+   {
+    "name": "Sunday roast",
+    "wiki": "Sunday roast",
+    "description": "Roast meat with potatoes, Yorkshire pudding and gravy"
+   },
+   {
+    "name": "Full breakfast",
+    "wiki": "Full breakfast",
+    "description": "Bacon, sausage, eggs, beans, toast and tomato"
+   },
+   {
+    "name": "Shepherd's pie",
+    "wiki": "Shepherd's pie",
+    "description": "Minced lamb under a mashed potato crust"
+   },
+   {
+    "name": "Sticky toffee pudding",
+    "wiki": "Sticky toffee pudding",
+    "description": "Warm date sponge with toffee sauce",
+    "vegetarian": true
+   }
+  ]
  }
 ]

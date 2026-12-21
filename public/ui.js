@@ -117,11 +117,12 @@ export function radiusControl(host, onChange = () => {}) {
 // ---- Region filter ----
 // Broad groups over the dataset's finer "region" values.
 export const REGION_GROUPS = {
-  Africa: ["East Africa", "West Africa", "North Africa"],
-  Americas: ["North America", "South America", "Caribbean"],
+  Africa: ["East Africa", "West Africa", "North Africa", "Southern Africa"],
+  Americas: ["North America", "Central America", "South America", "Caribbean"],
   Asia: ["East Asia", "Southeast Asia", "South Asia", "Central Asia"],
   Europe: ["Europe", "Eastern Europe"],
-  "Middle East & Caucasus": ["Middle East", "Eurasia", "Caucasus"]
+  "Middle East & Caucasus": ["Middle East", "Eurasia", "Caucasus"],
+  Oceania: ["Oceania"]
 };
 export function getRegionGroup() {
   const g = localStorage.getItem("regionGroup");
