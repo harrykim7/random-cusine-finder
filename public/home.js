@@ -1,4 +1,4 @@
-import { addBasemap, hydrateIcons, icons, rollDice, wait, radiusControl, getRadius, REGION_GROUPS, getRegionGroup, inRegion, getPassport } from "./ui.js";
+import { addBasemap, hydrateIcons, icons, rollDice, wait, radiusControl, getRadius, REGION_GROUPS, getRegionGroup, inRegion } from "./ui.js";
 
 const $ = (id) => document.getElementById(id);
 hydrateIcons();
@@ -42,18 +42,17 @@ map.on("click", async (e) => {
   setLoc(lat, lng, "Dropped pin", { fly: false });
   pin.bindPopup("Finding place…", { closeButton: false, className: "place-popup", offset: [0, -6] }).openPopup();
   try {
-    const qs = new URLSearchParams({ lat: lat.toFixed(5), lon: lng.toFixed(5), lang: "en" });
-    const f = (await fetch("https://photon.komoot.io/reverse?" + qs).then((r) => r.json())).features?.[0];
-    const p = f?.properties ?? {};
-    const parts = [p.district || p.locality, p.city || p.county || (p.type === "city" ? p.name : null), p.country];
-    const name = [...new Set(parts.filter(Boolean))].join(", ");
+    const qs = new URLSearchParams({ lat: lat.toFixed(5), lng: lng.toFixed(5) });
+    const r = await fetch("/api/geocode?" + qs);
+    if (!r.ok) throw new Error("lookup failed");
+    const { place } = await r.json();
     if (loc.lat !== lat) return; // a newer click or search replaced this pin
-    if (name) {
-      setLoc(lat, lng, name, { fly: false });
-      input.value = name; // keep the search box and the pin in agreement
-      pin.setPopupContent(name);
+    if (place) {
+      setLoc(lat, lng, place.full, { fly: false });
+      input.value = place.full; // the search box shows the address of the dropped pin
+      pin.setPopupContent(place.short || place.full);
     } else {
-      pin.setPopupContent("Unknown place");
+      pin.setPopupContent("No address here");
     }
   } catch {
     if (loc.lat === lat) pin.setPopupContent("Couldn't look up this place");
@@ -63,19 +62,6 @@ map.on("click", async (e) => {
 // ---- Autocomplete ----
 const input = $("loc-input"), list = $("suggestions");
 
-/** Turns a Photon GeoJSON feature into { lat, lng, primary, secondary, full, country }. */
-function photonToResult(f) {
-  const p = f.properties || {};
-  const street = [p.housenumber, p.street].filter(Boolean).join(" ");
-  const primary = p.name || street || p.city || p.county || p.state || p.country || "Unnamed place";
-  const parts = [primary, p.name && street ? street : null, p.district, p.city, p.city ? null : p.county, p.state, p.country];
-  const seen = new Set();
-  const uniq = parts.filter((x) => x && !seen.has(x) && seen.add(x));
-  return {
-    lat: f.geometry.coordinates[1], lng: f.geometry.coordinates[0],
-    primary, secondary: uniq.slice(1).join(", "), full: uniq.join(", "), country: p.country
-  };
-}
 let timer, results = [], active = -1, seq = 0;
 
 function closeList() { list.hidden = true; input.setAttribute("aria-expanded", "false"); active = -1; }
@@ -99,12 +85,13 @@ input.addEventListener("input", () => {
   timer = setTimeout(async () => {
     const mine = ++seq;
     try {
-      // Photon (komoot) is built for search-as-you-type; Nominatim's policy forbids autocomplete.
-      const qs = new URLSearchParams({ q, limit: "6", lang: "en" });
-      if (loc) { qs.set("lat", loc.lat.toFixed(3)); qs.set("lon", loc.lng.toFixed(3)); } // bias toward the current area
-      const data = await fetch("https://photon.komoot.io/api/?" + qs).then((r) => r.json());
+      const qs = new URLSearchParams({ q });
+      if (loc) { qs.set("lat", loc.lat.toFixed(3)); qs.set("lng", loc.lng.toFixed(3)); } // bias toward the current area
+      const r = await fetch("/api/geocode?" + qs);
+      if (!r.ok) throw new Error("search failed");
+      const data = await r.json();
       if (mine !== seq) return;
-      results = (data.features ?? []).map(photonToResult);
+      results = data.results ?? [];
       list.innerHTML = "";
       if (!results.length) list.innerHTML = '<li class="empty">No matches found</li>';
       results.forEach((r, i) => {
@@ -117,7 +104,12 @@ input.addEventListener("input", () => {
         list.append(li);
       });
       list.hidden = false; input.setAttribute("aria-expanded", "true"); active = -1;
-    } catch { closeList(); }
+    } catch {
+      if (mine !== seq) return;
+      results = [];
+      list.innerHTML = '<li class="empty">Search is unavailable right now. Try dropping a pin on the map.</li>';
+      list.hidden = false; input.setAttribute("aria-expanded", "true");
+    }
   }, 300);
 });
 
@@ -182,34 +174,6 @@ function refreshInventory() {
   }, 250);
 }
 
-// ---- Passport ----
-{
-  const stamps = getPassport().map((e) => ({ ...e, country: countries.find((c) => c.code === e.code) })).filter((e) => e.country);
-  if (stamps.length) {
-    $("passport").hidden = false;
-    $("passport-count").textContent = `${stamps.length} of ${countries.length} countries`;
-    const pmap = L.map("passport-map", {
-      zoomControl: false, attributionControl: false, dragging: false, scrollWheelZoom: false,
-      doubleClickZoom: false, boxZoom: false, keyboard: false, touchZoom: false, worldCopyJump: true
-    }).setView([25, 15], 0);
-    addBasemap(pmap);
-    const bounds = [];
-    for (const s of stamps) {
-      L.circleMarker(s.country.center, { radius: 5, color: "#fff", weight: 1.5, fillColor: "#b5401d", fillOpacity: 1 })
-        .addTo(pmap).bindTooltip(`${s.country.flag} ${s.country.name}`);
-      bounds.push(s.country.center);
-      const li = document.createElement("li");
-      const a = document.createElement("a");
-      a.href = "results.html?country=" + s.code;
-      a.textContent = `${s.country.flag} ${s.country.name}`;
-      a.title = `Ate this on ${s.date}`;
-      li.append(a);
-      $("passport-list").append(li);
-    }
-    pmap.fitBounds(bounds, { padding: [24, 24], maxZoom: 3 });
-  }
-}
-
 // ---- Region filter ----
 {
   const select = $("region");
@@ -266,7 +230,7 @@ async function spin(forced = null) {
 spinBtn.addEventListener("click", () => spin());
 
 // Restore the saved location (done last, once everything setLoc touches exists).
-if (loc) setLoc(loc.lat, loc.lng, loc.label, { fly: false });
+if (loc) { setLoc(loc.lat, loc.lng, loc.label, { fly: false }); if (loc.label && !/^(Dropped pin|Your current location)$/.test(loc.label)) input.value = loc.label; }
 
 if (preselect) {
   if (loc) spin(preselect);

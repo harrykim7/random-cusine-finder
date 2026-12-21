@@ -1,5 +1,5 @@
 import { isOpenAt } from "./hours.js";
-import { addBasemap, hydrateIcons, icons, rollDice, radiusControl, getRadius, inRegion, inPassport, togglePassport } from "./ui.js";
+import { addBasemap, hydrateIcons, icons, rollDice, radiusControl, getRadius, inRegion } from "./ui.js";
 
 const $ = (id) => document.getElementById(id);
 hydrateIcons();
@@ -67,20 +67,6 @@ if (place) {
   text.title = place; // full address on hover if it gets clamped to two lines
   near.append(text);
   hero.append(near);
-}
-
-// Passport stamp: mark this country as eaten (localStorage only)
-{
-  const btn = el("button", "chip chip-stamp");
-  btn.type = "button";
-  const render = (on) => {
-    btn.setAttribute("aria-pressed", String(on));
-    btn.innerHTML = on ? icons.check : icons.stamp;
-    btn.append(on ? "In your passport" : "I ate this");
-  };
-  render(inPassport(country.code));
-  btn.addEventListener("click", () => render(togglePassport(country.code)));
-  hero.append(btn);
 }
 
 // ---- At a glance ----
