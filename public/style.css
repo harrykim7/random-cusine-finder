@@ -544,10 +544,23 @@ body.is-resizing .results-map { pointer-events: none; }
   width: 100%;
   padding: var(--space-4) var(--space-2);
   text-align: left;
-  background: none; border: 0; border-bottom: 1px solid var(--line);
+  background: none; border: 0;
   cursor: pointer;
   transition: background var(--duration);
 }
+.place-item { border-bottom: 1px solid var(--line); padding-bottom: var(--space-3); }
+.place-item .place { padding-bottom: var(--space-2); }
+.place-gmaps {
+  display: inline-flex; align-items: center; gap: 6px;
+  margin: 0 0 0 calc(var(--space-2) + 28px + var(--space-3));
+  padding: 4px var(--space-3);
+  font-size: var(--text-xs); font-weight: 500; color: var(--ink-2); text-decoration: none;
+  border: 1px solid var(--line-strong); border-radius: var(--radius-full);
+  transition: color var(--duration), border-color var(--duration), background var(--duration);
+}
+.place-gmaps svg { width: 13px; height: 13px; }
+.place-gmaps:hover, .place-gmaps:focus-visible { color: var(--accent); border-color: var(--accent); background: var(--accent-wash); }
+.popup-links { display: flex; gap: var(--space-4); flex-wrap: wrap; }
 .place:hover { background: rgb(24 22 19 / 0.03); }
 .place.is-active { background: var(--accent-wash); }
 .place-num { font-size: var(--text-sm); font-weight: 500; color: var(--ink-3); font-variant-numeric: tabular-nums; padding-top: 1px; }

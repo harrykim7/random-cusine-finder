@@ -174,6 +174,8 @@ const shortAddr = (a) => {
 
 function addPlace(p, { alt = false } = {}) {
   const i = rows.length, n = i + 1;
+  // Google Maps place page: a free search link (no API key) that opens the store's info card.
+  const gmaps = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent([p.name, p.address].filter(Boolean).join(", "));
   p = { ...p, address: shortAddr(p.address) };
   const m = L.marker([p.lat, p.lng], {
     icon: L.divIcon({ className: "", html: `<div class="pin${alt ? " is-alt" : ""}">${n}</div>`, iconSize: [28, 28], iconAnchor: [14, 14], popupAnchor: [0, -16] }),
@@ -182,7 +184,9 @@ function addPlace(p, { alt = false } = {}) {
 
   const pop = el("div");
   pop.append(el("div", "popup-name", p.name), el("div", "popup-meta", [p.address, `${p.distanceKm} km away`].filter(Boolean).join(" · ")));
-  pop.append(linkTo("Directions", `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}`));
+  const popLinks = el("div", "popup-links");
+  popLinks.append(linkTo("Google Maps", gmaps), linkTo("Directions", `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}`));
+  pop.append(popLinks);
   m.bindPopup(pop, { closeButton: false });
   m.on("click", () => setActive(i, { scroll: true }));
   markers.push(m);
@@ -203,7 +207,14 @@ function addPlace(p, { alt = false } = {}) {
   row.addEventListener("click", () => { setActive(i, { pan: true }); m.openPopup(); });
   row.addEventListener("mouseenter", () => m.getElement()?.querySelector(".pin")?.classList.add("is-active"));
   row.addEventListener("mouseleave", () => i !== activeIdx && m.getElement()?.querySelector(".pin")?.classList.remove("is-active"));
-  li.append(row);
+  const more = el("a", "place-gmaps");
+  more.href = gmaps; more.target = "_blank"; more.rel = "noopener";
+  more.setAttribute("aria-label", `${p.name} on Google Maps`);
+  more.insertAdjacentHTML("afterbegin", icons.pin);
+  more.append("View on Google Maps");
+  more.insertAdjacentHTML("beforeend", icons.arrowUpRight);
+  li.className = "place-item";
+  li.append(row, more);
   $("places").append(li);
   rows.push(row);
   return [p.lat, p.lng];
