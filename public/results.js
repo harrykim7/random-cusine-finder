@@ -271,6 +271,9 @@ function renderResult(res) {
     $("places").append(head);
     res.secondary.places.slice(0, 5).forEach((pl) => bounds.extend(addPlace(pl, { alt: true })));
   }
+  if ([p, res.secondary].some((g) => g?.places.some((pl) => pl.source === "google"))) {
+    $("places").append(el("li", "places-credit", "Restaurant search by Google Maps"));
+  }
   $("place-count").textContent = `${rows.length} ${rows.length === 1 ? "place" : "places"}`;
   map.fitBounds(bounds, { padding: [48, 48], maxZoom: 15 });
 }
